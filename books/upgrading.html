@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Upgrading Guide - Nexid 1.5.0</title>
+<title>Upgrading Guide - Nexid 1.6.0</title>
 <meta name="description" content="Upgrade Nexid safely: versioning, database migrations, event compatibility and rolling updates.">
 <script>try{var t=localStorage.getItem("nexid-docs-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="../assets/css/site.css">
@@ -18,26 +18,26 @@
   <div class="masthead-inner">
     <button type="button" class="icon-btn menu-btn" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <a class="brand" href="../index.html"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="currentColor" d="M16 2 4 7v8c0 7.4 5.1 13.6 12 15 6.9-1.4 12-7.6 12-15V7L16 2zm-2 21-6-6 2.1-2.1L14 18.8l7.9-7.9L24 13l-10 10z"/></svg></span><span class="brand-name">Nexid</span></a>
-    <nav class="mainnav" aria-label="Main"><a href="../index.html" class="active">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="../reference/admin-rest-api.html">API</a><a href="../configuration/index.html">Configuration</a><a href="../release-notes/1.5.0.html">Release notes</a></nav>
+    <nav class="mainnav" aria-label="Main"><a href="../index.html" class="active">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="../reference/admin-rest-api.html">API</a><a href="../configuration/index.html">Configuration</a><a href="../release-notes/1.6.0.html">Release notes</a></nav>
     <div class="search">
       <span class="search-icon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m20 20-3.5-3.5"/></svg></span>
       <input type="search" id="search" placeholder="Search documentation" autocomplete="off" aria-label="Search documentation">
       <kbd>/</kbd>
       <div class="search-results" id="search-results" role="listbox" hidden></div>
     </div>
-    <span class="version" title="Documentation version">1.5.0</span>
+    <span class="version" title="Documentation version">1.6.0</span>
     <button type="button" class="icon-btn theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="i-moon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="i-sun"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg></span></button>
   </div>
 </header>
 <div class="book-layout">
   <aside class="booktoc" id="sidenav" aria-label="Table of contents">
-    <div class="booktoc-head"><div class="booktoc-product">Nexid 1.5.0</div><div class="booktoc-title">Upgrading Guide</div>
+    <div class="booktoc-head"><div class="booktoc-product">Nexid 1.6.0</div><div class="booktoc-title">Upgrading Guide</div>
       <input type="search" class="toc-filter" placeholder="Filter contents" aria-label="Filter table of contents"></div>
     <ul class="toc-list numbered"><li><a href="#versioning-policy"><span class="n">1.</span> Versioning policy</a></li><li><a href="#before-you-upgrade"><span class="n">2.</span> Before you upgrade</a></li><li><a href="#rolling-upgrade"><span class="n">3.</span> Rolling upgrade</a></li><li><a href="#database-migrations"><span class="n">4.</span> Database migrations</a><ul><li><a href="#current-state"><span class="n">4.1.</span> Current state</a></li><li><a href="#creating-the-baseline-migrations"><span class="n">4.2.</span> Creating the baseline migrations</a></li><li><a href="#writing-compatible-migrations"><span class="n">4.3.</span> Writing compatible migrations</a></li></ul></li><li><a href="#upgrading-to-14-authorization-services"><span class="n">5.</span> Upgrading to 1.4: authorization services</a></li><li><a href="#upgrading-to-11-event-log-and-leases"><span class="n">6.</span> Upgrading to 1.1: event log and leases</a></li><li><a href="#event-compatibility"><span class="n">7.</span> Event compatibility</a></li><li><a href="#keys-and-configuration"><span class="n">8.</span> Keys and configuration</a></li><li><a href="#upgrading-to-10"><span class="n">9.</span> Upgrading to 1.0</a></li></ul>
   </aside>
   <main id="main" class="book-main">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span class="sep">›</span><span>Upgrading Guide</span></nav>
-    <header class="book-head"><div class="book-product">Nexid 1.5.0</div><h1>Upgrading Guide</h1><p class="lead">Upgrade Nexid safely: versioning, database migrations, event compatibility and rolling updates.</p></header>
+    <header class="book-head"><div class="book-product">Nexid 1.6.0</div><h1>Upgrading Guide</h1><p class="lead">Upgrade Nexid safely: versioning, database migrations, event compatibility and rolling updates.</p></header>
     <article class="content book"><p>This guide explains how Nexid versions are numbered, what can change between versions, and how to upgrade a running installation without downtime. Read the release notes of every version between your current one and the target before you start.</p>
 <h2 id="versioning-policy"><a class="anchor" href="#versioning-policy" aria-hidden="true">#</a><span class="sectnum">1.</span> Versioning policy</h2>
 <p>Nexid uses semantic versioning for the platform as a whole. All services in a release share one version and one image tag.</p>
@@ -221,7 +221,7 @@ INSERT INTO directory.&quot;__ef_migrations&quot; VALUES (&#39;&lt;timestamp&gt;
 <h2 id="upgrading-to-10"><a class="anchor" href="#upgrading-to-10" aria-hidden="true">#</a><span class="sectnum">9.</span> Upgrading to 1.0</h2>
 <p>1.0 is the first release, so there is nothing to migrate. For a new installation, follow <a href="../guides/getting-started/docker-swarm.html">Get started on Docker Swarm</a>, then create the baseline migrations described above before you upgrade to 1.0.1.</p>
 </article>
-    <footer class="sitefoot"><span>Nexid 1.5.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../books/upgrading.md">View source</a></span></footer>
+    <footer class="sitefoot"><span>Nexid 1.6.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../books/upgrading.md">View source</a></span></footer>
   </main>
 </div>
 <div class="viewer" id="viewer" hidden>

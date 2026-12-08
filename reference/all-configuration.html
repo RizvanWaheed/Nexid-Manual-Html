@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>All configuration - Nexid 1.5.0</title>
+<title>All configuration - Nexid 1.6.0</title>
 <meta name="description" content="Every configuration key, its default and the services that read it.">
 <script>try{var t=localStorage.getItem("nexid-docs-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="../assets/css/site.css">
@@ -17,26 +17,26 @@
   <div class="masthead-inner">
     <button type="button" class="icon-btn menu-btn" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <a class="brand" href="../index.html"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="currentColor" d="M16 2 4 7v8c0 7.4 5.1 13.6 12 15 6.9-1.4 12-7.6 12-15V7L16 2zm-2 21-6-6 2.1-2.1L14 18.8l7.9-7.9L24 13l-10 10z"/></svg></span><span class="brand-name">Nexid</span></a>
-    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="admin-rest-api.html" class="active">API</a><a href="../configuration/index.html">Configuration</a><a href="../release-notes/1.5.0.html">Release notes</a></nav>
+    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="admin-rest-api.html" class="active">API</a><a href="../configuration/index.html">Configuration</a><a href="../release-notes/1.6.0.html">Release notes</a></nav>
     <div class="search">
       <span class="search-icon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m20 20-3.5-3.5"/></svg></span>
       <input type="search" id="search" placeholder="Search documentation" autocomplete="off" aria-label="Search documentation">
       <kbd>/</kbd>
       <div class="search-results" id="search-results" role="listbox" hidden></div>
     </div>
-    <span class="version" title="Documentation version">1.5.0</span>
+    <span class="version" title="Documentation version">1.6.0</span>
     <button type="button" class="icon-btn theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="i-moon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="i-sun"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg></span></button>
   </div>
 </header>
 <div class="book-layout">
   <aside class="booktoc" id="sidenav" aria-label="Table of contents">
-    <div class="booktoc-head"><div class="booktoc-product">Nexid 1.5.0</div><div class="booktoc-title">All configuration</div>
+    <div class="booktoc-head"><div class="booktoc-product">Nexid 1.6.0</div><div class="booktoc-title">All configuration</div>
       <input type="search" class="toc-filter" placeholder="Filter contents" aria-label="Filter table of contents"></div>
-    <ul class="toc-list numbered"><li><a href="#deployed-modules">Deployed modules</a></li><li><a href="#connection-strings-and-service-addresses">Connection strings and service addresses</a></li><li><a href="#environment-variables">Environment variables</a></li><li><a href="#authzauthentication">Authz:Authentication</a></li><li><a href="#authzdecision">Authz:Decision</a></li><li><a href="#authzengine">Authz:Engine</a></li><li><a href="#authzgroups">Authz:Groups</a></li><li><a href="#authzinternal">Authz:Internal</a></li><li><a href="#authzrebac">Authz:Rebac</a></li><li><a href="#cache">Cache</a></li><li><a href="#database">Database</a></li><li><a href="#nexid">Nexid</a></li><li><a href="#nexidauthorization">Nexid:Authorization</a></li><li><a href="#nexidbootstrap">Nexid:Bootstrap</a></li><li><a href="#nexidinternal">Nexid:Internal</a></li><li><a href="#nexidldapserver">Nexid:LdapServer</a></li><li><a href="#nexidradius">Nexid:Radius</a></li><li><a href="#nexidretention">Nexid:Retention</a></li><li><a href="#nexidsigning">Nexid:Signing</a></li><li><a href="#nexidsmtp">Nexid:Smtp</a></li><li><a href="#nexidwebauthn">Nexid:WebAuthn</a></li><li><a href="#nexidauthz">NexidAuthz</a></li></ul>
+    <ul class="toc-list numbered"><li><a href="#deployed-modules">Deployed modules</a></li><li><a href="#connection-strings-and-service-addresses">Connection strings and service addresses</a></li><li><a href="#environment-variables">Environment variables</a></li><li><a href="#authzauthentication">Authz:Authentication</a></li><li><a href="#authzdecision">Authz:Decision</a></li><li><a href="#authzengine">Authz:Engine</a></li><li><a href="#authzgroups">Authz:Groups</a></li><li><a href="#authzinternal">Authz:Internal</a></li><li><a href="#authzrebac">Authz:Rebac</a></li><li><a href="#cache">Cache</a></li><li><a href="#database">Database</a></li><li><a href="#nexid">Nexid</a></li><li><a href="#nexidauthorization">Nexid:Authorization</a></li><li><a href="#nexidbiometricsapi">Nexid:Biometrics:Api</a></li><li><a href="#nexidbiometricspolicy">Nexid:Biometrics:Policy</a></li><li><a href="#nexidbootstrap">Nexid:Bootstrap</a></li><li><a href="#nexidinternal">Nexid:Internal</a></li><li><a href="#nexidldapserver">Nexid:LdapServer</a></li><li><a href="#nexidradius">Nexid:Radius</a></li><li><a href="#nexidretention">Nexid:Retention</a></li><li><a href="#nexidsigning">Nexid:Signing</a></li><li><a href="#nexidsmtp">Nexid:Smtp</a></li><li><a href="#nexidwebauthn">Nexid:WebAuthn</a></li><li><a href="#nexidauthz">NexidAuthz</a></li></ul>
   </aside>
   <main id="main" class="book-main">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span class="sep">›</span><a href="../index.html">API documentation</a><span class="sep">›</span><span>All configuration</span></nav>
-    <header class="book-head"><div class="book-product">Nexid 1.5.0</div><h1>All configuration</h1><p class="lead">Every configuration key, its default and the services that read it.</p></header>
+    <header class="book-head"><div class="book-product">Nexid 1.6.0</div><h1>All configuration</h1><p class="lead">Every configuration key, its default and the services that read it.</p></header>
     <article class="content book"><p>Nexid uses standard ASP.NET Core configuration. Every key can be set in <code>appsettings.json</code>, as an environment variable (replace <code>:</code> with <code>__</code>, for example <code>Nexid__LdapServer__Port</code>), or on the command line. Environment variables override files.</p>
 <div class="admonition note"><div class="adm-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg><span>Note</span></div><div class="adm-body"><p>This reference is generated from the <code>*Options</code> classes by <code>docs/tools/gen_reference.py</code>. The <a href="../configuration/server.html">Configuration</a> tab shows, for each key, its default in code, the values in the appsettings files and what the deployment files set.</p>
 </div></div>
@@ -646,6 +646,150 @@
 </tr>
 </tbody>
 </table></div>
+<h2 id="nexidbiometricsapi"><a class="anchor" href="#nexidbiometricsapi" aria-hidden="true">#</a>Nexid:Biometrics:Api</h2>
+<p><code>Nexid:Biometrics:Api</code>: validation of Nexid access tokens presented to <code>/v1/biometrics/*</code>.</p>
+<p>Read by: <code>all services</code>. Defined in <code>src/SideCar/Biometrics/Nexid.Bio.Web/Security/BiometricApiOptionsSecurity.cs</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Key</th>
+<th>Default</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Nexid:Biometrics:Api:Authority</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td>Nexid issuer (the public origin), e.g. <code>https://id.example.com</code>; defaults to <code>Nexid:PublicOrigin</code>.</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Biometrics:Api:Audience</code></td>
+<td><code>BiometricScopesSecurity.Resource</code></td>
+<td>string</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Biometrics:Api:BackchannelAddress</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td>Where to fetch discovery and keys inside the cluster when the public authority is not reachable (e.g. <code>http://gateway:8080</code>).</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Biometrics:Api:RequireHttpsMetadata</code></td>
+<td><code>true</code></td>
+<td>boolean</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="nexidbiometricspolicy"><a class="anchor" href="#nexidbiometricspolicy" aria-hidden="true">#</a>Nexid:Biometrics:Policy</h2>
+<p>Capture and matching policy of a modality service (<code>Nexid:Biometrics:Policy</code>).</p>
+<p>Read by: <code>all services</code>. Defined in <code>src/SideCar/Biometrics/Nexid.Bio.Application/Options/ModalityPolicyOptions.cs</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Key</th>
+<th>Default</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Nexid:Biometrics:Policy:Enabled</code></td>
+<td><code>true</code></td>
+<td>boolean</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Biometrics:Policy:MaxTemplatesPerPosition</code></td>
+<td><code>3</code></td>
+<td>integer</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Biometrics:Policy:MaxIdentificationCandidates</code></td>
+<td><code>10</code></td>
+<td>integer</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Biometrics:Policy:PreventDuplicateEnrollment</code></td>
+<td><code>true</code></td>
+<td>boolean</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Biometrics:Policy:MaxFailedVerifications</code></td>
+<td><code>5</code></td>
+<td>integer</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Biometrics:Policy:LockoutWindow</code></td>
+<td><code>TimeSpan.FromMinutes(15)</code></td>
+<td>string (duration)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Biometrics:Policy:MinQuality</code></td>
+<td><code>45</code></td>
+<td>number</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Biometrics:Policy:MinWidth</code></td>
+<td><code>200</code></td>
+<td>integer</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Biometrics:Policy:MinHeight</code></td>
+<td><code>200</code></td>
+<td>integer</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Biometrics:Policy:RequireLivenessForEnrollment</code></td>
+<td><code>false</code></td>
+<td>boolean</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Biometrics:Policy:RequireLivenessForMatching</code></td>
+<td><code>false</code></td>
+<td>boolean</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Biometrics:Policy:MinLiveness</code></td>
+<td><code>0.80</code></td>
+<td>number</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Biometrics:Policy:ThresholdOverride</code></td>
+<td>—</td>
+<td>number (optional)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Biometrics:Policy:AllowedEnrollmentSources</code></td>
+<td>—</td>
+<td>array of CaptureSource (enum) (optional)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Biometrics:Policy:AllowedMatchSources</code></td>
+<td>—</td>
+<td>array of CaptureSource (enum) (optional)</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
 <h2 id="nexidbootstrap"><a class="anchor" href="#nexidbootstrap" aria-hidden="true">#</a>Nexid:Bootstrap</h2>
 <p>First tenant created on an empty installation when an admin password is configured (Nexid:Bootstrap).</p>
 <p>Read by: <code>tenant</code>. Defined in <code>src/Services/Tenant/Nexid.Tenant.Application/Options/BootstrapOptions.cs</code>.</p>
@@ -1197,7 +1341,7 @@
 </tbody>
 </table></div>
 </article>
-    <footer class="sitefoot"><span>Nexid 1.5.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../reference/all-configuration.md">View source</a></span></footer>
+    <footer class="sitefoot"><span>Nexid 1.6.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../reference/all-configuration.md">View source</a></span></footer>
   </main>
 </div>
 <div class="viewer" id="viewer" hidden>

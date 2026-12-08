@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Web console - Nexid 1.5.0</title>
+<title>Web console - Nexid 1.6.0</title>
 <meta name="description" content="Every setting of the Angular console: environment files, build configurations, dev server, proxy, scripts, server links and values fixed in code.">
 <script>try{var t=localStorage.getItem("nexid-docs-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="../assets/css/site.css">
@@ -17,14 +17,14 @@
   <div class="masthead-inner">
     <button type="button" class="icon-btn menu-btn" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <a class="brand" href="../index.html"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="currentColor" d="M16 2 4 7v8c0 7.4 5.1 13.6 12 15 6.9-1.4 12-7.6 12-15V7L16 2zm-2 21-6-6 2.1-2.1L14 18.8l7.9-7.9L24 13l-10 10z"/></svg></span><span class="brand-name">Nexid</span></a>
-    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="../reference/admin-rest-api.html">API</a><a href="index.html" class="active">Configuration</a><a href="../release-notes/1.5.0.html">Release notes</a></nav>
+    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="../reference/admin-rest-api.html">API</a><a href="index.html" class="active">Configuration</a><a href="../release-notes/1.6.0.html">Release notes</a></nav>
     <div class="search">
       <span class="search-icon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m20 20-3.5-3.5"/></svg></span>
       <input type="search" id="search" placeholder="Search documentation" autocomplete="off" aria-label="Search documentation">
       <kbd>/</kbd>
       <div class="search-results" id="search-results" role="listbox" hidden></div>
     </div>
-    <span class="version" title="Documentation version">1.5.0</span>
+    <span class="version" title="Documentation version">1.6.0</span>
     <button type="button" class="icon-btn theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="i-moon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="i-sun"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg></span></button>
   </div>
 </header>
@@ -294,7 +294,7 @@
 </tr>
 <tr class="odd">
 <td><code>npm test</code></td>
-<td><code>ng test</code></td>
+<td><code>ng test --watch=false</code></td>
 </tr>
 <tr class="even">
 <td><code>npm run format</code></td>
@@ -352,6 +352,16 @@
 <td><code>API.account.accessRequests</code></td>
 <td><code>{apiBaseUrl}/api/account/access-requests</code></td>
 <td></td>
+</tr>
+<tr class="even">
+<td><code>API.account.biometrics</code></td>
+<td><code>{apiBaseUrl}/api/account/biometrics</code></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>API.account.biometric</code></td>
+<td><code>{apiBaseUrl}/api/account/biometrics/{modality}</code></td>
+<td>Enroll (POST multipart) or remove (DELETE) one modality.</td>
 </tr>
 <tr class="even">
 <td><code>API.account.accessRequestCancel</code></td>
@@ -554,406 +564,451 @@
 <td></td>
 </tr>
 <tr class="even">
+<td><code>API.admin.biometricPolicy</code></td>
+<td><code>{apiBaseUrl}/api/admin/biometrics/policy</code></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>API.admin.biometricSubjects</code></td>
+<td><code>{apiBaseUrl}/api/admin/biometrics/subjects</code></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>API.admin.biometricSubject</code></td>
+<td><code>{apiBaseUrl}/api/admin/biometrics/subjects/{id}</code></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>API.admin.biometricSubjectTemplates</code></td>
+<td><code>{apiBaseUrl}/api/admin/biometrics/subjects/{id}/templates</code></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>API.admin.biometricModality</code></td>
+<td><code>{apiBaseUrl}/api/admin/biometrics/{modality}{subPath}</code></td>
+<td>A modality service: <code>subPath</code> such as <code>/capabilities</code>, <code>/stats</code>, <code>/keys/rewrap</code>, <code>/identifications</code>,</td>
+</tr>
+<tr class="odd">
 <td><code>API.admin.groups</code></td>
 <td><code>{apiBaseUrl}/api/admin/groups</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.group</code></td>
 <td><code>{apiBaseUrl}/api/admin/groups/{id}</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.groupMembers</code></td>
 <td><code>{apiBaseUrl}/api/admin/groups/{id}/members</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.groupMember</code></td>
 <td><code>{apiBaseUrl}/api/admin/groups/{id}/members/{userId}</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.groupRoles</code></td>
 <td><code>{apiBaseUrl}/api/admin/groups/{id}/roles</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.groupRole</code></td>
 <td><code>{apiBaseUrl}/api/admin/groups/{id}/roles/{assignmentId}</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.identityProviders</code></td>
 <td><code>{apiBaseUrl}/api/admin/identity-providers</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.identityProvider</code></td>
 <td><code>{apiBaseUrl}/api/admin/identity-providers/{id}</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.identityProviderCallbackUri</code></td>
 <td><code>{apiBaseUrl}/api/admin/identity-providers/callback-uri</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.kerberosRealms</code></td>
 <td><code>{apiBaseUrl}/api/admin/kerberos/realms</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.kerberosRealm</code></td>
 <td><code>{apiBaseUrl}/api/admin/kerberos/realms/{id}</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.ldapConnections</code></td>
 <td><code>{apiBaseUrl}/api/admin/ldap</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.ldapConnection</code></td>
 <td><code>{apiBaseUrl}/api/admin/ldap/{id}</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.ldapConnectionSync</code></td>
 <td><code>{apiBaseUrl}/api/admin/ldap/{id}/sync</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.ldapConnectionTest</code></td>
 <td><code>{apiBaseUrl}/api/admin/ldap/{id}/test</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.privacyRequests</code></td>
 <td><code>{apiBaseUrl}/api/admin/privacy/requests</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.privacyRequest</code></td>
 <td><code>{apiBaseUrl}/api/admin/privacy/requests/{id}</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.privacyRequestAction</code></td>
 <td><code>{apiBaseUrl}/api/admin/privacy/requests/{id}/{action}</code></td>
 <td><code>complete</code>, <code>erase</code>, <code>reject</code> or <code>export</code>.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.report</code></td>
 <td><code>{apiBaseUrl}/api/admin/reports/{name}</code></td>
 <td><code>summary</code>, <code>entitlements</code>, <code>inactive</code>, …</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.reviews</code></td>
 <td><code>{apiBaseUrl}/api/admin/reviews</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.review</code></td>
 <td><code>{apiBaseUrl}/api/admin/reviews/{id}</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.reviewClose</code></td>
 <td><code>{apiBaseUrl}/api/admin/reviews/{id}/close</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.reviewItem</code></td>
 <td><code>{apiBaseUrl}/api/admin/reviews/items/{itemId}</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.samlEndpoints</code></td>
 <td><code>{apiBaseUrl}/api/admin/saml/endpoints</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.samlSigningKeyRotate</code></td>
 <td><code>{apiBaseUrl}/api/admin/saml/signing-key/rotate</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.samlIdentityProviders</code></td>
 <td><code>{apiBaseUrl}/api/admin/saml/identity-providers</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.samlIdentityProvider</code></td>
 <td><code>{apiBaseUrl}/api/admin/saml/identity-providers/{id}</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.samlIdentityProviderMetadata</code></td>
 <td><code>{apiBaseUrl}/api/admin/saml/identity-providers/metadata</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.scimClients</code></td>
 <td><code>{apiBaseUrl}/api/admin/scim/clients</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.scimClient</code></td>
 <td><code>{apiBaseUrl}/api/admin/scim/clients/{id}</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.scimClientAction</code></td>
 <td><code>{apiBaseUrl}/api/admin/scim/clients/{id}/{action}</code></td>
 <td><code>enable</code> or <code>disable</code>.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.sessions</code></td>
 <td><code>{apiBaseUrl}/api/admin/sessions</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.session</code></td>
 <td><code>{apiBaseUrl}/api/admin/sessions/{id}</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.revokeSessions</code></td>
 <td><code>{apiBaseUrl}/api/admin/sessions/revoke</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.tenant</code></td>
 <td><code>{apiBaseUrl}/api/admin/tenant</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.tenantSection</code></td>
 <td><code>{apiBaseUrl}/api/admin/tenant/{section}</code></td>
 <td><code>authorization</code>, <code>children</code>, <code>license</code>, <code>branding</code>, <code>password-policy</code>, …</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.users</code></td>
 <td><code>{apiBaseUrl}/api/admin/users</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.user</code></td>
 <td><code>{apiBaseUrl}/api/admin/users/{id}</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.userAction</code></td>
 <td><code>{apiBaseUrl}/api/admin/users/{id}/{action}</code></td>
 <td><code>reactivate</code>, <code>suspend</code>, <code>entitlements</code>, <code>mfa/reset</code>, …</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.userRoles</code></td>
 <td><code>{apiBaseUrl}/api/admin/users/{id}/roles</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.userRole</code></td>
 <td><code>{apiBaseUrl}/api/admin/users/{id}/roles/{assignmentId}</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.webhooks</code></td>
 <td><code>{apiBaseUrl}/api/admin/webhooks</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.webhook</code></td>
 <td><code>{apiBaseUrl}/api/admin/webhooks/{id}</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.webhookDeliveries</code></td>
 <td><code>{apiBaseUrl}/api/admin/webhooks/{id}/deliveries</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.webhookRotateSecret</code></td>
 <td><code>{apiBaseUrl}/api/admin/webhooks/{id}/rotate-secret</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.webhookTest</code></td>
 <td><code>{apiBaseUrl}/api/admin/webhooks/{id}/test</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.webhookDeliveryRetry</code></td>
 <td><code>{apiBaseUrl}/api/admin/webhooks/deliveries/{deliveryId}/retry</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.auth.context</code></td>
 <td><code>{apiBaseUrl}/api/auth/context</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.auth.kerberos</code></td>
 <td><code>{apiBaseUrl}/api/auth/kerberos</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.auth.external</code></td>
 <td><code>{apiBaseUrl}/api/auth/external/{providerId}</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.auth.passwordVerify</code></td>
 <td><code>{apiBaseUrl}/api/auth/password/verify</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.auth.passwordRegister</code></td>
 <td><code>{apiBaseUrl}/api/auth/password/register</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.auth.passwordForgot</code></td>
 <td><code>{apiBaseUrl}/api/auth/password/forgot</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.auth.passwordReset</code></td>
 <td><code>{apiBaseUrl}/api/auth/password/reset</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.auth.passwordConfirmEmail</code></td>
 <td><code>{apiBaseUrl}/api/auth/password/confirm-email</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.auth.passkeyOptions</code></td>
 <td><code>{apiBaseUrl}/api/auth/passkey/options</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.auth.passkeyVerify</code></td>
 <td><code>{apiBaseUrl}/api/auth/passkey/verify</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.auth.passkeyMfaOptions</code></td>
 <td><code>{apiBaseUrl}/api/auth/passkey/mfa/options</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.auth.passkeyMfaVerify</code></td>
 <td><code>{apiBaseUrl}/api/auth/passkey/mfa/verify</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.auth.totpVerify</code></td>
 <td><code>{apiBaseUrl}/api/auth/totp/verify</code></td>
 <td></td>
 </tr>
+<tr class="odd">
+<td><code>API.auth.biometricOptions</code></td>
+<td><code>{apiBaseUrl}/api/auth/biometric/options</code></td>
+<td></td>
+</tr>
 <tr class="even">
+<td><code>API.auth.biometricSignIn</code></td>
+<td><code>{apiBaseUrl}/api/auth/biometric/{modality}/sign-in</code></td>
+<td>Multipart: login + images.</td>
+</tr>
+<tr class="odd">
+<td><code>API.auth.biometricMfa</code></td>
+<td><code>{apiBaseUrl}/api/auth/biometric/{modality}/mfa</code></td>
+<td>Multipart: pendingToken + images.</td>
+</tr>
+<tr class="even">
+<td><code>API.auth.biometricIdentify</code></td>
+<td><code>{apiBaseUrl}/api/auth/biometric/{modality}/identify</code></td>
+<td>Multipart: images only (identify-only sign-in).</td>
+</tr>
+<tr class="odd">
 <td><code>API.auth.totpRecovery</code></td>
 <td><code>{apiBaseUrl}/api/auth/totp/recovery</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.session.establish</code></td>
 <td><code>{apiBaseUrl}/api/session/establish</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.session.pending</code></td>
 <td><code>{apiBaseUrl}/api/session/pending</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.session.stepUp</code></td>
 <td><code>{apiBaseUrl}/api/session/step-up</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.session.logout</code></td>
 <td><code>{apiBaseUrl}/api/session/logout</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.platform.modules</code></td>
 <td><code>{apiBaseUrl}/api/platform/modules</code></td>
 <td>The modules this installation runs (Nexid:Modules): the console hides features of the others.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.onboarding.signup</code></td>
 <td><code>{apiBaseUrl}/api/onboarding/signup</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.onboarding.slugAvailable</code></td>
 <td><code>{apiBaseUrl}/api/onboarding/slug-available</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.onboarding.referenceClient</code></td>
 <td><code>{apiBaseUrl}/api/onboarding/reference-client</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.protocol.discovery</code></td>
 <td><code>{issuerUrl}/.well-known/openid-configuration</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.protocol.jwks</code></td>
 <td><code>{issuerUrl}/.well-known/jwks</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.protocol.authorize</code></td>
 <td><code>{issuerUrl}/connect/authorize</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.protocol.token</code></td>
 <td><code>{issuerUrl}/connect/token</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.protocol.userinfo</code></td>
 <td><code>{issuerUrl}/connect/userinfo</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.protocol.introspect</code></td>
 <td><code>{issuerUrl}/connect/introspect</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.protocol.endSession</code></td>
 <td><code>{issuerUrl}/connect/endsession</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.protocol.deviceAuthorization</code></td>
 <td><code>{issuerUrl}/connect/device</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.protocol.deviceVerify</code></td>
 <td><code>{issuerUrl}/connect/verify</code></td>
 <td>Where the device page posts (or GETs) the user code for verification.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.protocol.deviceVerification</code></td>
 <td><code>{issuerUrl}/device</code></td>
 <td>The console page where users confirm a device code.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.protocol.samlLogoutStart</code></td>
 <td><code>{issuerUrl}/saml/{tenant}/slo/start</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.i18n.catalog</code></td>
 <td><code>{i18nBaseUrl}/{locale}.json</code></td>
 <td></td>
@@ -986,7 +1041,7 @@
 </tr>
 <tr class="odd">
 <td><code>ALL_LOGIN_METHODS</code></td>
-<td><code>63</code></td>
+<td><code>127</code></td>
 <td>Bit mask of every sign-in method an application can allow (the default of a new application).</td>
 <td><code>web/src/app/core/models/all-login-methods.ts</code></td>
 </tr>
@@ -1132,7 +1187,7 @@
 </table></div>
 </article>
     <nav class="pager"><a class="prev" href="fixed-in-code.html"><small>Previous</small>Fixed in code</a><a class="next" href="kubernetes.html"><small>Next</small>Kubernetes</a></nav>
-    <footer class="sitefoot"><span>Nexid 1.5.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../configuration/web-console.md">View source</a></span></footer>
+    <footer class="sitefoot"><span>Nexid 1.6.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../configuration/web-console.md">View source</a></span></footer>
   </main>
 </div>
 <div class="viewer" id="viewer" hidden>

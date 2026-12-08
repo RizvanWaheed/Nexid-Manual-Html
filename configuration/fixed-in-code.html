@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fixed in code - Nexid 1.5.0</title>
+<title>Fixed in code - Nexid 1.6.0</title>
 <meta name="description" content="Lifetimes, intervals and limits compiled into the .NET services: no setting changes them.">
 <script>try{var t=localStorage.getItem("nexid-docs-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="../assets/css/site.css">
@@ -17,19 +17,19 @@
   <div class="masthead-inner">
     <button type="button" class="icon-btn menu-btn" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <a class="brand" href="../index.html"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="currentColor" d="M16 2 4 7v8c0 7.4 5.1 13.6 12 15 6.9-1.4 12-7.6 12-15V7L16 2zm-2 21-6-6 2.1-2.1L14 18.8l7.9-7.9L24 13l-10 10z"/></svg></span><span class="brand-name">Nexid</span></a>
-    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="../reference/admin-rest-api.html">API</a><a href="index.html" class="active">Configuration</a><a href="../release-notes/1.5.0.html">Release notes</a></nav>
+    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="../reference/admin-rest-api.html">API</a><a href="index.html" class="active">Configuration</a><a href="../release-notes/1.6.0.html">Release notes</a></nav>
     <div class="search">
       <span class="search-icon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m20 20-3.5-3.5"/></svg></span>
       <input type="search" id="search" placeholder="Search documentation" autocomplete="off" aria-label="Search documentation">
       <kbd>/</kbd>
       <div class="search-results" id="search-results" role="listbox" hidden></div>
     </div>
-    <span class="version" title="Documentation version">1.5.0</span>
+    <span class="version" title="Documentation version">1.6.0</span>
     <button type="button" class="icon-btn theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="i-moon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="i-sun"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg></span></button>
   </div>
 </header>
 <div class="guide-layout">
-  <aside class="sidenav" id="sidenav" aria-label="Configuration"><div class="side-cat">Default configuration</div><ul><li><a href="index.html">Overview</a></li><li><a href="server.html">Server settings</a></li><li><a href="fixed-in-code.html" class="current" aria-current="page">Fixed in code</a><div class="side-toc"><ul class="toc-list"><li><a href="#openid-connect-and-oauth-tokens">OpenID Connect and OAuth tokens</a></li><li><a href="#nexidauthapplication-identity-services">Nexid.Auth.Application (identity services)</a></li><li><a href="#nexidauthinfrastructure-identity-services">Nexid.Auth.Infrastructure (identity services)</a></li><li><a href="#nexidauthzapplication-authorization-services">Nexid.Authz.Application (authorization services)</a></li><li><a href="#nexidauthzexpressions-authorization-services">Nexid.Authz.Expressions (authorization services)</a></li><li><a href="#nexidauthzinfrastructure-authorization-services">Nexid.Authz.Infrastructure (authorization services)</a></li><li><a href="#nexidauthzsharedkernel-authorization-services">Nexid.Authz.SharedKernel (authorization services)</a></li><li><a href="#nexidcommonapplication-all-services">Nexid.Common.Application (all services)</a></li><li><a href="#nexidcommoncaching-all-services">Nexid.Common.Caching (all services)</a></li><li><a href="#nexidcommoninfrastructure-all-services">Nexid.Common.Infrastructure (all services)</a></li><li><a href="#audit">audit</a></li><li><a href="#authz-abac">authz-abac</a></li><li><a href="#authz-decision">authz-decision</a></li><li><a href="#authz-groups">authz-groups</a></li><li><a href="#authz-rebac">authz-rebac</a></li><li><a href="#directory">directory</a></li><li><a href="#gateway">gateway</a></li><li><a href="#ldap">ldap</a></li><li><a href="#ldapserver">ldapserver</a></li><li><a href="#oidc-oauth">oidc, oauth</a></li><li><a href="#privacy">privacy</a></li><li><a href="#radius">radius</a></li><li><a href="#saml">saml</a></li><li><a href="#scim">scim</a></li><li><a href="#session">session</a></li><li><a href="#tenant">tenant</a></li><li><a href="#totp">totp</a></li></ul></div></li><li><a href="web-console.html">Web console</a></li><li><a href="kubernetes.html">Kubernetes</a></li></ul></aside>
+  <aside class="sidenav" id="sidenav" aria-label="Configuration"><div class="side-cat">Default configuration</div><ul><li><a href="index.html">Overview</a></li><li><a href="server.html">Server settings</a></li><li><a href="fixed-in-code.html" class="current" aria-current="page">Fixed in code</a><div class="side-toc"><ul class="toc-list"><li><a href="#openid-connect-and-oauth-tokens">OpenID Connect and OAuth tokens</a></li><li><a href="#nexidauthapplication-identity-services">Nexid.Auth.Application (identity services)</a></li><li><a href="#nexidauthinfrastructure-identity-services">Nexid.Auth.Infrastructure (identity services)</a></li><li><a href="#nexidauthzapplication-authorization-services">Nexid.Authz.Application (authorization services)</a></li><li><a href="#nexidauthzexpressions-authorization-services">Nexid.Authz.Expressions (authorization services)</a></li><li><a href="#nexidauthzinfrastructure-authorization-services">Nexid.Authz.Infrastructure (authorization services)</a></li><li><a href="#nexidauthzsharedkernel-authorization-services">Nexid.Authz.SharedKernel (authorization services)</a></li><li><a href="#nexidbioinfrastructure">Nexid.Bio.Infrastructure</a></li><li><a href="#nexidbiomodality">Nexid.Bio.Modality</a></li><li><a href="#nexidbiosharedkernel">Nexid.Bio.SharedKernel</a></li><li><a href="#nexidcommonapplication-all-services">Nexid.Common.Application (all services)</a></li><li><a href="#nexidcommoncaching-all-services">Nexid.Common.Caching (all services)</a></li><li><a href="#nexidcommoninfrastructure-all-services">Nexid.Common.Infrastructure (all services)</a></li><li><a href="#audit">audit</a></li><li><a href="#authbiometric">auth.biometric</a></li><li><a href="#authz-abac">authz-abac</a></li><li><a href="#authz-decision">authz-decision</a></li><li><a href="#authz-groups">authz-groups</a></li><li><a href="#authz-rebac">authz-rebac</a></li><li><a href="#bioface">bio.face</a></li><li><a href="#biosubjects">bio.subjects</a></li><li><a href="#directory">directory</a></li><li><a href="#gateway">gateway</a></li><li><a href="#ldap">ldap</a></li><li><a href="#ldapserver">ldapserver</a></li><li><a href="#oidc-oauth">oidc, oauth</a></li><li><a href="#privacy">privacy</a></li><li><a href="#radius">radius</a></li><li><a href="#saml">saml</a></li><li><a href="#scim">scim</a></li><li><a href="#session">session</a></li><li><a href="#tenant">tenant</a></li><li><a href="#totp">totp</a></li></ul></div></li><li><a href="web-console.html">Web console</a></li><li><a href="kubernetes.html">Kubernetes</a></li></ul></aside>
   <main id="main" class="guide-main">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span class="sep">›</span><a href="index.html">Configuration</a><span class="sep">›</span><span>Fixed in code</span></nav>
     <header class="guide-head"><h1>Fixed in code</h1><p class="lead">Lifetimes, intervals and limits compiled into the .NET services: no setting changes them.</p></header>
@@ -73,20 +73,36 @@
 <td>2</td>
 </tr>
 <tr class="even">
+<td><a href="#nexidbioinfrastructure">Nexid.Bio.Infrastructure</a></td>
+<td>6</td>
+</tr>
+<tr class="odd">
+<td><a href="#nexidbiomodality">Nexid.Bio.Modality</a></td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td><a href="#nexidbiosharedkernel">Nexid.Bio.SharedKernel</a></td>
+<td>5</td>
+</tr>
+<tr class="odd">
 <td><a href="#nexidcommonapplication-all-services">Nexid.Common.Application (all services)</a></td>
 <td>1</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#nexidcommoncaching-all-services">Nexid.Common.Caching (all services)</a></td>
 <td>2</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#nexidcommoninfrastructure-all-services">Nexid.Common.Infrastructure (all services)</a></td>
 <td>1</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#audit">audit</a></td>
 <td>4</td>
+</tr>
+<tr class="odd">
+<td><a href="#authbiometric">auth.biometric</a></td>
+<td>5</td>
 </tr>
 <tr class="even">
 <td><a href="#authz-abac">authz-abac</a></td>
@@ -103,6 +119,14 @@
 <tr class="odd">
 <td><a href="#authz-rebac">authz-rebac</a></td>
 <td>7</td>
+</tr>
+<tr class="even">
+<td><a href="#bioface">bio.face</a></td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td><a href="#biosubjects">bio.subjects</a></td>
+<td>2</td>
 </tr>
 <tr class="even">
 <td><a href="#directory">directory</a></td>
@@ -170,37 +194,37 @@
 <td><code>SetAccessTokenLifetime</code></td>
 <td>15 min</td>
 <td>Lifetime of OAuth / OIDC access tokens. Clients renew them with the refresh token.</td>
-<td><code>OpenIddictServerSetup.cs:48</code></td>
+<td><code>OpenIddictServerSetup.cs:49</code></td>
 </tr>
 <tr class="even">
 <td><code>SetAuthorizationCodeLifetime</code></td>
 <td>2 min</td>
 <td>Lifetime of an OAuth authorization code (between the redirect and the token request).</td>
-<td><code>OpenIddictServerSetup.cs:47</code></td>
+<td><code>OpenIddictServerSetup.cs:48</code></td>
 </tr>
 <tr class="odd">
 <td><code>SetDeviceCodeLifetime</code></td>
 <td>10 min</td>
 <td>Lifetime of a device code (RFC 8628).</td>
-<td><code>OpenIddictServerSetup.cs:51</code></td>
+<td><code>OpenIddictServerSetup.cs:52</code></td>
 </tr>
 <tr class="even">
 <td><code>SetIdentityTokenLifetime</code></td>
 <td>15 min</td>
 <td>Lifetime of OIDC ID tokens.</td>
-<td><code>OpenIddictServerSetup.cs:49</code></td>
+<td><code>OpenIddictServerSetup.cs:50</code></td>
 </tr>
 <tr class="odd">
 <td><code>SetRefreshTokenLifetime</code></td>
 <td>14 days</td>
 <td>Lifetime of a refresh token. Each refresh returns a new one, which gets a new lifetime. A refresh is also refused once the user's Nexid session has ended.</td>
-<td><code>OpenIddictServerSetup.cs:50</code></td>
+<td><code>OpenIddictServerSetup.cs:51</code></td>
 </tr>
 <tr class="even">
 <td><code>SetUserCodeLifetime</code></td>
 <td>10 min</td>
 <td>Lifetime of the user code shown by a device.</td>
-<td><code>OpenIddictServerSetup.cs:52</code></td>
+<td><code>OpenIddictServerSetup.cs:53</code></td>
 </tr>
 </tbody>
 </table></div>
@@ -396,6 +420,132 @@
 </tr>
 </tbody>
 </table></div>
+<h2 id="nexidbioinfrastructure"><a class="anchor" href="#nexidbioinfrastructure" aria-hidden="true">#</a>Nexid.Bio.Infrastructure</h2>
+<p>In <code>src/SideCar/Biometrics/Nexid.Bio.Infrastructure/Embeddings</code>, <code>src/SideCar/Biometrics/Nexid.Bio.Infrastructure/Imaging</code>, <code>src/SideCar/Biometrics/Nexid.Bio.Infrastructure/Security</code>, <code>src/SideCar/Biometrics/Nexid.Bio.Infrastructure/Workers</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Constant</th>
+<th>Value</th>
+<th>Meaning</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>AesGcmTemplateProtectorSecurity.NonceSize</code></td>
+<td>12</td>
+<td></td>
+<td><code>AesGcmTemplateProtectorSecurity.cs:19</code></td>
+</tr>
+<tr class="even">
+<td><code>AesGcmTemplateProtectorSecurity.TagSize</code></td>
+<td>16</td>
+<td></td>
+<td><code>AesGcmTemplateProtectorSecurity.cs:20</code></td>
+</tr>
+<tr class="odd">
+<td><code>EmbeddingCodecEmbeddings.HeaderSize</code></td>
+<td>8</td>
+<td></td>
+<td><code>EmbeddingCodecEmbeddings.cs:9</code></td>
+</tr>
+<tr class="even">
+<td><code>ImageQualityAssessorImaging.AnalysisMaxSide</code></td>
+<td>640</td>
+<td></td>
+<td><code>ImageQualityAssessorImaging.cs:15</code></td>
+</tr>
+<tr class="odd">
+<td><code>TemplateRewrapWorker.BatchSize</code></td>
+<td>500</td>
+<td></td>
+<td><code>TemplateRewrapWorker.cs:25</code></td>
+</tr>
+<tr class="even">
+<td><code>TemplateRewrapWorker.LeaseTtl</code></td>
+<td>5 min</td>
+<td></td>
+<td><code>TemplateRewrapWorker.cs:26</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="nexidbiomodality"><a class="anchor" href="#nexidbiomodality" aria-hidden="true">#</a>Nexid.Bio.Modality</h2>
+<p>In <code>src/SideCar/Biometrics/Nexid.Bio.Modality/Hosting</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Constant</th>
+<th>Value</th>
+<th>Meaning</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>ApiLimitsHosting.MaxFileBytes</code></td>
+<td><code>10L * 1024 * 1024</code></td>
+<td></td>
+<td><code>ApiLimitsHosting.cs:7</code></td>
+</tr>
+<tr class="even">
+<td><code>ApiLimitsHosting.MaxFiles</code></td>
+<td>32</td>
+<td></td>
+<td><code>ApiLimitsHosting.cs:6</code></td>
+</tr>
+<tr class="odd">
+<td><code>ApiLimitsHosting.MaxRequestBytes</code></td>
+<td><code>MaxFiles * MaxFileBytes + 1024 * 1024</code></td>
+<td></td>
+<td><code>ApiLimitsHosting.cs:8</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="nexidbiosharedkernel"><a class="anchor" href="#nexidbiosharedkernel" aria-hidden="true">#</a>Nexid.Bio.SharedKernel</h2>
+<p>In <code>src/SideCar/Biometrics/Nexid.Bio.SharedKernel</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Constant</th>
+<th>Value</th>
+<th>Meaning</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>BiometricOperation.ActorMaxLength</code></td>
+<td>200</td>
+<td></td>
+<td><code>BiometricOperation.cs:12</code></td>
+</tr>
+<tr class="even">
+<td><code>BiometricOperation.ReasonCodeMaxLength</code></td>
+<td>100</td>
+<td></td>
+<td><code>BiometricOperation.cs:11</code></td>
+</tr>
+<tr class="odd">
+<td><code>BiometricTemplate.AlgorithmMaxLength</code></td>
+<td>64</td>
+<td></td>
+<td><code>BiometricTemplate.cs:11</code></td>
+</tr>
+<tr class="even">
+<td><code>BiometricTemplate.KeyIdMaxLength</code></td>
+<td>64</td>
+<td></td>
+<td><code>BiometricTemplate.cs:12</code></td>
+</tr>
+<tr class="odd">
+<td><code>SubjectReplica.ExternalIdMaxLength</code></td>
+<td>128</td>
+<td></td>
+<td><code>SubjectReplica.cs:11</code></td>
+</tr>
+</tbody>
+</table></div>
 <h2 id="nexidcommonapplication-all-services"><a class="anchor" href="#nexidcommonapplication-all-services" aria-hidden="true">#</a>Nexid.Common.Application (all services)</h2>
 <p>In <code>src/SideCar/Common/Nexid.Common.Application/Cqrs</code>.</p>
 <div class="table-wrap"><table>
@@ -497,6 +647,50 @@
 <td>12</td>
 <td>Delivery attempts before a webhook delivery is marked failed.</td>
 <td><code>WebhookDispatcherWorkers.cs:26</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="authbiometric"><a class="anchor" href="#authbiometric" aria-hidden="true">#</a>auth.biometric</h2>
+<p>In <code>src/Services/Auth.Biometric/Nexid.Auth.Biometric.Api</code>, <code>src/Services/Auth.Biometric/Nexid.Auth.Biometric.Domain</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Constant</th>
+<th>Value</th>
+<th>Meaning</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>BiometricFormReader.MaxFileBytes</code></td>
+<td><code>10L * 1024 * 1024</code></td>
+<td></td>
+<td><code>BiometricFormReader.cs:12</code></td>
+</tr>
+<tr class="even">
+<td><code>BiometricFormReader.MaxFiles</code></td>
+<td>32</td>
+<td></td>
+<td><code>BiometricFormReader.cs:11</code></td>
+</tr>
+<tr class="odd">
+<td><code>BiometricFormReader.MaxRequestBytes</code></td>
+<td><code>MaxFiles * MaxFileBytes + 1024 * 1024</code></td>
+<td></td>
+<td><code>BiometricFormReader.cs:13</code></td>
+</tr>
+<tr class="even">
+<td><code>BiometricLoginPolicy.MaxIdentifyMargin</code></td>
+<td>0.5</td>
+<td></td>
+<td><code>BiometricLoginPolicy.cs:12</code></td>
+</tr>
+<tr class="odd">
+<td><code>BiometricLoginPolicy.MinIdentifyMargin</code></td>
+<td>0.0</td>
+<td></td>
+<td><code>BiometricLoginPolicy.cs:11</code></td>
 </tr>
 </tbody>
 </table></div>
@@ -655,6 +849,52 @@
 <td>1,000</td>
 <td>Most tuple writes and deletes in one request.</td>
 <td><code>TupleFeatures.cs:29</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="bioface"><a class="anchor" href="#bioface" aria-hidden="true">#</a>bio.face</h2>
+<p>In <code>src/Services/Bio.Face/Nexid.Bio.Face.Infrastructure/Engine</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Constant</th>
+<th>Value</th>
+<th>Meaning</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>OnnxFaceEngine.AlignedSize</code></td>
+<td>112</td>
+<td></td>
+<td><code>OnnxFaceEngine.cs:20</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="biosubjects"><a class="anchor" href="#biosubjects" aria-hidden="true">#</a>bio.subjects</h2>
+<p>In <code>src/Services/Bio.Subjects/Nexid.Bio.Subjects.Domain</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Constant</th>
+<th>Value</th>
+<th>Meaning</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>BiometricSubject.DisplayNameMaxLength</code></td>
+<td>200</td>
+<td></td>
+<td><code>BiometricSubject.cs:14</code></td>
+</tr>
+<tr class="even">
+<td><code>BiometricSubject.ExternalIdMaxLength</code></td>
+<td>128</td>
+<td></td>
+<td><code>BiometricSubject.cs:13</code></td>
 </tr>
 </tbody>
 </table></div>
@@ -984,7 +1224,7 @@
 </table></div>
 </article>
     <nav class="pager"><a class="prev" href="server.html"><small>Previous</small>Server settings</a><a class="next" href="web-console.html"><small>Next</small>Web console</a></nav>
-    <footer class="sitefoot"><span>Nexid 1.5.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../configuration/fixed-in-code.md">View source</a></span></footer>
+    <footer class="sitefoot"><span>Nexid 1.6.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../configuration/fixed-in-code.md">View source</a></span></footer>
   </main>
 </div>
 <div class="viewer" id="viewer" hidden>
