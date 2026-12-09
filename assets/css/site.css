@@ -119,6 +119,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); color: var(--fg); line-height: 1
 .page-head h1 { font-size: 38px; font-weight: 500; margin: 0; }
 .guide-cat { margin-top: 38px; }
 .guide-cat h2 { font-size: 24px; font-weight: 500; margin: 0; }
+.guide-sub { font-size: 16px; font-weight: 600; margin: 22px 0 0; color: var(--fg-soft); }
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 16px; margin-top: 14px; }
 .card { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: var(--radius); background: var(--bg-raised); color: var(--fg); min-height: 118px; transition: box-shadow .15s, transform .15s; }
 .card:hover { text-decoration: none; box-shadow: var(--shadow); transform: translateY(-1px); }
@@ -131,6 +132,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); color: var(--fg); line-height: 1
 .side-title { padding: 0 24px 12px; font-weight: 600; }
 .side-cat { padding: 14px 24px 6px; font-size: 12px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
 .sidenav ul { list-style: none; margin: 0; padding: 0; }
+.sidenav li.side-sub { padding: 10px 24px 3px 26px; font-size: 12.5px; font-weight: 600; color: var(--fg); }
 .sidenav li a { display: block; padding: 5px 24px 5px 26px; color: var(--fg-soft); border-left: 3px solid transparent; }
 .sidenav li a:hover { color: var(--accent); background: var(--bg-alt); text-decoration: none; }
 .sidenav li a.current { color: var(--accent); border-left-color: var(--accent); background: var(--accent-soft); font-weight: 600; }
