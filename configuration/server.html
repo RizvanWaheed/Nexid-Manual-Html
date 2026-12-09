@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Server settings - Nexid 1.7.0</title>
+<title>Server settings - Nexid 1.8.0</title>
 <meta name="description" content="Every .NET setting with its default in code, in appsettings.json and appsettings.Development.json, and the value the container deployments set.">
 <script>try{var t=localStorage.getItem("nexid-docs-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="../assets/css/site.css">
@@ -17,19 +17,19 @@
   <div class="masthead-inner">
     <button type="button" class="icon-btn menu-btn" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <a class="brand" href="../index.html"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="currentColor" d="M16 2 4 7v8c0 7.4 5.1 13.6 12 15 6.9-1.4 12-7.6 12-15V7L16 2zm-2 21-6-6 2.1-2.1L14 18.8l7.9-7.9L24 13l-10 10z"/></svg></span><span class="brand-name">Nexid</span></a>
-    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="../reference/admin-rest-api.html">API</a><a href="index.html" class="active">Configuration</a><a href="../release-notes/1.7.0.html">Release notes</a></nav>
+    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="../reference/admin-rest-api.html">API</a><a href="index.html" class="active">Configuration</a><a href="../release-notes/1.8.0.html">Release notes</a></nav>
     <div class="search">
       <span class="search-icon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m20 20-3.5-3.5"/></svg></span>
       <input type="search" id="search" placeholder="Search documentation" autocomplete="off" aria-label="Search documentation">
       <kbd>/</kbd>
       <div class="search-results" id="search-results" role="listbox" hidden></div>
     </div>
-    <span class="version" title="Documentation version">1.7.0</span>
+    <span class="version" title="Documentation version">1.8.0</span>
     <button type="button" class="icon-btn theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="i-moon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="i-sun"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg></span></button>
   </div>
 </header>
 <div class="guide-layout">
-  <aside class="sidenav" id="sidenav" aria-label="Configuration"><div class="side-cat">Default configuration</div><ul><li><a href="index.html">Overview</a></li><li><a href="server.html" class="current" aria-current="page">Server settings</a><div class="side-toc"><ul class="toc-list"><li><a href="#summary">Summary</a></li><li><a href="#settings-by-section">Settings by section</a><ul><li><a href="#authzauthentication">Authz:Authentication</a></li><li><a href="#authzdecision">Authz:Decision</a></li><li><a href="#authzengine">Authz:Engine</a></li><li><a href="#authzgroups">Authz:Groups</a></li><li><a href="#authzinternal">Authz:Internal</a></li><li><a href="#authzrebac">Authz:Rebac</a></li><li><a href="#cache">Cache</a></li><li><a href="#database">Database</a></li><li><a href="#nexid">Nexid</a></li><li><a href="#nexidauthorization">Nexid:Authorization</a></li><li><a href="#nexidbiometricsapi">Nexid:Biometrics:Api</a></li><li><a href="#nexidbiometricspolicy">Nexid:Biometrics:Policy</a></li><li><a href="#nexidbootstrap">Nexid:Bootstrap</a></li><li><a href="#nexiddomainrouting">Nexid:DomainRouting</a></li><li><a href="#nexidinternal">Nexid:Internal</a></li><li><a href="#nexidldapserver">Nexid:LdapServer</a></li><li><a href="#nexidotp">Nexid:Otp</a></li><li><a href="#nexidradius">Nexid:Radius</a></li><li><a href="#nexidretention">Nexid:Retention</a></li><li><a href="#nexidsigning">Nexid:Signing</a></li><li><a href="#nexidsmtp">Nexid:Smtp</a></li><li><a href="#nexidwebauthn">Nexid:WebAuthn</a></li><li><a href="#nexidauthz">NexidAuthz</a></li></ul></li><li><a href="#keys-the-code-reads-directly">Keys the code reads directly</a></li><li><a href="#other-keys-in-the-appsettings-files">Other keys in the appsettings files</a></li><li><a href="#values-set-by-the-container-deployments">Values set by the container deployments</a><ul><li><a href="#database-containers">Database containers</a></li></ul></li><li><a href="#dotnet-run-launchsettingsjson">dotnet run (launchSettings.json)</a></li><li><a href="#aspire-apphost">Aspire AppHost</a></li></ul></div></li><li><a href="fixed-in-code.html">Fixed in code</a></li><li><a href="web-console.html">Web console</a></li><li><a href="kubernetes.html">Kubernetes</a></li></ul></aside>
+  <aside class="sidenav" id="sidenav" aria-label="Configuration"><div class="side-cat">Default configuration</div><ul><li><a href="index.html">Overview</a></li><li><a href="server.html" class="current" aria-current="page">Server settings</a><div class="side-toc"><ul class="toc-list"><li><a href="#summary">Summary</a></li><li><a href="#settings-by-section">Settings by section</a><ul><li><a href="#authzauthentication">Authz:Authentication</a></li><li><a href="#authzdecision">Authz:Decision</a></li><li><a href="#authzengine">Authz:Engine</a></li><li><a href="#authzgroups">Authz:Groups</a></li><li><a href="#authzinternal">Authz:Internal</a></li><li><a href="#authzrebac">Authz:Rebac</a></li><li><a href="#cache">Cache</a></li><li><a href="#database">Database</a></li><li><a href="#nexid">Nexid</a></li><li><a href="#nexidauthorization">Nexid:Authorization</a></li><li><a href="#nexidbiometricsapi">Nexid:Biometrics:Api</a></li><li><a href="#nexidbiometricspolicy">Nexid:Biometrics:Policy</a></li><li><a href="#nexidbootstrap">Nexid:Bootstrap</a></li><li><a href="#nexiddomainrouting">Nexid:DomainRouting</a></li><li><a href="#nexidinternal">Nexid:Internal</a></li><li><a href="#nexidldapserver">Nexid:LdapServer</a></li><li><a href="#nexidoauth">Nexid:OAuth</a></li><li><a href="#nexidoauthciba">Nexid:OAuth:Ciba</a></li><li><a href="#nexidoauthregistration">Nexid:OAuth:Registration</a></li><li><a href="#nexidoauthtokenexchange">Nexid:OAuth:TokenExchange</a></li><li><a href="#nexidotp">Nexid:Otp</a></li><li><a href="#nexidradius">Nexid:Radius</a></li><li><a href="#nexidresourceserver">Nexid:ResourceServer</a></li><li><a href="#nexidretention">Nexid:Retention</a></li><li><a href="#nexidsigning">Nexid:Signing</a></li><li><a href="#nexidsmtp">Nexid:Smtp</a></li><li><a href="#nexidwebauthn">Nexid:WebAuthn</a></li><li><a href="#nexidauthz">NexidAuthz</a></li></ul></li><li><a href="#keys-the-code-reads-directly">Keys the code reads directly</a></li><li><a href="#other-keys-in-the-appsettings-files">Other keys in the appsettings files</a></li><li><a href="#values-set-by-the-container-deployments">Values set by the container deployments</a><ul><li><a href="#database-containers">Database containers</a></li></ul></li><li><a href="#dotnet-run-launchsettingsjson">dotnet run (launchSettings.json)</a></li><li><a href="#aspire-apphost">Aspire AppHost</a></li></ul></div></li><li><a href="fixed-in-code.html">Fixed in code</a></li><li><a href="web-console.html">Web console</a></li><li><a href="kubernetes.html">Kubernetes</a></li></ul></aside>
   <main id="main" class="guide-main">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span class="sep">›</span><a href="index.html">Configuration</a><span class="sep">›</span><span>Server settings</span></nav>
     <header class="guide-head"><h1>Server settings</h1><p class="lead">Every .NET setting with its default in code, in appsettings.json and appsettings.Development.json, and the value the container deployments set.</p></header>
@@ -38,7 +38,7 @@
 </div></div>
 <p><strong>Legend.</strong> — not set. A value followed by services in brackets is set only for those services. The effective default names its source in brackets: <code>code</code>, <code>appsettings.json</code>, or both when they agree. <em>Deployments</em> says whether <code>docker-compose.yml</code> or <code>deploy/docker-stack.yml</code> set the key; the values are under <a href="#values-set-by-the-container-deployments">Values set by the container deployments</a>.</p>
 <h2 id="summary"><a class="anchor" href="#summary" aria-hidden="true">#</a>Summary</h2>
-<p>181 keys in 23 sections. <em>From code</em>: the default is the property initializer. <em>From appsettings</em>: <code>appsettings.json</code> sets it. <em>Not set</em>: empty unless you set it (optional, or required by the deployment).</p>
+<p>210 keys in 28 sections. <em>From code</em>: the default is the property initializer. <em>From appsettings</em>: <code>appsettings.json</code> sets it. <em>Not set</em>: empty unless you set it (optional, or required by the deployment).</p>
 <div class="table-wrap"><table>
 <thead>
 <tr class="header">
@@ -180,6 +180,38 @@
 <td>2</td>
 </tr>
 <tr class="odd">
+<td><a href="#nexidoauth">Nexid:OAuth</a></td>
+<td>oauth</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td><a href="#nexidoauthciba">Nexid:OAuth:Ciba</a></td>
+<td>oauth</td>
+<td>6</td>
+<td>6</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td><a href="#nexidoauthregistration">Nexid:OAuth:Registration</a></td>
+<td>oauth</td>
+<td>8</td>
+<td>7</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td><a href="#nexidoauthtokenexchange">Nexid:OAuth:TokenExchange</a></td>
+<td>oauth</td>
+<td>3</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr class="odd">
 <td><a href="#nexidotp">Nexid:Otp</a></td>
 <td>auth.otp</td>
 <td>32</td>
@@ -196,6 +228,14 @@
 <td>0</td>
 </tr>
 <tr class="odd">
+<td><a href="#nexidresourceserver">Nexid:ResourceServer</a></td>
+<td>applications using the .NET SDK (Nexid.Authz.Client)</td>
+<td>11</td>
+<td>5</td>
+<td>0</td>
+<td>6</td>
+</tr>
+<tr class="even">
 <td><a href="#nexidretention">Nexid:Retention</a></td>
 <td>audit</td>
 <td>3</td>
@@ -203,7 +243,7 @@
 <td>0</td>
 <td>0</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#nexidsigning">Nexid:Signing</a></td>
 <td>oidc, oauth</td>
 <td>4</td>
@@ -211,7 +251,7 @@
 <td>0</td>
 <td>4</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#nexidsmtp">Nexid:Smtp</a></td>
 <td>all identity services</td>
 <td>6</td>
@@ -219,7 +259,7 @@
 <td>0</td>
 <td>3</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#nexidwebauthn">Nexid:WebAuthn</a></td>
 <td>passkey</td>
 <td>3</td>
@@ -227,7 +267,7 @@
 <td>0</td>
 <td>0</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#nexidauthz">NexidAuthz</a></td>
 <td>applications using the .NET SDK (Nexid.Authz.Client)</td>
 <td>28</td>
@@ -1302,6 +1342,214 @@
 </tr>
 </tbody>
 </table></div>
+<h3 id="nexidoauth"><a class="anchor" href="#nexidoauth" aria-hidden="true">#</a>Nexid:OAuth</h3>
+<p>Read by: oauth. Defaults in <code>src/Services/Protocol.OAuth/Nexid.Protocol.OAuth.Application/Options/ResourceCatalogOptions.cs</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Key</th>
+<th>Default in code</th>
+<th>appsettings.json</th>
+<th>appsettings.<wbr>Development.json</th>
+<th>Deployments</th>
+<th>Effective default</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Nexid:OAuth:Resources</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="nexidoauthciba"><a class="anchor" href="#nexidoauthciba" aria-hidden="true">#</a>Nexid:OAuth:Ciba</h3>
+<p>Read by: oauth. Defaults in <code>src/Services/Protocol.OAuth/Nexid.Protocol.OAuth.Application/Options/CibaOptions.cs</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Key</th>
+<th>Default in code</th>
+<th>appsettings.json</th>
+<th>appsettings.<wbr>Development.json</th>
+<th>Deployments</th>
+<th>Effective default</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Nexid:OAuth:Ciba:Enabled</code></td>
+<td><code>true</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>true</code> (code)</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:OAuth:Ciba:MaxExpiry</code></td>
+<td><code>TimeSpan.FromMinutes(10)</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>TimeSpan.FromMinutes(10)</code> (code)</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:OAuth:Ciba:Interval</code></td>
+<td><code>5</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>5</code> (code)</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:OAuth:Ciba:MaxPendingPerUser</code></td>
+<td><code>3</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>3</code> (code)</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:OAuth:Ciba:NotificationTimeout</code></td>
+<td><code>TimeSpan.FromSeconds(5)</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>TimeSpan.FromSeconds(5)</code> (code)</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:OAuth:Ciba:AllowHttpLoopbackNotifications</code></td>
+<td><code>false</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>false</code> (code)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="nexidoauthregistration"><a class="anchor" href="#nexidoauthregistration" aria-hidden="true">#</a>Nexid:OAuth:Registration</h3>
+<p>Read by: oauth. Defaults in <code>src/Services/Protocol.OAuth/Nexid.Protocol.OAuth.Application/Options/ClientRegistrationOptions.cs</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Key</th>
+<th>Default in code</th>
+<th>appsettings.json</th>
+<th>appsettings.<wbr>Development.json</th>
+<th>Deployments</th>
+<th>Effective default</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Nexid:OAuth:Registration:Enabled</code></td>
+<td><code>true</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>true</code> (code)</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:OAuth:Registration:ClientMetadataDocuments</code></td>
+<td><code>true</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>true</code> (code)</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:OAuth:Registration:DefaultTenant</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:OAuth:Registration:MaxRegistrationsPerHour</code></td>
+<td><code>20</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>20</code> (code)</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:OAuth:Registration:MetadataDocumentTimeout</code></td>
+<td><code>TimeSpan.FromSeconds(5)</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>TimeSpan.FromSeconds(5)</code> (code)</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:OAuth:Registration:MetadataDocumentMaxBytes</code></td>
+<td><code>5 * 1024</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>5 * 1024</code> (code)</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:OAuth:Registration:MetadataDocumentRefresh</code></td>
+<td><code>TimeSpan.FromHours(1)</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>TimeSpan.FromHours(1)</code> (code)</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:OAuth:Registration:AllowPrivateNetworks</code></td>
+<td><code>false</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>false</code> (code)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="nexidoauthtokenexchange"><a class="anchor" href="#nexidoauthtokenexchange" aria-hidden="true">#</a>Nexid:OAuth:TokenExchange</h3>
+<p>Read by: oauth. Defaults in <code>src/Services/Protocol.OAuth/Nexid.Protocol.OAuth.Application/Options/TokenExchangeOptions.cs</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Key</th>
+<th>Default in code</th>
+<th>appsettings.json</th>
+<th>appsettings.<wbr>Development.json</th>
+<th>Deployments</th>
+<th>Effective default</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Nexid:OAuth:TokenExchange:Enabled</code></td>
+<td><code>true</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>true</code> (code)</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:OAuth:TokenExchange:MaxDelegationDepth</code></td>
+<td><code>3</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>3</code> (code)</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:OAuth:TokenExchange:MaxLifetime</code></td>
+<td><code>TimeSpan.FromMinutes(15)</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>TimeSpan.FromMinutes(15)</code> (code)</td>
+</tr>
+</tbody>
+</table></div>
 <h3 id="nexidotp"><a class="anchor" href="#nexidotp" aria-hidden="true">#</a>Nexid:Otp</h3>
 <p>Read by: auth.otp. Defaults in <code>src/Services/Auth.Otp/Nexid.Auth.Otp.Application/Options/OtpSettingsOptions.cs</code>.</p>
 <div class="table-wrap"><table>
@@ -1619,6 +1867,110 @@
 <td>—</td>
 <td>—</td>
 <td><code>256</code> (code)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="nexidresourceserver"><a class="anchor" href="#nexidresourceserver" aria-hidden="true">#</a>Nexid:ResourceServer</h3>
+<p>Read by: applications using the .NET SDK (Nexid.Authz.Client). Defaults in <code>src/Sdk/Nexid.AspNetCore.ResourceServer/NexidResourceServerOptions.cs</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Key</th>
+<th>Default in code</th>
+<th>appsettings.json</th>
+<th>appsettings.<wbr>Development.json</th>
+<th>Deployments</th>
+<th>Effective default</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Nexid:ResourceServer:Authority</code></td>
+<td><code>""</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>""</code> (code)</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:ResourceServer:Resource</code></td>
+<td><code>""</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>""</code> (code)</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:ResourceServer:Scopes</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:ResourceServer:ResourceName</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:ResourceServer:DocumentationUrl</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:ResourceServer:PolicyUrl</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:ResourceServer:TermsUrl</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:ResourceServer:Organisation</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:ResourceServer:MetadataCacheDuration</code></td>
+<td><code>TimeSpan.FromMinutes(5)</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>TimeSpan.FromMinutes(5)</code> (code)</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:ResourceServer:AccessTokensOnly</code></td>
+<td><code>true</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>true</code> (code)</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:ResourceServer:RequireHttpsMetadata</code></td>
+<td><code>true</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><code>true</code> (code)</td>
 </tr>
 </tbody>
 </table></div>
@@ -3048,7 +3400,7 @@
 </table></div>
 </article>
     <nav class="pager"><a class="prev" href="index.html"><small>Previous</small>Default configuration</a><a class="next" href="fixed-in-code.html"><small>Next</small>Fixed in code</a></nav>
-    <footer class="sitefoot"><span>Nexid 1.7.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../configuration/server.md">View source</a></span></footer>
+    <footer class="sitefoot"><span>Nexid 1.8.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../configuration/server.md">View source</a></span></footer>
   </main>
 </div>
 <div class="viewer" id="viewer" hidden>
