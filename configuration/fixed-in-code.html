@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fixed in code - Nexid 1.7.0</title>
+<title>Fixed in code - Nexid 1.8.0</title>
 <meta name="description" content="Lifetimes, intervals and limits compiled into the .NET services: no setting changes them.">
 <script>try{var t=localStorage.getItem("nexid-docs-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="../assets/css/site.css">
@@ -17,19 +17,19 @@
   <div class="masthead-inner">
     <button type="button" class="icon-btn menu-btn" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <a class="brand" href="../index.html"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="currentColor" d="M16 2 4 7v8c0 7.4 5.1 13.6 12 15 6.9-1.4 12-7.6 12-15V7L16 2zm-2 21-6-6 2.1-2.1L14 18.8l7.9-7.9L24 13l-10 10z"/></svg></span><span class="brand-name">Nexid</span></a>
-    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="../reference/admin-rest-api.html">API</a><a href="index.html" class="active">Configuration</a><a href="../release-notes/1.7.0.html">Release notes</a></nav>
+    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="../reference/admin-rest-api.html">API</a><a href="index.html" class="active">Configuration</a><a href="../release-notes/1.8.0.html">Release notes</a></nav>
     <div class="search">
       <span class="search-icon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m20 20-3.5-3.5"/></svg></span>
       <input type="search" id="search" placeholder="Search documentation" autocomplete="off" aria-label="Search documentation">
       <kbd>/</kbd>
       <div class="search-results" id="search-results" role="listbox" hidden></div>
     </div>
-    <span class="version" title="Documentation version">1.7.0</span>
+    <span class="version" title="Documentation version">1.8.0</span>
     <button type="button" class="icon-btn theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="i-moon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="i-sun"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg></span></button>
   </div>
 </header>
 <div class="guide-layout">
-  <aside class="sidenav" id="sidenav" aria-label="Configuration"><div class="side-cat">Default configuration</div><ul><li><a href="index.html">Overview</a></li><li><a href="server.html">Server settings</a></li><li><a href="fixed-in-code.html" class="current" aria-current="page">Fixed in code</a><div class="side-toc"><ul class="toc-list"><li><a href="#openid-connect-and-oauth-tokens">OpenID Connect and OAuth tokens</a></li><li><a href="#nexidauthapplication-identity-services">Nexid.Auth.Application (identity services)</a></li><li><a href="#nexidauthinfrastructure-identity-services">Nexid.Auth.Infrastructure (identity services)</a></li><li><a href="#nexidauthzapplication-authorization-services">Nexid.Authz.Application (authorization services)</a></li><li><a href="#nexidauthzexpressions-authorization-services">Nexid.Authz.Expressions (authorization services)</a></li><li><a href="#nexidauthzinfrastructure-authorization-services">Nexid.Authz.Infrastructure (authorization services)</a></li><li><a href="#nexidauthzsharedkernel-authorization-services">Nexid.Authz.SharedKernel (authorization services)</a></li><li><a href="#nexidbioinfrastructure">Nexid.Bio.Infrastructure</a></li><li><a href="#nexidbiomodality">Nexid.Bio.Modality</a></li><li><a href="#nexidbiosharedkernel">Nexid.Bio.SharedKernel</a></li><li><a href="#nexidcommonapplication-all-services">Nexid.Common.Application (all services)</a></li><li><a href="#nexidcommoncaching-all-services">Nexid.Common.Caching (all services)</a></li><li><a href="#nexidcommoninfrastructure-all-services">Nexid.Common.Infrastructure (all services)</a></li><li><a href="#audit">audit</a></li><li><a href="#authbiometric">auth.biometric</a></li><li><a href="#authz-abac">authz-abac</a></li><li><a href="#authz-decision">authz-decision</a></li><li><a href="#authz-groups">authz-groups</a></li><li><a href="#authz-rebac">authz-rebac</a></li><li><a href="#bioface">bio.face</a></li><li><a href="#biosubjects">bio.subjects</a></li><li><a href="#directory">directory</a></li><li><a href="#gateway">gateway</a></li><li><a href="#ldap">ldap</a></li><li><a href="#ldapserver">ldapserver</a></li><li><a href="#oidc-oauth">oidc, oauth</a></li><li><a href="#privacy">privacy</a></li><li><a href="#radius">radius</a></li><li><a href="#saml">saml</a></li><li><a href="#scim">scim</a></li><li><a href="#session">session</a></li><li><a href="#tenant">tenant</a></li><li><a href="#totp">totp</a></li></ul></div></li><li><a href="web-console.html">Web console</a></li><li><a href="kubernetes.html">Kubernetes</a></li></ul></aside>
+  <aside class="sidenav" id="sidenav" aria-label="Configuration"><div class="side-cat">Default configuration</div><ul><li><a href="index.html">Overview</a></li><li><a href="server.html">Server settings</a></li><li><a href="fixed-in-code.html" class="current" aria-current="page">Fixed in code</a><div class="side-toc"><ul class="toc-list"><li><a href="#openid-connect-and-oauth-tokens">OpenID Connect and OAuth tokens</a></li><li><a href="#nexidauthapplication-identity-services">Nexid.Auth.Application (identity services)</a></li><li><a href="#nexidauthinfrastructure-identity-services">Nexid.Auth.Infrastructure (identity services)</a></li><li><a href="#nexidauthzapplication-authorization-services">Nexid.Authz.Application (authorization services)</a></li><li><a href="#nexidauthzexpressions-authorization-services">Nexid.Authz.Expressions (authorization services)</a></li><li><a href="#nexidauthzinfrastructure-authorization-services">Nexid.Authz.Infrastructure (authorization services)</a></li><li><a href="#nexidauthzsharedkernel-authorization-services">Nexid.Authz.SharedKernel (authorization services)</a></li><li><a href="#nexidbioinfrastructure">Nexid.Bio.Infrastructure</a></li><li><a href="#nexidbiomodality">Nexid.Bio.Modality</a></li><li><a href="#nexidbiosharedkernel">Nexid.Bio.SharedKernel</a></li><li><a href="#nexidcommonapplication-all-services">Nexid.Common.Application (all services)</a></li><li><a href="#nexidcommoncaching-all-services">Nexid.Common.Caching (all services)</a></li><li><a href="#nexidcommoninfrastructure-all-services">Nexid.Common.Infrastructure (all services)</a></li><li><a href="#audit">audit</a></li><li><a href="#authbiometric">auth.biometric</a></li><li><a href="#authz-abac">authz-abac</a></li><li><a href="#authz-decision">authz-decision</a></li><li><a href="#authz-groups">authz-groups</a></li><li><a href="#authz-rebac">authz-rebac</a></li><li><a href="#bioface">bio.face</a></li><li><a href="#biosubjects">bio.subjects</a></li><li><a href="#directory">directory</a></li><li><a href="#gateway">gateway</a></li><li><a href="#ldap">ldap</a></li><li><a href="#ldapserver">ldapserver</a></li><li><a href="#oauth">oauth</a></li><li><a href="#oidc-oauth">oidc, oauth</a></li><li><a href="#privacy">privacy</a></li><li><a href="#radius">radius</a></li><li><a href="#saml">saml</a></li><li><a href="#scim">scim</a></li><li><a href="#session">session</a></li><li><a href="#tenant">tenant</a></li><li><a href="#totp">totp</a></li></ul></div></li><li><a href="web-console.html">Web console</a></li><li><a href="kubernetes.html">Kubernetes</a></li></ul></aside>
   <main id="main" class="guide-main">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span class="sep">›</span><a href="index.html">Configuration</a><span class="sep">›</span><span>Fixed in code</span></nav>
     <header class="guide-head"><h1>Fixed in code</h1><p class="lead">Lifetimes, intervals and limits compiled into the .NET services: no setting changes them.</p></header>
@@ -145,34 +145,38 @@
 <td>2</td>
 </tr>
 <tr class="even">
+<td><a href="#oauth">oauth</a></td>
+<td>5</td>
+</tr>
+<tr class="odd">
 <td><a href="#oidc-oauth">oidc, oauth</a></td>
 <td>1</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#privacy">privacy</a></td>
 <td>1</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#radius">radius</a></td>
 <td>5</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#saml">saml</a></td>
 <td>5</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#scim">scim</a></td>
 <td>1</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#session">session</a></td>
 <td>1</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#tenant">tenant</a></td>
 <td>1</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#totp">totp</a></td>
 <td>4</td>
 </tr>
@@ -194,37 +198,37 @@
 <td><code>SetAccessTokenLifetime</code></td>
 <td>15 min</td>
 <td>Lifetime of OAuth / OIDC access tokens. Clients renew them with the refresh token.</td>
-<td><code>OpenIddictServerSetup.cs:49</code></td>
+<td><code>OpenIddictServerSetup.cs:69</code></td>
 </tr>
 <tr class="even">
 <td><code>SetAuthorizationCodeLifetime</code></td>
 <td>2 min</td>
 <td>Lifetime of an OAuth authorization code (between the redirect and the token request).</td>
-<td><code>OpenIddictServerSetup.cs:48</code></td>
+<td><code>OpenIddictServerSetup.cs:68</code></td>
 </tr>
 <tr class="odd">
 <td><code>SetDeviceCodeLifetime</code></td>
 <td>10 min</td>
 <td>Lifetime of a device code (RFC 8628).</td>
-<td><code>OpenIddictServerSetup.cs:52</code></td>
+<td><code>OpenIddictServerSetup.cs:72</code></td>
 </tr>
 <tr class="even">
 <td><code>SetIdentityTokenLifetime</code></td>
 <td>15 min</td>
 <td>Lifetime of OIDC ID tokens.</td>
-<td><code>OpenIddictServerSetup.cs:50</code></td>
+<td><code>OpenIddictServerSetup.cs:70</code></td>
 </tr>
 <tr class="odd">
 <td><code>SetRefreshTokenLifetime</code></td>
 <td>14 days</td>
 <td>Lifetime of a refresh token. Each refresh returns a new one, which gets a new lifetime. A refresh is also refused once the user's Nexid session has ended.</td>
-<td><code>OpenIddictServerSetup.cs:51</code></td>
+<td><code>OpenIddictServerSetup.cs:71</code></td>
 </tr>
 <tr class="even">
 <td><code>SetUserCodeLifetime</code></td>
 <td>10 min</td>
 <td>Lifetime of the user code shown by a device.</td>
-<td><code>OpenIddictServerSetup.cs:53</code></td>
+<td><code>OpenIddictServerSetup.cs:73</code></td>
 </tr>
 </tbody>
 </table></div>
@@ -996,6 +1000,50 @@
 </tr>
 </tbody>
 </table></div>
+<h2 id="oauth"><a class="anchor" href="#oauth" aria-hidden="true">#</a>oauth</h2>
+<p>In <code>src/Services/Protocol.OAuth/Nexid.Protocol.OAuth.Domain</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Constant</th>
+<th>Value</th>
+<th>Meaning</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>ApiResourcePolicy.MaxScopes</code></td>
+<td>50</td>
+<td></td>
+<td><code>ApiResourcePolicy.cs:9</code></td>
+</tr>
+<tr class="even">
+<td><code>CibaRules.MaxBindingMessage</code></td>
+<td>64</td>
+<td></td>
+<td><code>CibaRules.cs:23</code></td>
+</tr>
+<tr class="odd">
+<td><code>CibaRules.MaxUserCode</code></td>
+<td>32</td>
+<td></td>
+<td><code>CibaRules.cs:25</code></td>
+</tr>
+<tr class="even">
+<td><code>CibaRules.MinUserCode</code></td>
+<td>4</td>
+<td></td>
+<td><code>CibaRules.cs:24</code></td>
+</tr>
+<tr class="odd">
+<td><code>SelfRegistrationRules.MaxRedirectUris</code></td>
+<td>10</td>
+<td></td>
+<td><code>SelfRegistrationRules.cs:15</code></td>
+</tr>
+</tbody>
+</table></div>
 <h2 id="oidc-oauth"><a class="anchor" href="#oidc-oauth" aria-hidden="true">#</a>oidc, oauth</h2>
 <p>In <code>src/Services/Protocol.Shared/Nexid.Protocols.Saml.Core</code>.</p>
 <div class="table-wrap"><table>
@@ -1224,7 +1272,7 @@
 </table></div>
 </article>
     <nav class="pager"><a class="prev" href="server.html"><small>Previous</small>Server settings</a><a class="next" href="web-console.html"><small>Next</small>Web console</a></nav>
-    <footer class="sitefoot"><span>Nexid 1.7.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../configuration/fixed-in-code.md">View source</a></span></footer>
+    <footer class="sitefoot"><span>Nexid 1.8.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../configuration/fixed-in-code.md">View source</a></span></footer>
   </main>
 </div>
 <div class="viewer" id="viewer" hidden>

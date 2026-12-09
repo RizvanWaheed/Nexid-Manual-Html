@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>All configuration - Nexid 1.7.0</title>
+<title>All configuration - Nexid 1.8.0</title>
 <meta name="description" content="Every configuration key, its default and the services that read it.">
 <script>try{var t=localStorage.getItem("nexid-docs-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="../assets/css/site.css">
@@ -17,26 +17,26 @@
   <div class="masthead-inner">
     <button type="button" class="icon-btn menu-btn" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <a class="brand" href="../index.html"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="currentColor" d="M16 2 4 7v8c0 7.4 5.1 13.6 12 15 6.9-1.4 12-7.6 12-15V7L16 2zm-2 21-6-6 2.1-2.1L14 18.8l7.9-7.9L24 13l-10 10z"/></svg></span><span class="brand-name">Nexid</span></a>
-    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="admin-rest-api.html" class="active">API</a><a href="../configuration/index.html">Configuration</a><a href="../release-notes/1.7.0.html">Release notes</a></nav>
+    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="admin-rest-api.html" class="active">API</a><a href="../configuration/index.html">Configuration</a><a href="../release-notes/1.8.0.html">Release notes</a></nav>
     <div class="search">
       <span class="search-icon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m20 20-3.5-3.5"/></svg></span>
       <input type="search" id="search" placeholder="Search documentation" autocomplete="off" aria-label="Search documentation">
       <kbd>/</kbd>
       <div class="search-results" id="search-results" role="listbox" hidden></div>
     </div>
-    <span class="version" title="Documentation version">1.7.0</span>
+    <span class="version" title="Documentation version">1.8.0</span>
     <button type="button" class="icon-btn theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="i-moon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="i-sun"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg></span></button>
   </div>
 </header>
 <div class="book-layout">
   <aside class="booktoc" id="sidenav" aria-label="Table of contents">
-    <div class="booktoc-head"><div class="booktoc-product">Nexid 1.7.0</div><div class="booktoc-title">All configuration</div>
+    <div class="booktoc-head"><div class="booktoc-product">Nexid 1.8.0</div><div class="booktoc-title">All configuration</div>
       <input type="search" class="toc-filter" placeholder="Filter contents" aria-label="Filter table of contents"></div>
-    <ul class="toc-list numbered"><li><a href="#deployed-modules">Deployed modules</a></li><li><a href="#connection-strings-and-service-addresses">Connection strings and service addresses</a></li><li><a href="#environment-variables">Environment variables</a></li><li><a href="#authzauthentication">Authz:Authentication</a></li><li><a href="#authzdecision">Authz:Decision</a></li><li><a href="#authzengine">Authz:Engine</a></li><li><a href="#authzgroups">Authz:Groups</a></li><li><a href="#authzinternal">Authz:Internal</a></li><li><a href="#authzrebac">Authz:Rebac</a></li><li><a href="#cache">Cache</a></li><li><a href="#database">Database</a></li><li><a href="#nexid">Nexid</a></li><li><a href="#nexidauthorization">Nexid:Authorization</a></li><li><a href="#nexidbiometricsapi">Nexid:Biometrics:Api</a></li><li><a href="#nexidbiometricspolicy">Nexid:Biometrics:Policy</a></li><li><a href="#nexidbootstrap">Nexid:Bootstrap</a></li><li><a href="#nexiddomainrouting">Nexid:DomainRouting</a></li><li><a href="#nexidinternal">Nexid:Internal</a></li><li><a href="#nexidldapserver">Nexid:LdapServer</a></li><li><a href="#nexidotp">Nexid:Otp</a></li><li><a href="#nexidradius">Nexid:Radius</a></li><li><a href="#nexidretention">Nexid:Retention</a></li><li><a href="#nexidsigning">Nexid:Signing</a></li><li><a href="#nexidsmtp">Nexid:Smtp</a></li><li><a href="#nexidwebauthn">Nexid:WebAuthn</a></li><li><a href="#nexidauthz">NexidAuthz</a></li></ul>
+    <ul class="toc-list numbered"><li><a href="#deployed-modules">Deployed modules</a></li><li><a href="#connection-strings-and-service-addresses">Connection strings and service addresses</a></li><li><a href="#environment-variables">Environment variables</a></li><li><a href="#authzauthentication">Authz:Authentication</a></li><li><a href="#authzdecision">Authz:Decision</a></li><li><a href="#authzengine">Authz:Engine</a></li><li><a href="#authzgroups">Authz:Groups</a></li><li><a href="#authzinternal">Authz:Internal</a></li><li><a href="#authzrebac">Authz:Rebac</a></li><li><a href="#cache">Cache</a></li><li><a href="#database">Database</a></li><li><a href="#nexid">Nexid</a></li><li><a href="#nexidauthorization">Nexid:Authorization</a></li><li><a href="#nexidbiometricsapi">Nexid:Biometrics:Api</a></li><li><a href="#nexidbiometricspolicy">Nexid:Biometrics:Policy</a></li><li><a href="#nexidbootstrap">Nexid:Bootstrap</a></li><li><a href="#nexiddomainrouting">Nexid:DomainRouting</a></li><li><a href="#nexidinternal">Nexid:Internal</a></li><li><a href="#nexidldapserver">Nexid:LdapServer</a></li><li><a href="#nexidoauth">Nexid:OAuth</a></li><li><a href="#nexidoauthciba">Nexid:OAuth:Ciba</a></li><li><a href="#nexidoauthregistration">Nexid:OAuth:Registration</a></li><li><a href="#nexidoauthtokenexchange">Nexid:OAuth:TokenExchange</a></li><li><a href="#nexidotp">Nexid:Otp</a></li><li><a href="#nexidradius">Nexid:Radius</a></li><li><a href="#nexidresourceserver">Nexid:ResourceServer</a></li><li><a href="#nexidretention">Nexid:Retention</a></li><li><a href="#nexidsigning">Nexid:Signing</a></li><li><a href="#nexidsmtp">Nexid:Smtp</a></li><li><a href="#nexidwebauthn">Nexid:WebAuthn</a></li><li><a href="#nexidauthz">NexidAuthz</a></li></ul>
   </aside>
   <main id="main" class="book-main">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span class="sep">›</span><a href="../index.html">API documentation</a><span class="sep">›</span><span>All configuration</span></nav>
-    <header class="book-head"><div class="book-product">Nexid 1.7.0</div><h1>All configuration</h1><p class="lead">Every configuration key, its default and the services that read it.</p></header>
+    <header class="book-head"><div class="book-product">Nexid 1.8.0</div><h1>All configuration</h1><p class="lead">Every configuration key, its default and the services that read it.</p></header>
     <article class="content book"><p>Nexid uses standard ASP.NET Core configuration. Every key can be set in <code>appsettings.json</code>, as an environment variable (replace <code>:</code> with <code>__</code>, for example <code>Nexid__LdapServer__Port</code>), or on the command line. Environment variables override files.</p>
 <div class="admonition note"><div class="adm-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg><span>Note</span></div><div class="adm-body"><p>This reference is generated from the <code>*Options</code> classes by <code>docs/tools/gen_reference.py</code>. The <a href="../configuration/server.html">Configuration</a> tab shows, for each key, its default in code, the values in the appsettings files and what the deployment files set.</p>
 </div></div>
@@ -1010,6 +1010,174 @@
 </tr>
 </tbody>
 </table></div>
+<h2 id="nexidoauth"><a class="anchor" href="#nexidoauth" aria-hidden="true">#</a>Nexid:OAuth</h2>
+<p><code>Nexid:OAuth</code>: API resources (RFC 8707) defined by the installation. They appear in every organisation's Admin → API resources (or only in the organisations listed in <code>Tenants</code>), read-only, next to the ones the organisation adds itself — for APIs shared by all organisations, such as a hosted MCP server.</p>
+<p>Read by: <code>oauth</code>. Defined in <code>src/Services/Protocol.OAuth/Nexid.Protocol.OAuth.Application/Options/ResourceCatalogOptions.cs</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Key</th>
+<th>Default</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Nexid:OAuth:Resources</code></td>
+<td>—</td>
+<td>array of ApiResourceSeed</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="nexidoauthciba"><a class="anchor" href="#nexidoauthciba" aria-hidden="true">#</a>Nexid:OAuth:Ciba</h2>
+<p><code>Nexid:OAuth:Ciba</code>: OpenID Connect Client-Initiated Backchannel Authentication for the whole installation. Each organisation turns it on and chooses how its users are asked in Admin › Agent approvals.</p>
+<p>Read by: <code>oauth</code>. Defined in <code>src/Services/Protocol.OAuth/Nexid.Protocol.OAuth.Application/Options/CibaOptions.cs</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Key</th>
+<th>Default</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Nexid:OAuth:Ciba:Enabled</code></td>
+<td><code>true</code></td>
+<td>boolean</td>
+<td>Off: no backchannel authentication endpoint, whatever the organisations chose (and none advertised).</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:OAuth:Ciba:MaxExpiry</code></td>
+<td><code>TimeSpan.FromMinutes(10)</code></td>
+<td>string (duration)</td>
+<td>Longest lifetime of a request, whatever the client or the organisation asks.</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:OAuth:Ciba:Interval</code></td>
+<td><code>5</code></td>
+<td>integer</td>
+<td>Seconds a polling client waits between token requests (grows by 5 on <code>slow_down</code>).</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:OAuth:Ciba:MaxPendingPerUser</code></td>
+<td><code>3</code></td>
+<td>integer</td>
+<td>Pending requests one user can have at a time; more are refused (protects users from prompt floods).</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:OAuth:Ciba:NotificationTimeout</code></td>
+<td><code>TimeSpan.FromSeconds(5)</code></td>
+<td>string (duration)</td>
+<td>Ping mode: time allowed to deliver a notification to the client.</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:OAuth:Ciba:AllowHttpLoopbackNotifications</code></td>
+<td><code>false</code></td>
+<td>boolean</td>
+<td>Development only: allow http notification endpoints on loopback addresses.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="nexidoauthregistration"><a class="anchor" href="#nexidoauthregistration" aria-hidden="true">#</a>Nexid:OAuth:Registration</h2>
+<p><code>Nexid:OAuth:Registration</code>: OAuth 2.0 Dynamic Client Registration (RFC 7591/7592) and client ID metadata documents for the whole installation. Each organisation then chooses its own mode in Admin → Client registration.</p>
+<p>Read by: <code>oauth</code>. Defined in <code>src/Services/Protocol.OAuth/Nexid.Protocol.OAuth.Application/Options/ClientRegistrationOptions.cs</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Key</th>
+<th>Default</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Nexid:OAuth:Registration:Enabled</code></td>
+<td><code>true</code></td>
+<td>boolean</td>
+<td>Off: no registration endpoint and no metadata documents, whatever the organisations chose.</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:OAuth:Registration:ClientMetadataDocuments</code></td>
+<td><code>true</code></td>
+<td>boolean</td>
+<td>Off: client ID metadata documents are refused everywhere (and not advertised).</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:OAuth:Registration:DefaultTenant</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td>The organisation (slug) self-registering clients belong to when the request names none (no <code>?tenant=</code>, no organisation hostname, no initial access token). Empty: such registrations are refused.</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:OAuth:Registration:MaxRegistrationsPerHour</code></td>
+<td><code>20</code></td>
+<td>integer</td>
+<td>Registrations per client IP address per hour (each replica counts its own).</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:OAuth:Registration:MetadataDocumentTimeout</code></td>
+<td><code>TimeSpan.FromSeconds(5)</code></td>
+<td>string (duration)</td>
+<td>Metadata documents: time allowed to fetch one, largest accepted, and how long a fetched one is reused.</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:OAuth:Registration:MetadataDocumentMaxBytes</code></td>
+<td><code>5 * 1024</code></td>
+<td>integer</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:OAuth:Registration:MetadataDocumentRefresh</code></td>
+<td><code>TimeSpan.FromHours(1)</code></td>
+<td>string (duration)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>Nexid:OAuth:Registration:AllowPrivateNetworks</code></td>
+<td><code>false</code></td>
+<td>boolean</td>
+<td>Development only: allow metadata documents on private or loopback addresses (refused otherwise, against SSRF).</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="nexidoauthtokenexchange"><a class="anchor" href="#nexidoauthtokenexchange" aria-hidden="true">#</a>Nexid:OAuth:TokenExchange</h2>
+<p><code>Nexid:OAuth:TokenExchange</code>: limits of OAuth 2.0 Token Exchange (RFC 8693) for the whole installation.</p>
+<p>Read by: <code>oauth</code>. Defined in <code>src/Services/Protocol.OAuth/Nexid.Protocol.OAuth.Application/Options/TokenExchangeOptions.cs</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Key</th>
+<th>Default</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Nexid:OAuth:TokenExchange:Enabled</code></td>
+<td><code>true</code></td>
+<td>boolean</td>
+<td>Off: no client can exchange tokens, whatever its settings.</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:OAuth:TokenExchange:MaxDelegationDepth</code></td>
+<td><code>3</code></td>
+<td>integer</td>
+<td>Most actors one token may record (nested <code>act</code>): an agent calling an API calling an API… (1–10).</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:OAuth:TokenExchange:MaxLifetime</code></td>
+<td><code>TimeSpan.FromMinutes(15)</code></td>
+<td>string (duration)</td>
+<td>Longest lifetime of an exchanged token; it never outlives the subject token either.</td>
+</tr>
+</tbody>
+</table></div>
 <h2 id="nexidotp"><a class="anchor" href="#nexidotp" aria-hidden="true">#</a>Nexid:Otp</h2>
 <p>One-time codes, magic links and push approval (section <code>Nexid:Otp</code>). Organisations choose which methods they use (Admin → Settings → Sign-in methods); this section configures how codes are made and how they are delivered.</p>
 <p>Read by: <code>auth.otp</code>. Defined in <code>src/Services/Auth.Otp/Nexid.Auth.Otp.Application/Options/OtpSettingsOptions.cs</code>.</p>
@@ -1252,6 +1420,87 @@
 <td><code>256</code></td>
 <td>integer</td>
 <td>Concurrent Access-Requests being processed; excess datagrams are dropped (the NAS retransmits).</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="nexidresourceserver"><a class="anchor" href="#nexidresourceserver" aria-hidden="true">#</a>Nexid:ResourceServer</h2>
+<p>Configuration of an API protected by Nexid (section <code>Nexid:ResourceServer</code>).</p>
+<p>Read by: <code>authorization services</code>. Defined in <code>src/Sdk/Nexid.AspNetCore.ResourceServer/NexidResourceServerOptions.cs</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Key</th>
+<th>Default</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Nexid:ResourceServer:Authority</code></td>
+<td><code>""</code></td>
+<td>string</td>
+<td>Nexid's issuer, e.g. <code>https://id.contoso.com</code>. Keys and discovery are fetched from it.</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:ResourceServer:Resource</code></td>
+<td><code>""</code></td>
+<td>string</td>
+<td>This API's resource identifier (RFC 8707), exactly as registered in Admin → API resources, e.g. <code>https://mcp.contoso.com/mcp</code>. Tokens must carry it as their audience; it is also the public URL the metadata document is derived from.</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:ResourceServer:Scopes</code></td>
+<td>—</td>
+<td>array of string</td>
+<td>Scopes this API accepts (published as <code>scopes_supported</code>).</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:ResourceServer:ResourceName</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td>RFC 9728 optional fields.</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:ResourceServer:DocumentationUrl</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>Nexid:ResourceServer:PolicyUrl</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:ResourceServer:TermsUrl</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>Nexid:ResourceServer:Organisation</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td>The Nexid organisation (slug) the resource belongs to. When set, the metadata document is the one Nexid hosts for the resource (so changes made in the admin console reach clients without redeploying), cached for <code>MetadataCacheDuration</code>; the local settings above are the fallback when Nexid cannot be reached.</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:ResourceServer:MetadataCacheDuration</code></td>
+<td><code>TimeSpan.FromMinutes(5)</code></td>
+<td>string (duration)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>Nexid:ResourceServer:AccessTokensOnly</code></td>
+<td><code>true</code></td>
+<td>boolean</td>
+<td>Only access tokens (<code>typ: at+jwt</code>, RFC 9068), never ID tokens. On by default.</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:ResourceServer:RequireHttpsMetadata</code></td>
+<td><code>true</code></td>
+<td>boolean</td>
+<td>Off only for a local Nexid over plain http.</td>
 </tr>
 </tbody>
 </table></div>
@@ -1593,7 +1842,7 @@
 </tbody>
 </table></div>
 </article>
-    <footer class="sitefoot"><span>Nexid 1.7.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../reference/all-configuration.md">View source</a></span></footer>
+    <footer class="sitefoot"><span>Nexid 1.8.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../reference/all-configuration.md">View source</a></span></footer>
   </main>
 </div>
 <div class="viewer" id="viewer" hidden>

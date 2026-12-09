@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Administration REST API - Nexid 1.7.0</title>
+<title>Administration REST API - Nexid 1.8.0</title>
 <meta name="description" content="Manage users, groups, applications, identity sources, governance and audit over HTTP.">
 <script>try{var t=localStorage.getItem("nexid-docs-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="../assets/css/site.css">
@@ -17,31 +17,31 @@
   <div class="masthead-inner">
     <button type="button" class="icon-btn menu-btn" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <a class="brand" href="../index.html"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="currentColor" d="M16 2 4 7v8c0 7.4 5.1 13.6 12 15 6.9-1.4 12-7.6 12-15V7L16 2zm-2 21-6-6 2.1-2.1L14 18.8l7.9-7.9L24 13l-10 10z"/></svg></span><span class="brand-name">Nexid</span></a>
-    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="admin-rest-api.html" class="active">API</a><a href="../configuration/index.html">Configuration</a><a href="../release-notes/1.7.0.html">Release notes</a></nav>
+    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="admin-rest-api.html" class="active">API</a><a href="../configuration/index.html">Configuration</a><a href="../release-notes/1.8.0.html">Release notes</a></nav>
     <div class="search">
       <span class="search-icon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m20 20-3.5-3.5"/></svg></span>
       <input type="search" id="search" placeholder="Search documentation" autocomplete="off" aria-label="Search documentation">
       <kbd>/</kbd>
       <div class="search-results" id="search-results" role="listbox" hidden></div>
     </div>
-    <span class="version" title="Documentation version">1.7.0</span>
+    <span class="version" title="Documentation version">1.8.0</span>
     <button type="button" class="icon-btn theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="i-moon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="i-sun"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg></span></button>
   </div>
 </header>
 <div class="book-layout">
   <aside class="booktoc" id="sidenav" aria-label="Table of contents">
-    <div class="booktoc-head"><div class="booktoc-product">Nexid 1.7.0</div><div class="booktoc-title">Administration REST API</div>
+    <div class="booktoc-head"><div class="booktoc-product">Nexid 1.8.0</div><div class="booktoc-title">Administration REST API</div>
       <input type="search" class="toc-filter" placeholder="Filter contents" aria-label="Filter table of contents"></div>
-    <ul class="toc-list numbered"><li><a href="#overview">Overview</a></li><li><a href="#access-requests">Access requests</a></li><li><a href="#applications">Applications</a></li><li><a href="#appsappidassignments">apps/{appId}/assignments</a></li><li><a href="#appsappidclaims">apps/{appId}/claims</a></li><li><a href="#application-protocol-ldap">Application protocol: LDAP</a></li><li><a href="#application-protocol-oauth--oidc-client">Application protocol: OAuth / OIDC client</a></li><li><a href="#appsappidpolicy">apps/{appId}/policy</a></li><li><a href="#application-protocol-radius">Application protocol: RADIUS</a></li><li><a href="#application-roles">Application roles</a></li><li><a href="#application-protocol-saml-service-provider">Application protocol: SAML service provider</a></li><li><a href="#application-protocol-ws-federation">Application protocol: WS-Federation</a></li><li><a href="#audit-log">Audit log</a></li><li><a href="#biometrics">biometrics</a></li><li><a href="#groups">Groups</a></li><li><a href="#identity-providers-social-and-oidc">Identity providers (social and OIDC)</a></li><li><a href="#kerberos-realms">Kerberos realms</a></li><li><a href="#ldap--active-directory-connectors">LDAP / Active Directory connectors</a></li><li><a href="#privacy-dsar">Privacy (DSAR)</a></li><li><a href="#compliance-reports">Compliance reports</a></li><li><a href="#access-reviews">Access reviews</a></li><li><a href="#saml-signing-keys">SAML signing keys</a></li><li><a href="#saml-identity-providers">SAML identity providers</a></li><li><a href="#scim-clients">SCIM clients</a></li><li><a href="#sessions">Sessions</a></li><li><a href="#tenant-settings">Tenant settings</a></li><li><a href="#users">Users</a></li><li><a href="#user-passwords">User passwords</a></li><li><a href="#siem-webhooks">SIEM webhooks</a></li><li><a href="#schemas">Schemas</a></li></ul>
+    <ul class="toc-list numbered"><li><a href="#overview">Overview</a></li><li><a href="#access-requests">Access requests</a></li><li><a href="#api-resources">api-resources</a></li><li><a href="#applications">Applications</a></li><li><a href="#appsappidassignments">apps/{appId}/assignments</a></li><li><a href="#appsappidclaims">apps/{appId}/claims</a></li><li><a href="#application-protocol-ldap">Application protocol: LDAP</a></li><li><a href="#application-protocol-oauth--oidc-client">Application protocol: OAuth / OIDC client</a></li><li><a href="#appsappidpolicy">apps/{appId}/policy</a></li><li><a href="#application-protocol-radius">Application protocol: RADIUS</a></li><li><a href="#application-roles">Application roles</a></li><li><a href="#application-protocol-saml-service-provider">Application protocol: SAML service provider</a></li><li><a href="#application-protocol-ws-federation">Application protocol: WS-Federation</a></li><li><a href="#audit-log">Audit log</a></li><li><a href="#biometrics">biometrics</a></li><li><a href="#groups">Groups</a></li><li><a href="#identity-providers-social-and-oidc">Identity providers (social and OIDC)</a></li><li><a href="#kerberos-realms">Kerberos realms</a></li><li><a href="#ldap--active-directory-connectors">LDAP / Active Directory connectors</a></li><li><a href="#oauth">oauth</a></li><li><a href="#privacy-dsar">Privacy (DSAR)</a></li><li><a href="#compliance-reports">Compliance reports</a></li><li><a href="#access-reviews">Access reviews</a></li><li><a href="#saml-signing-keys">SAML signing keys</a></li><li><a href="#saml-identity-providers">SAML identity providers</a></li><li><a href="#scim-clients">SCIM clients</a></li><li><a href="#sessions">Sessions</a></li><li><a href="#tenant-settings">Tenant settings</a></li><li><a href="#users">Users</a></li><li><a href="#user-passwords">User passwords</a></li><li><a href="#siem-webhooks">SIEM webhooks</a></li><li><a href="#schemas">Schemas</a></li></ul>
   </aside>
   <main id="main" class="book-main">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span class="sep">›</span><a href="../index.html">API documentation</a><span class="sep">›</span><span>Administration REST API</span></nav>
-    <header class="book-head"><div class="book-product">Nexid 1.7.0</div><h1>Administration REST API</h1><p class="lead">Manage users, groups, applications, identity sources, governance and audit over HTTP.</p></header>
+    <header class="book-head"><div class="book-product">Nexid 1.8.0</div><h1>Administration REST API</h1><p class="lead">Manage users, groups, applications, identity sources, governance and audit over HTTP.</p></header>
     <article class="content book"><p>The Administration REST API is what the admin console uses. Every operation available in the console is available here.</p>
 <p><strong>Base URL</strong> <code>https://{host}/api/admin</code>. <strong>Authentication</strong> a signed-in administrator session (the <code>nexid_session</code> cookie) sent through the gateway. The tenant is always taken from the session, never from the request. A tenant administrator can act on a child tenant by sending <code>X-Nexid-Act-As: {childTenantId}</code>.</p>
 <p><strong>Roles</strong> <code>TenantAdmin</code> can call everything. <code>Auditor</code> can call every <code>GET</code> endpoint. Write operations by an auditor return <code>403</code>.</p>
 <p><strong>Conventions</strong> JSON bodies use camelCase. Enumerations are strings. Lists are paged with <code>page</code> (from 1) and <code>pageSize</code> (1–200, default 25) and return <code>{ items, total, page, pageSize }</code>. Errors use RFC 7807 problem details (<code>400</code> validation, <code>403</code> forbidden, <code>404</code> not found, <code>409</code> conflict).</p>
-<div class="admonition note"><div class="adm-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg><span>Note</span></div><div class="adm-body"><p>This reference is generated from the source by <code>docs/tools/gen_reference.py</code>. It lists 152 endpoints.</p>
+<div class="admonition note"><div class="adm-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg><span>Note</span></div><div class="adm-body"><p>This reference is generated from the source by <code>docs/tools/gen_reference.py</code>. It lists 165 endpoints.</p>
 </div></div>
 <h2 id="overview"><a class="anchor" href="#overview" aria-hidden="true">#</a>Overview</h2>
 <div class="table-wrap"><table>
@@ -59,84 +59,94 @@
 <td>2</td>
 </tr>
 <tr class="even">
+<td><a href="#resource-api-resources">api-resources</a></td>
+<td>DELETE, GET, POST, PUT</td>
+<td>4</td>
+</tr>
+<tr class="odd">
 <td><a href="#resource-apps">Applications</a></td>
 <td>DELETE, GET, POST, PUT</td>
 <td>5</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#resource-apps-appid-assignments">apps/{appId}/assignments</a></td>
 <td>GET</td>
 <td>1</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#resource-apps-appid-claims">apps/{appId}/claims</a></td>
 <td>PUT</td>
 <td>1</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#resource-apps-appid-ldap">Application protocol: LDAP</a></td>
 <td>DELETE, GET, POST, PUT</td>
 <td>5</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#resource-apps-appid-oauth">Application protocol: OAuth / OIDC client</a></td>
 <td>GET, POST, PUT</td>
 <td>4</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#resource-apps-appid-policy">apps/{appId}/policy</a></td>
 <td>PUT</td>
 <td>1</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#resource-apps-appid-radius">Application protocol: RADIUS</a></td>
 <td>DELETE, GET, POST, PUT</td>
 <td>5</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#resource-apps-appid-roles">Application roles</a></td>
 <td>DELETE, GET, POST, PUT</td>
 <td>4</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#resource-apps-appid-saml">Application protocol: SAML service provider</a></td>
 <td>GET, POST, PUT</td>
 <td>3</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#resource-apps-appid-wsfed">Application protocol: WS-Federation</a></td>
 <td>GET, PUT</td>
 <td>2</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#resource-audit">Audit log</a></td>
 <td>GET</td>
 <td>4</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#resource-biometrics">biometrics</a></td>
 <td>DELETE, GET, PATCH, POST, PUT</td>
 <td>8</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#resource-groups">Groups</a></td>
 <td>DELETE, GET, POST, PUT</td>
 <td>9</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#resource-identity-providers">Identity providers (social and OIDC)</a></td>
 <td>DELETE, GET, POST, PUT</td>
 <td>5</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#resource-kerberos">Kerberos realms</a></td>
 <td>DELETE, GET, POST, PUT</td>
 <td>4</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#resource-ldap">LDAP / Active Directory connectors</a></td>
 <td>DELETE, GET, POST, PUT</td>
 <td>6</td>
+</tr>
+<tr class="odd">
+<td><a href="#resource-oauth">oauth</a></td>
+<td>DELETE, GET, POST, PUT</td>
+<td>9</td>
 </tr>
 <tr class="even">
 <td><a href="#resource-privacy">Privacy (DSAR)</a></td>
@@ -290,6 +300,147 @@
 </tbody>
 </table></div>
 <p><strong>Request body</strong> <code>application/json</code>: <a href="#schema-decisioninputcontracts">DecisionInput</a></p>
+<p><strong>Response</strong> <code>204</code></p>
+<h2 id="api-resources"><a class="anchor" href="#api-resources" aria-hidden="true">#</a>api-resources</h2>
+<p><a id="resource-api-resources"></a></p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Path</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>GET</code></td>
+<td><a href="#GET--api-admin-api-resources"><code>/api/admin/api-resources</code></a></td>
+<td>List API resources (RFC 8707)</td>
+</tr>
+<tr class="even">
+<td><code>POST</code></td>
+<td><a href="#POST--api-admin-api-resources"><code>/api/admin/api-resources</code></a></td>
+<td>Add an API resource</td>
+</tr>
+<tr class="odd">
+<td><code>PUT</code></td>
+<td><a href="#PUT--api-admin-api-resources-id"><code>/api/admin/api-resources/{id}</code></a></td>
+<td>Update an API resource</td>
+</tr>
+<tr class="even">
+<td><code>DELETE</code></td>
+<td><a href="#DELETE--api-admin-api-resources-id"><code>/api/admin/api-resources/{id}</code></a></td>
+<td>Delete an API resource</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="list-api-resources-rfc-8707"><a class="anchor" href="#list-api-resources-rfc-8707" aria-hidden="true">#</a>List API resources (RFC 8707)</h3>
+<p><a id="GET--api-admin-api-resources"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">GET /api/admin/api-resources</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td><code>TenantAdmin</code> or <code>Auditor</code></td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>oauth</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Response</strong> <code>200</code>: array of <a href="#schema-apiresourceviewcontracts">ApiResourceView</a></p>
+<h3 id="add-an-api-resource"><a class="anchor" href="#add-an-api-resource" aria-hidden="true">#</a>Add an API resource</h3>
+<p><a id="POST--api-admin-api-resources"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">POST /api/admin/api-resources</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td><code>TenantAdmin</code></td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>oauth</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Request body</strong> <code>application/json</code>: <a href="#schema-apiresourceinputcontracts">ApiResourceInput</a></p>
+<p><strong>Response</strong> <code>201</code></p>
+<h3 id="update-an-api-resource"><a class="anchor" href="#update-an-api-resource" aria-hidden="true">#</a>Update an API resource</h3>
+<p><a id="PUT--api-admin-api-resources-id"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">PUT /api/admin/api-resources/{id}</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td><code>TenantAdmin</code></td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>oauth</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Parameters</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>In</th>
+<th>Type</th>
+<th>Required</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>id</code></td>
+<td>path</td>
+<td>string (uuid)</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Request body</strong> <code>application/json</code>: <a href="#schema-apiresourceinputcontracts">ApiResourceInput</a></p>
+<p><strong>Response</strong> <code>200</code></p>
+<h3 id="delete-an-api-resource"><a class="anchor" href="#delete-an-api-resource" aria-hidden="true">#</a>Delete an API resource</h3>
+<p><a id="DELETE--api-admin-api-resources-id"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">DELETE /api/admin/api-resources/{id}</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td><code>TenantAdmin</code></td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>oauth</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Parameters</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>In</th>
+<th>Type</th>
+<th>Required</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>id</code></td>
+<td>path</td>
+<td>string (uuid)</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
 <p><strong>Response</strong> <code>204</code></p>
 <h2 id="applications"><a class="anchor" href="#applications" aria-hidden="true">#</a>Applications</h2>
 <p><a id="resource-apps"></a></p>
@@ -3150,6 +3301,258 @@
 </tbody>
 </table></div>
 <p><strong>Response</strong> <code>200</code>: <a href="#schema-ldaptestresultcontracts">LdapTestResult</a></p>
+<h2 id="oauth"><a class="anchor" href="#oauth" aria-hidden="true">#</a>oauth</h2>
+<p><a id="resource-oauth"></a></p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Path</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>GET</code></td>
+<td><a href="#GET--api-admin-oauth-ciba"><code>/api/admin/oauth/ciba</code></a></td>
+<td>Agent approval (CIBA) rules</td>
+</tr>
+<tr class="even">
+<td><code>PUT</code></td>
+<td><a href="#PUT--api-admin-oauth-ciba"><code>/api/admin/oauth/ciba</code></a></td>
+<td>Update the agent approval (CIBA) rules</td>
+</tr>
+<tr class="odd">
+<td><code>GET</code></td>
+<td><a href="#GET--api-admin-oauth-registration"><code>/api/admin/oauth/registration</code></a></td>
+<td>Client registration rules</td>
+</tr>
+<tr class="even">
+<td><code>PUT</code></td>
+<td><a href="#PUT--api-admin-oauth-registration"><code>/api/admin/oauth/registration</code></a></td>
+<td>Update the client registration rules</td>
+</tr>
+<tr class="odd">
+<td><code>GET</code></td>
+<td><a href="#GET--api-admin-oauth-registration-clients"><code>/api/admin/oauth/registration/clients</code></a></td>
+<td>List self-registered clients</td>
+</tr>
+<tr class="even">
+<td><code>DELETE</code></td>
+<td><a href="#DELETE--api-admin-oauth-registration-clients-applicationid"><code>/api/admin/oauth/registration/clients/{applicationId}</code></a></td>
+<td>Delete a self-registered client</td>
+</tr>
+<tr class="odd">
+<td><code>GET</code></td>
+<td><a href="#GET--api-admin-oauth-registration-tokens"><code>/api/admin/oauth/registration/tokens</code></a></td>
+<td>List initial access tokens</td>
+</tr>
+<tr class="even">
+<td><code>POST</code></td>
+<td><a href="#POST--api-admin-oauth-registration-tokens"><code>/api/admin/oauth/registration/tokens</code></a></td>
+<td>Create an initial access token</td>
+</tr>
+<tr class="odd">
+<td><code>DELETE</code></td>
+<td><a href="#DELETE--api-admin-oauth-registration-tokens-id"><code>/api/admin/oauth/registration/tokens/{id}</code></a></td>
+<td>Revoke an initial access token</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="agent-approval-ciba-rules"><a class="anchor" href="#agent-approval-ciba-rules" aria-hidden="true">#</a>Agent approval (CIBA) rules</h3>
+<p><a id="GET--api-admin-oauth-ciba"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">GET /api/admin/oauth/ciba</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td><code>TenantAdmin</code> or <code>Auditor</code></td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>oauth</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Response</strong> <code>200</code>: <a href="#schema-cibapolicyviewcontracts">CibaPolicyView</a></p>
+<h3 id="update-the-agent-approval-ciba-rules"><a class="anchor" href="#update-the-agent-approval-ciba-rules" aria-hidden="true">#</a>Update the agent approval (CIBA) rules</h3>
+<p><a id="PUT--api-admin-oauth-ciba"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">PUT /api/admin/oauth/ciba</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td><code>TenantAdmin</code></td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>oauth</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Request body</strong> <code>application/json</code>: <a href="#schema-cibapolicyinputcontracts">CibaPolicyInput</a></p>
+<p><strong>Response</strong> <code>200</code></p>
+<h3 id="client-registration-rules"><a class="anchor" href="#client-registration-rules" aria-hidden="true">#</a>Client registration rules</h3>
+<p><a id="GET--api-admin-oauth-registration"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">GET /api/admin/oauth/registration</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td><code>TenantAdmin</code> or <code>Auditor</code></td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>oauth</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Response</strong> <code>200</code>: <a href="#schema-registrationpolicyviewcontracts">RegistrationPolicyView</a></p>
+<h3 id="update-the-client-registration-rules"><a class="anchor" href="#update-the-client-registration-rules" aria-hidden="true">#</a>Update the client registration rules</h3>
+<p><a id="PUT--api-admin-oauth-registration"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">PUT /api/admin/oauth/registration</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td><code>TenantAdmin</code></td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>oauth</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Request body</strong> <code>application/json</code>: <a href="#schema-registrationpolicyinputcontracts">RegistrationPolicyInput</a></p>
+<p><strong>Response</strong> <code>200</code></p>
+<h3 id="list-self-registered-clients"><a class="anchor" href="#list-self-registered-clients" aria-hidden="true">#</a>List self-registered clients</h3>
+<p><a id="GET--api-admin-oauth-registration-clients"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">GET /api/admin/oauth/registration/clients</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td><code>TenantAdmin</code> or <code>Auditor</code></td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>oauth</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Response</strong> <code>200</code>: array of <a href="#schema-selfregisteredclientviewcontracts">SelfRegisteredClientView</a></p>
+<h3 id="delete-a-self-registered-client"><a class="anchor" href="#delete-a-self-registered-client" aria-hidden="true">#</a>Delete a self-registered client</h3>
+<p><a id="DELETE--api-admin-oauth-registration-clients-applicationid"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">DELETE /api/admin/oauth/registration/clients/{applicationId}</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td><code>TenantAdmin</code></td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>oauth</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Parameters</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>In</th>
+<th>Type</th>
+<th>Required</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>applicationId</code></td>
+<td>path</td>
+<td>string (uuid)</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Response</strong> <code>204</code></p>
+<h3 id="list-initial-access-tokens"><a class="anchor" href="#list-initial-access-tokens" aria-hidden="true">#</a>List initial access tokens</h3>
+<p><a id="GET--api-admin-oauth-registration-tokens"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">GET /api/admin/oauth/registration/tokens</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td><code>TenantAdmin</code> or <code>Auditor</code></td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>oauth</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Response</strong> <code>200</code>: array of <a href="#schema-initialaccesstokenviewcontracts">InitialAccessTokenView</a></p>
+<h3 id="create-an-initial-access-token"><a class="anchor" href="#create-an-initial-access-token" aria-hidden="true">#</a>Create an initial access token</h3>
+<p><a id="POST--api-admin-oauth-registration-tokens"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">POST /api/admin/oauth/registration/tokens</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td><code>TenantAdmin</code></td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>oauth</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Request body</strong> <code>application/json</code>: <a href="#schema-initialaccesstokeninputcontracts">InitialAccessTokenInput</a></p>
+<p><strong>Response</strong> <code>201</code></p>
+<h3 id="revoke-an-initial-access-token"><a class="anchor" href="#revoke-an-initial-access-token" aria-hidden="true">#</a>Revoke an initial access token</h3>
+<p><a id="DELETE--api-admin-oauth-registration-tokens-id"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">DELETE /api/admin/oauth/registration/tokens/{id}</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td><code>TenantAdmin</code></td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>oauth</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Parameters</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>In</th>
+<th>Type</th>
+<th>Required</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>id</code></td>
+<td>path</td>
+<td>string (uuid)</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Response</strong> <code>204</code></p>
 <h2 id="privacy-dsar"><a class="anchor" href="#privacy-dsar" aria-hidden="true">#</a>Privacy (DSAR)</h2>
 <p><a id="resource-privacy"></a></p>
 <div class="table-wrap"><table>
@@ -6405,6 +6808,170 @@
 </tr>
 </tbody>
 </table></div>
+<h3 id="apiresourceinput"><a class="anchor" href="#apiresourceinput" aria-hidden="true">#</a>ApiResourceInput</h3>
+<p><a id="schema-apiresourceinputcontracts"></a></p>
+<p>C# type <code>ApiResourceInputContracts</code>.</p>
+<p>An API resource (RFC 8707) as an administrator defines it.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>identifier</code></td>
+<td>string</td>
+<td>yes</td>
+<td>Absolute https URI (or URN) clients send as <code>resource=</code>; it becomes the token audience.</td>
+</tr>
+<tr class="even">
+<td><code>name</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>description</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>scopes</code></td>
+<td>array of string, nullable</td>
+<td>no</td>
+<td>Scopes the API accepts; a token for it carries only these (plus <code>openid</code>, <code>offline_access</code>).</td>
+</tr>
+<tr class="odd">
+<td><code>enabled</code></td>
+<td>boolean</td>
+<td>no</td>
+<td>Default <code>true</code>.</td>
+</tr>
+<tr class="even">
+<td><code>documentationUrl</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td>RFC 9728 metadata: <code>resource_documentation</code>; likewise <code>resource_policy_uri</code>, <code>resource_tos_uri</code>.</td>
+</tr>
+<tr class="odd">
+<td><code>policyUrl</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>termsUrl</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>dynamicClients</code></td>
+<td>boolean</td>
+<td>no</td>
+<td>Default <code>false</code>.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="apiresourceview"><a class="anchor" href="#apiresourceview" aria-hidden="true">#</a>ApiResourceView</h3>
+<p><a id="schema-apiresourceviewcontracts"></a></p>
+<p>C# type <code>ApiResourceViewContracts</code>.</p>
+<p>An API resource with where it comes from (<code>admin</code>; <code>configuration</code> and <code>nexid</code> are read-only), how many applications may request it, and where its RFC 9728 metadata is hosted by Nexid.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>id</code></td>
+<td>string (uuid), nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>identifier</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>name</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>description</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>scopes</code></td>
+<td>array of string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>enabled</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>source</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>applications</code></td>
+<td>integer</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>documentationUrl</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>policyUrl</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>termsUrl</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>metadataUrl</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>dynamicClients</code></td>
+<td>boolean</td>
+<td>no</td>
+<td>Default <code>false</code>.</td>
+</tr>
+</tbody>
+</table></div>
 <h3 id="appdetailview"><a class="anchor" href="#appdetailview" aria-hidden="true">#</a>AppDetailView</h3>
 <p><a id="schema-appdetailviewcontracts"></a></p>
 <p>C# type <code>AppDetailViewContracts</code>.</p>
@@ -6526,6 +7093,12 @@
 <td>string, nullable</td>
 <td>no</td>
 <td></td>
+</tr>
+<tr class="odd">
+<td><code>source</code></td>
+<td>string</td>
+<td>no</td>
+<td>Default <code>"admin"</code>.</td>
 </tr>
 </tbody>
 </table></div>
@@ -7776,6 +8349,151 @@
 <tr class="odd">
 <td><code>grandchildren</code></td>
 <td>integer</td>
+<td>yes</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="cibapolicyinput"><a class="anchor" href="#cibapolicyinput" aria-hidden="true">#</a>CibaPolicyInput</h3>
+<p><a id="schema-cibapolicyinputcontracts"></a></p>
+<p>C# type <code>CibaPolicyInputContracts</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>enabled</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>push</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>email</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>sms</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>account</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>requireBindingMessage</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>defaultExpirySeconds</code></td>
+<td>integer</td>
+<td>yes</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="cibapolicyview"><a class="anchor" href="#cibapolicyview" aria-hidden="true">#</a>CibaPolicyView</h3>
+<p><a id="schema-cibapolicyviewcontracts"></a></p>
+<p>C# type <code>CibaPolicyViewContracts</code>.</p>
+<p>An organisation's CIBA rules, with the installation's switch and limits (read-only here).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>enabled</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>push</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>email</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>sms</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>account</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>requireBindingMessage</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>defaultExpirySeconds</code></td>
+<td>integer</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>installationEnabled</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>maxExpirySeconds</code></td>
+<td>integer</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>interval</code></td>
+<td>integer</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>maxPendingPerUser</code></td>
+<td>integer</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>endpoint</code></td>
+<td>string</td>
 <td>yes</td>
 <td></td>
 </tr>
@@ -9443,6 +10161,104 @@
 </tr>
 </tbody>
 </table></div>
+<h3 id="initialaccesstokeninput"><a class="anchor" href="#initialaccesstokeninput" aria-hidden="true">#</a>InitialAccessTokenInput</h3>
+<p><a id="schema-initialaccesstokeninputcontracts"></a></p>
+<p>C# type <code>InitialAccessTokenInputContracts</code>.</p>
+<p>A new initial access token (RFC 7591 §3): a name, and optionally an expiry and a number of registrations.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>name</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>expiresInDays</code></td>
+<td>integer, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>maxUses</code></td>
+<td>integer, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="initialaccesstokenview"><a class="anchor" href="#initialaccesstokenview" aria-hidden="true">#</a>InitialAccessTokenView</h3>
+<p><a id="schema-initialaccesstokenviewcontracts"></a></p>
+<p>C# type <code>InitialAccessTokenViewContracts</code>.</p>
+<p>An initial access token without its value (shown only once, at creation).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>id</code></td>
+<td>string (uuid)</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>name</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>createdAt</code></td>
+<td>string (date-time)</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>expiresAt</code></td>
+<td>string (date-time), nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>maxUses</code></td>
+<td>integer, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>uses</code></td>
+<td>integer</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>revokedAt</code></td>
+<td>string (date-time), nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>usable</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
 <h3 id="itemdecisioninput"><a class="anchor" href="#itemdecisioninput" aria-hidden="true">#</a>ItemDecisionInput</h3>
 <p><a id="schema-itemdecisioninputcontracts"></a></p>
 <p>C# type <code>ItemDecisionInputContracts</code>.</p>
@@ -10241,6 +11057,54 @@
 <td>no</td>
 <td>Scopes of the authorization services this client may request (<code>authz.check</code>, <code>authz.read</code>, <code>authz.admin</code>); tokens granted them carry the audience <code>nexid-authz</code>. Null or empty: none.</td>
 </tr>
+<tr class="even">
+<td><code>resources</code></td>
+<td>array of string, nullable</td>
+<td>no</td>
+<td>API resources (RFC 8707 identifiers) the client may request tokens for with <code>resource=</code>. Null: unchanged.</td>
+</tr>
+<tr class="odd">
+<td><code>tokenExchange</code></td>
+<td>boolean, nullable</td>
+<td>no</td>
+<td>RFC 8693: allow this client to exchange tokens (confidential clients only). Null: unchanged.</td>
+</tr>
+<tr class="even">
+<td><code>tokenExchangeMode</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td><code>delegation</code> (records the caller in <code>act</code>) or <code>impersonation</code>. Null: unchanged.</td>
+</tr>
+<tr class="odd">
+<td><code>servedResources</code></td>
+<td>array of string, nullable</td>
+<td>no</td>
+<td>API resources this client serves: tokens issued for them are the ones it may exchange. Null: unchanged.</td>
+</tr>
+<tr class="even">
+<td><code>ciba</code></td>
+<td>boolean, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>cibaDeliveryMode</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>cibaNotificationEndpoint</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>cibaUserCode</code></td>
+<td>boolean, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
 </tbody>
 </table></div>
 <h3 id="oauthsettingsview"><a class="anchor" href="#oauthsettingsview" aria-hidden="true">#</a>OAuthSettingsView</h3>
@@ -10303,6 +11167,54 @@
 <td>array of string, nullable</td>
 <td>no</td>
 <td></td>
+</tr>
+<tr class="odd">
+<td><code>resources</code></td>
+<td>array of string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>tokenExchange</code></td>
+<td>boolean</td>
+<td>no</td>
+<td>Default <code>false</code>.</td>
+</tr>
+<tr class="odd">
+<td><code>tokenExchangeMode</code></td>
+<td>string</td>
+<td>no</td>
+<td>Default <code>"delegation"</code>.</td>
+</tr>
+<tr class="even">
+<td><code>servedResources</code></td>
+<td>array of string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>ciba</code></td>
+<td>boolean</td>
+<td>no</td>
+<td>Default <code>false</code>.</td>
+</tr>
+<tr class="even">
+<td><code>cibaDeliveryMode</code></td>
+<td>string</td>
+<td>no</td>
+<td>Default <code>"poll"</code>.</td>
+</tr>
+<tr class="odd">
+<td><code>cibaNotificationEndpoint</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>cibaUserCode</code></td>
+<td>boolean</td>
+<td>no</td>
+<td>Default <code>false</code>.</td>
 </tr>
 </tbody>
 </table></div>
@@ -11202,6 +12114,110 @@
 </tr>
 </tbody>
 </table></div>
+<h3 id="registrationpolicyinput"><a class="anchor" href="#registrationpolicyinput" aria-hidden="true">#</a>RegistrationPolicyInput</h3>
+<p><a id="schema-registrationpolicyinputcontracts"></a></p>
+<p>C# type <code>RegistrationPolicyInputContracts</code>.</p>
+<p>An organisation's client-registration rules.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>mode</code></td>
+<td>string</td>
+<td>yes</td>
+<td><code>off</code>, <code>token</code> (initial access token required) or <code>open</code> (anonymous MCP clients, restricted).</td>
+</tr>
+<tr class="even">
+<td><code>clientMetadataDocuments</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>trustedClientDomains</code></td>
+<td>array of string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>unusedClientDays</code></td>
+<td>integer</td>
+<td>yes</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="registrationpolicyview"><a class="anchor" href="#registrationpolicyview" aria-hidden="true">#</a>RegistrationPolicyView</h3>
+<p><a id="schema-registrationpolicyviewcontracts"></a></p>
+<p>C# type <code>RegistrationPolicyViewContracts</code>.</p>
+<p>The rules, plus what the installation allows (<code>Nexid:OAuth:Registration</code>) and the endpoints clients use: an organisation cannot turn on what the installation has turned off.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>mode</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>clientMetadataDocuments</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>trustedClientDomains</code></td>
+<td>array of string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>unusedClientDays</code></td>
+<td>integer</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>installationEnabled</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>installationMetadataDocuments</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>isDefaultTenant</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>registrationEndpoint</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
 <h3 id="relyingpartyinput"><a class="anchor" href="#relyingpartyinput" aria-hidden="true">#</a>RelyingPartyInput</h3>
 <p><a id="schema-relyingpartyinputcontracts"></a></p>
 <p>C# type <code>RelyingPartyInputContracts</code>.</p>
@@ -11547,6 +12563,76 @@
 <tr class="odd">
 <td><code>clientSecret</code></td>
 <td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="selfregisteredclientview"><a class="anchor" href="#selfregisteredclientview" aria-hidden="true">#</a>SelfRegisteredClientView</h3>
+<p><a id="schema-selfregisteredclientviewcontracts"></a></p>
+<p>C# type <code>SelfRegisteredClientViewContracts</code>.</p>
+<p>A client that registered itself (<code>dynamic</code>) or is identified by its metadata document (<code>cimd</code>).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>applicationId</code></td>
+<td>string (uuid)</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>clientId</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>name</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>source</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>redirectUris</code></td>
+<td>array of string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>softwareId</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>createdAt</code></td>
+<td>string (date-time)</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>lastUsedAt</code></td>
+<td>string (date-time), nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>expiresAt</code></td>
+<td>string (date-time)</td>
 <td>yes</td>
 <td></td>
 </tr>
@@ -12929,7 +14015,7 @@
 <p><a id="schema-wsfedtokentype"></a></p>
 <p>Enumeration, serialised as a string: <code>Saml11</code>, <code>Saml20</code>.</p>
 </article>
-    <footer class="sitefoot"><span>Nexid 1.7.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../reference/admin-rest-api.md">View source</a></span></footer>
+    <footer class="sitefoot"><span>Nexid 1.8.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../reference/admin-rest-api.md">View source</a></span></footer>
   </main>
 </div>
 <div class="viewer" id="viewer" hidden>

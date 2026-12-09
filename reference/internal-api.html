@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Internal service API - Nexid 1.7.0</title>
+<title>Internal service API - Nexid 1.8.0</title>
 <meta name="description" content="Service-to-service endpoints on the backend network.">
 <script>try{var t=localStorage.getItem("nexid-docs-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="../assets/css/site.css">
@@ -17,28 +17,28 @@
   <div class="masthead-inner">
     <button type="button" class="icon-btn menu-btn" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <a class="brand" href="../index.html"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="currentColor" d="M16 2 4 7v8c0 7.4 5.1 13.6 12 15 6.9-1.4 12-7.6 12-15V7L16 2zm-2 21-6-6 2.1-2.1L14 18.8l7.9-7.9L24 13l-10 10z"/></svg></span><span class="brand-name">Nexid</span></a>
-    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="admin-rest-api.html" class="active">API</a><a href="../configuration/index.html">Configuration</a><a href="../release-notes/1.7.0.html">Release notes</a></nav>
+    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="admin-rest-api.html" class="active">API</a><a href="../configuration/index.html">Configuration</a><a href="../release-notes/1.8.0.html">Release notes</a></nav>
     <div class="search">
       <span class="search-icon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m20 20-3.5-3.5"/></svg></span>
       <input type="search" id="search" placeholder="Search documentation" autocomplete="off" aria-label="Search documentation">
       <kbd>/</kbd>
       <div class="search-results" id="search-results" role="listbox" hidden></div>
     </div>
-    <span class="version" title="Documentation version">1.7.0</span>
+    <span class="version" title="Documentation version">1.8.0</span>
     <button type="button" class="icon-btn theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="i-moon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="i-sun"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg></span></button>
   </div>
 </header>
 <div class="book-layout">
   <aside class="booktoc" id="sidenav" aria-label="Table of contents">
-    <div class="booktoc-head"><div class="booktoc-product">Nexid 1.7.0</div><div class="booktoc-title">Internal service API</div>
+    <div class="booktoc-head"><div class="booktoc-product">Nexid 1.8.0</div><div class="booktoc-title">Internal service API</div>
       <input type="search" class="toc-filter" placeholder="Filter contents" aria-label="Filter table of contents"></div>
-    <ul class="toc-list numbered"><li><a href="#overview">Overview</a></li><li><a href="#applications">applications</a></li><li><a href="#biometrics">biometrics</a></li><li><a href="#catalog">catalog</a></li><li><a href="#credentials">credentials</a></li><li><a href="#directory-sync">directory-sync</a></li><li><a href="#directory-view">directory-view</a></li><li><a href="#domain-routes">domain-routes</a></li><li><a href="#entitlements">entitlements</a></li><li><a href="#groups">Groups</a></li><li><a href="#identity-providers-social-and-oidc">Identity providers (social and OIDC)</a></li><li><a href="#ldap--active-directory-connectors">LDAP / Active Directory connectors</a></li><li><a href="#login-options">login-options</a></li><li><a href="#oauth">oauth</a></li><li><a href="#passwords">passwords</a></li><li><a href="#privacy-dsar">Privacy (DSAR)</a></li><li><a href="#provisioning">provisioning</a></li><li><a href="#compliance-reports">Compliance reports</a></li><li><a href="#sessions">Sessions</a></li><li><a href="#tenants">Tenants</a></li><li><a href="#totp">TOTP</a></li><li><a href="#users">Users</a></li><li><a href="#schemas">Schemas</a></li></ul>
+    <ul class="toc-list numbered"><li><a href="#overview">Overview</a></li><li><a href="#applications">applications</a></li><li><a href="#biometrics">biometrics</a></li><li><a href="#catalog">catalog</a></li><li><a href="#credentials">credentials</a></li><li><a href="#directory-sync">directory-sync</a></li><li><a href="#directory-view">directory-view</a></li><li><a href="#domain-routes">domain-routes</a></li><li><a href="#entitlements">entitlements</a></li><li><a href="#groups">Groups</a></li><li><a href="#identity-providers-social-and-oidc">Identity providers (social and OIDC)</a></li><li><a href="#ldap--active-directory-connectors">LDAP / Active Directory connectors</a></li><li><a href="#login-options">login-options</a></li><li><a href="#oauth">oauth</a></li><li><a href="#otp">otp</a></li><li><a href="#passwords">passwords</a></li><li><a href="#privacy-dsar">Privacy (DSAR)</a></li><li><a href="#provisioning">provisioning</a></li><li><a href="#compliance-reports">Compliance reports</a></li><li><a href="#sessions">Sessions</a></li><li><a href="#tenants">Tenants</a></li><li><a href="#totp">TOTP</a></li><li><a href="#users">Users</a></li><li><a href="#schemas">Schemas</a></li></ul>
   </aside>
   <main id="main" class="book-main">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span class="sep">›</span><a href="../index.html">API documentation</a><span class="sep">›</span><span>Internal service API</span></nav>
-    <header class="book-head"><div class="book-product">Nexid 1.7.0</div><h1>Internal service API</h1><p class="lead">Service-to-service endpoints on the backend network.</p></header>
+    <header class="book-head"><div class="book-product">Nexid 1.8.0</div><h1>Internal service API</h1><p class="lead">Service-to-service endpoints on the backend network.</p></header>
     <article class="content book"><p>Services call each other on <code>http://{service}:8080/internal/...</code> with a short-lived service token. These routes are excluded from the public API, blocked at NGINX (<code>location ^~ /internal/ { return 404; }</code>) and reachable only on the encrypted overlay network. They are documented for developers working on Nexid itself and are not a stable contract.</p>
-<div class="admonition note"><div class="adm-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg><span>Note</span></div><div class="adm-body"><p>This reference is generated from the source by <code>docs/tools/gen_reference.py</code>. It lists 64 endpoints.</p>
+<div class="admonition note"><div class="adm-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg><span>Note</span></div><div class="adm-body"><p>This reference is generated from the source by <code>docs/tools/gen_reference.py</code>. It lists 70 endpoints.</p>
 </div></div>
 <h2 id="overview"><a class="anchor" href="#overview" aria-hidden="true">#</a>Overview</h2>
 <div class="table-wrap"><table>
@@ -52,8 +52,8 @@
 <tbody>
 <tr class="odd">
 <td><a href="#resource-applications">applications</a></td>
-<td>GET, POST</td>
-<td>6</td>
+<td>DELETE, GET, POST, PUT</td>
+<td>9</td>
 </tr>
 <tr class="even">
 <td><a href="#resource-biometrics">biometrics</a></td>
@@ -113,44 +113,49 @@
 <tr class="odd">
 <td><a href="#resource-oauth">oauth</a></td>
 <td>POST</td>
-<td>1</td>
+<td>3</td>
 </tr>
 <tr class="even">
+<td><a href="#resource-otp">otp</a></td>
+<td>POST</td>
+<td>1</td>
+</tr>
+<tr class="odd">
 <td><a href="#resource-passwords">passwords</a></td>
 <td>GET, POST</td>
 <td>5</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#resource-privacy">Privacy (DSAR)</a></td>
 <td>GET</td>
 <td>1</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#resource-provisioning">provisioning</a></td>
 <td>GET, POST</td>
 <td>11</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#resource-reports">Compliance reports</a></td>
 <td>GET</td>
 <td>9</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#resource-sessions">Sessions</a></td>
 <td>GET, POST</td>
 <td>3</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#resource-tenants">Tenants</a></td>
 <td>GET</td>
 <td>4</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#resource-totp">TOTP</a></td>
 <td>GET, POST</td>
 <td>2</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#resource-users">Users</a></td>
 <td>GET, POST</td>
 <td>7</td>
@@ -174,26 +179,41 @@
 <td>Get by key</td>
 </tr>
 <tr class="even">
+<td><code>POST</code></td>
+<td><a href="#POST--internal-applications-dynamic"><code>/internal/applications/dynamic</code></a></td>
+<td>Create a self-registered application</td>
+</tr>
+<tr class="odd">
 <td><code>GET</code></td>
 <td><a href="#GET--internal-applications-reference"><code>/internal/applications/reference</code></a></td>
 <td>Get the tenant reference application</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>POST</code></td>
 <td><a href="#POST--internal-applications-reference"><code>/internal/applications/reference</code></a></td>
 <td>Create the tenant reference application</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>GET</code></td>
 <td><a href="#GET--internal-applications-id"><code>/internal/applications/{id}</code></a></td>
 <td>Get application</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>POST</code></td>
 <td><a href="#POST--internal-applications-id-decide"><code>/internal/applications/{id}/decide</code></a></td>
 <td>Policy decision for an application</td>
 </tr>
+<tr class="odd">
+<td><code>PUT</code></td>
+<td><a href="#PUT--internal-applications-id-dynamic"><code>/internal/applications/{id}/dynamic</code></a></td>
+<td>Update a self-registered application</td>
+</tr>
 <tr class="even">
+<td><code>DELETE</code></td>
+<td><a href="#DELETE--internal-applications-id-dynamic"><code>/internal/applications/{id}/dynamic</code></a></td>
+<td>Delete a self-registered application</td>
+</tr>
+<tr class="odd">
 <td><code>POST</code></td>
 <td><a href="#POST--internal-applications-id-protocol-key"><code>/internal/applications/{id}/protocol-key</code></a></td>
 <td>Register the protocol key of an application</td>
@@ -242,6 +262,24 @@
 </tbody>
 </table></div>
 <p><strong>Response</strong> <code>200</code></p>
+<h3 id="create-a-self-registered-application"><a class="anchor" href="#create-a-self-registered-application" aria-hidden="true">#</a>Create a self-registered application</h3>
+<p><a id="POST--internal-applications-dynamic"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">POST /internal/applications/dynamic</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td>service token (<code>nexid:{service}</code>)</td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>appregistry</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Request body</strong> <code>application/json</code>: <a href="#schema-createdynamicapprequestcontracts">CreateDynamicAppRequest</a></p>
+<p><strong>Response</strong> <code>200</code>: <a href="#schema-dynamicappdtocontracts">DynamicAppDto</a></p>
 <h3 id="get-the-tenant-reference-application"><a class="anchor" href="#get-the-tenant-reference-application" aria-hidden="true">#</a>Get the tenant reference application</h3>
 <p><a id="GET--internal-applications-reference"></a></p>
 <div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">GET /internal/applications/reference</span>
@@ -350,6 +388,79 @@
 </table></div>
 <p><strong>Request body</strong> <code>application/json</code>: <a href="#schema-apppolicyrequestcontracts">AppPolicyRequest</a></p>
 <p><strong>Response</strong> <code>200</code>: <a href="#schema-apppolicydecisioncontracts">AppPolicyDecision</a></p>
+<h3 id="update-a-self-registered-application"><a class="anchor" href="#update-a-self-registered-application" aria-hidden="true">#</a>Update a self-registered application</h3>
+<p><a id="PUT--internal-applications-id-dynamic"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">PUT /internal/applications/{id}/dynamic</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td>service token (<code>nexid:{service}</code>)</td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>appregistry</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Parameters</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>In</th>
+<th>Type</th>
+<th>Required</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>id</code></td>
+<td>path</td>
+<td>string (uuid)</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Request body</strong> <code>application/json</code>: <a href="#schema-updatedynamicapprequestcontracts">UpdateDynamicAppRequest</a></p>
+<p><strong>Response</strong> <code>204</code></p>
+<h3 id="delete-a-self-registered-application"><a class="anchor" href="#delete-a-self-registered-application" aria-hidden="true">#</a>Delete a self-registered application</h3>
+<p><a id="DELETE--internal-applications-id-dynamic"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">DELETE /internal/applications/{id}/dynamic</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td>service token (<code>nexid:{service}</code>)</td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>appregistry</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Parameters</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>In</th>
+<th>Type</th>
+<th>Required</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>id</code></td>
+<td>path</td>
+<td>string (uuid)</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Response</strong> <code>204</code></p>
 <h3 id="register-the-protocol-key-of-an-application"><a class="anchor" href="#register-the-protocol-key-of-an-application" aria-hidden="true">#</a>Register the protocol key of an application</h3>
 <p><a id="POST--internal-applications-id-protocol-key"></a></p>
 <div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">POST /internal/applications/{id}/protocol-key</span>
@@ -1011,11 +1122,76 @@
 <tbody>
 <tr class="odd">
 <td><code>POST</code></td>
+<td><a href="#POST--internal-oauth-ciba-id-decision"><code>/internal/oauth/ciba/{id}/decision</code></a></td>
+<td>Record an answer given on a phone</td>
+</tr>
+<tr class="even">
+<td><code>POST</code></td>
+<td><a href="#POST--internal-oauth-client-metadata-documents"><code>/internal/oauth/client-metadata-documents</code></a></td>
+<td>Register or refresh a client from its metadata document</td>
+</tr>
+<tr class="odd">
+<td><code>POST</code></td>
 <td><a href="#POST--internal-oauth-clients"><code>/internal/oauth/clients</code></a></td>
 <td>Create an OAuth client</td>
 </tr>
 </tbody>
 </table></div>
+<h3 id="record-an-answer-given-on-a-phone"><a class="anchor" href="#record-an-answer-given-on-a-phone" aria-hidden="true">#</a>Record an answer given on a phone</h3>
+<p><a id="POST--internal-oauth-ciba-id-decision"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">POST /internal/oauth/ciba/{id}/decision</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td>service token (<code>nexid:{service}</code>)</td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>oauth</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Parameters</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>In</th>
+<th>Type</th>
+<th>Required</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>id</code></td>
+<td>path</td>
+<td>string (uuid)</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Request body</strong> <code>application/json</code>: <a href="#schema-cibainternaldecisioncontracts">CibaInternalDecision</a></p>
+<p><strong>Response</strong> <code>200</code>: <a href="#schema-cibadecisionresultcontracts">CibaDecisionResult</a></p>
+<h3 id="register-or-refresh-a-client-from-its-metadata-document"><a class="anchor" href="#register-or-refresh-a-client-from-its-metadata-document" aria-hidden="true">#</a>Register or refresh a client from its metadata document</h3>
+<p><a id="POST--internal-oauth-client-metadata-documents"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">POST /internal/oauth/client-metadata-documents</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td>service token (<code>nexid:{service}</code>)</td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>oauth</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Request body</strong> <code>application/json</code>: <a href="#schema-metadatadocumentclientcontracts">MetadataDocumentClient</a></p>
+<p><strong>Response</strong> <code>200</code>: <a href="#schema-metadatadocumentresultcontracts">MetadataDocumentResult</a></p>
 <h3 id="create-an-oauth-client"><a class="anchor" href="#create-an-oauth-client" aria-hidden="true">#</a>Create an OAuth client</h3>
 <p><a id="POST--internal-oauth-clients"></a></p>
 <div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">POST /internal/oauth/clients</span>
@@ -1034,6 +1210,42 @@
 </table></div>
 <p><strong>Request body</strong> <code>application/json</code>: <a href="#schema-registeroauthclientrequestcontracts">RegisterOAuthClientRequest</a></p>
 <p><strong>Response</strong> <code>200</code>: <a href="#schema-oauthclientregisteredcontracts">OAuthClientRegistered</a></p>
+<h2 id="otp"><a class="anchor" href="#otp" aria-hidden="true">#</a>otp</h2>
+<p><a id="resource-otp"></a></p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Path</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>POST</code></td>
+<td><a href="#POST--internal-otp-approvals"><code>/internal/otp/approvals</code></a></td>
+<td>Reach a user about an approval request</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="reach-a-user-about-an-approval-request"><a class="anchor" href="#reach-a-user-about-an-approval-request" aria-hidden="true">#</a>Reach a user about an approval request</h3>
+<p><a id="POST--internal-otp-approvals"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">POST /internal/otp/approvals</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td>service token (<code>nexid:{service}</code>)</td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>auth.otp</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Request body</strong> <code>application/json</code>: <a href="#schema-approvalnotifyrequestcontracts">ApprovalNotifyRequest</a></p>
+<p><strong>Response</strong> <code>200</code>: <a href="#schema-approvalnotifyresultcontracts">ApprovalNotifyResult</a></p>
 <h2 id="passwords"><a class="anchor" href="#passwords" aria-hidden="true">#</a>passwords</h2>
 <p><a id="resource-passwords"></a></p>
 <div class="table-wrap"><table>
@@ -2791,6 +3003,116 @@
 <p><a id="schema-applicationkinddomain"></a></p>
 <p>C# type <code>ApplicationKindDomain</code>.</p>
 <p>Enumeration, serialised as a string: <code>Web</code>, <code>SinglePage</code>, <code>Native</code>, <code>Machine</code>.</p>
+<h3 id="approvalnotifyrequest"><a class="anchor" href="#approvalnotifyrequest" aria-hidden="true">#</a>ApprovalNotifyRequest</h3>
+<p><a id="schema-approvalnotifyrequestcontracts"></a></p>
+<p>C# type <code>ApprovalNotifyRequestContracts</code>.</p>
+<p>From the OAuth service: reach the user about a client's backchannel authentication request (CIBA) — push to their phones, and/or an e-mail or SMS with a link to My Account › Agent approvals.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>userId</code></td>
+<td>string (uuid)</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>requestId</code></td>
+<td>string (uuid)</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>clientName</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>bindingMessage</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>scopes</code></td>
+<td>array of string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>expiresAt</code></td>
+<td>string (date-time)</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>push</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>email</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>sms</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>link</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="approvalnotifyresult"><a class="anchor" href="#approvalnotifyresult" aria-hidden="true">#</a>ApprovalNotifyResult</h3>
+<p><a id="schema-approvalnotifyresultcontracts"></a></p>
+<p>C# type <code>ApprovalNotifyResultContracts</code>.</p>
+<p>How the user was reached: phones notified, e-mail sent, SMS sent.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>pushDevices</code></td>
+<td>integer</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>email</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>sms</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
 <h3 id="assignmentsource"><a class="anchor" href="#assignmentsource" aria-hidden="true">#</a>AssignmentSource</h3>
 <p><a id="schema-assignmentsourcedomain"></a></p>
 <p>C# type <code>AssignmentSourceDomain</code>.</p>
@@ -2907,6 +3229,68 @@
 </tr>
 </tbody>
 </table></div>
+<h3 id="cibadecisionresult"><a class="anchor" href="#cibadecisionresult" aria-hidden="true">#</a>CibaDecisionResult</h3>
+<p><a id="schema-cibadecisionresultcontracts"></a></p>
+<p>C# type <code>CibaDecisionResultContracts</code>.</p>
+<p>Whether an answer was recorded; otherwise the request was already answered or has expired.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>ok</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>error</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="cibainternaldecision"><a class="anchor" href="#cibainternaldecision" aria-hidden="true">#</a>CibaInternalDecision</h3>
+<p><a id="schema-cibainternaldecisioncontracts"></a></p>
+<p>C# type <code>CibaInternalDecisionContracts</code>.</p>
+<p>An answer given on a phone (OTP service, device-signed): the request, the user, approve or deny.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>userId</code></td>
+<td>string (uuid)</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>approve</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>via</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
 <h3 id="countdto"><a class="anchor" href="#countdto" aria-hidden="true">#</a>CountDto</h3>
 <p><a id="schema-countdtocontracts"></a></p>
 <p>C# type <code>CountDtoContracts</code>.</p>
@@ -2925,6 +3309,58 @@
 <td>integer</td>
 <td>yes</td>
 <td></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="createdynamicapprequest"><a class="anchor" href="#createdynamicapprequest" aria-hidden="true">#</a>CreateDynamicAppRequest</h3>
+<p><a id="schema-createdynamicapprequestcontracts"></a></p>
+<p>C# type <code>CreateDynamicAppRequestContracts</code>.</p>
+<p>The application behind a client that registered itself (RFC 7591) or is identified by a client metadata document: third-party by nature, so consent is always required.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>tenantId</code></td>
+<td>string (uuid)</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>displayName</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>logoUrl</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>privacyPolicyUrl</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>termsUrl</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>source</code></td>
+<td>string</td>
+<td>yes</td>
+<td><code>dynamic</code> (RFC 7591) or <code>cimd</code> (client ID metadata document).</td>
 </tr>
 </tbody>
 </table></div>
@@ -3545,6 +3981,27 @@
 </tr>
 </tbody>
 </table></div>
+<h3 id="dynamicappdto"><a class="anchor" href="#dynamicappdto" aria-hidden="true">#</a>DynamicAppDto</h3>
+<p><a id="schema-dynamicappdtocontracts"></a></p>
+<p>C# type <code>DynamicAppDtoContracts</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>id</code></td>
+<td>string (uuid)</td>
+<td>yes</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
 <h3 id="entitlementreportrow"><a class="anchor" href="#entitlementreportrow" aria-hidden="true">#</a>EntitlementReportRow</h3>
 <p><a id="schema-entitlementreportrowcontracts"></a></p>
 <p>C# type <code>EntitlementReportRowContracts</code>.</p>
@@ -3754,6 +4211,68 @@
 <p><a id="schema-loginmethodsdomain"></a></p>
 <p>C# type <code>LoginMethodsDomain</code>.</p>
 <p>Enumeration, serialised as a string: <code>None</code>, <code>Password</code>, <code>Passkey</code>, <code>Social</code>, <code>Ldap</code>, <code>Federation</code>, <code>Kerberos</code>, <code>Biometric</code>, <code>EmailLink</code>, <code>All</code>.</p>
+<h3 id="metadatadocumentclient"><a class="anchor" href="#metadatadocumentclient" aria-hidden="true">#</a>MetadataDocumentClient</h3>
+<p><a id="schema-metadatadocumentclientcontracts"></a></p>
+<p>C# type <code>MetadataDocumentClientContracts</code>.</p>
+<p>Internal: make sure the client identified by a metadata document URL exists (authorize, OIDC service).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>clientId</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>tenantId</code></td>
+<td>string (uuid), nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="metadatadocumentresult"><a class="anchor" href="#metadatadocumentresult" aria-hidden="true">#</a>MetadataDocumentResult</h3>
+<p><a id="schema-metadatadocumentresultcontracts"></a></p>
+<p>C# type <code>MetadataDocumentResultContracts</code>.</p>
+<p>Whether the metadata-document client can be used; otherwise an OAuth error and its description.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>ok</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>error</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>description</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
 <h3 id="mfapolicymode"><a class="anchor" href="#mfapolicymode" aria-hidden="true">#</a>MfaPolicyMode</h3>
 <p><a id="schema-mfapolicymodedomain"></a></p>
 <p>C# type <code>MfaPolicyModeDomain</code>.</p>
@@ -4713,6 +5232,46 @@
 </tr>
 </tbody>
 </table></div>
+<h3 id="updatedynamicapprequest"><a class="anchor" href="#updatedynamicapprequest" aria-hidden="true">#</a>UpdateDynamicAppRequest</h3>
+<p><a id="schema-updatedynamicapprequestcontracts"></a></p>
+<p>C# type <code>UpdateDynamicAppRequestContracts</code>.</p>
+<p>What a self-registered client may change about its application (RFC 7592 update, or a refreshed metadata document).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>displayName</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>logoUrl</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>privacyPolicyUrl</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>termsUrl</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
 <h3 id="userbriefdto"><a class="anchor" href="#userbriefdto" aria-hidden="true">#</a>UserBriefDto</h3>
 <p><a id="schema-userbriefdtocontracts"></a></p>
 <p>C# type <code>UserBriefDtoContracts</code>.</p>
@@ -5040,7 +5599,7 @@
 </tbody>
 </table></div>
 </article>
-    <footer class="sitefoot"><span>Nexid 1.7.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../reference/internal-api.md">View source</a></span></footer>
+    <footer class="sitefoot"><span>Nexid 1.8.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../reference/internal-api.md">View source</a></span></footer>
   </main>
 </div>
 <div class="viewer" id="viewer" hidden>
