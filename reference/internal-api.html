@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Internal service API - Nexid 1.6.0</title>
+<title>Internal service API - Nexid 1.7.0</title>
 <meta name="description" content="Service-to-service endpoints on the backend network.">
 <script>try{var t=localStorage.getItem("nexid-docs-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="../assets/css/site.css">
@@ -17,28 +17,28 @@
   <div class="masthead-inner">
     <button type="button" class="icon-btn menu-btn" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <a class="brand" href="../index.html"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="currentColor" d="M16 2 4 7v8c0 7.4 5.1 13.6 12 15 6.9-1.4 12-7.6 12-15V7L16 2zm-2 21-6-6 2.1-2.1L14 18.8l7.9-7.9L24 13l-10 10z"/></svg></span><span class="brand-name">Nexid</span></a>
-    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="admin-rest-api.html" class="active">API</a><a href="../configuration/index.html">Configuration</a><a href="../release-notes/1.6.0.html">Release notes</a></nav>
+    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="admin-rest-api.html" class="active">API</a><a href="../configuration/index.html">Configuration</a><a href="../release-notes/1.7.0.html">Release notes</a></nav>
     <div class="search">
       <span class="search-icon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m20 20-3.5-3.5"/></svg></span>
       <input type="search" id="search" placeholder="Search documentation" autocomplete="off" aria-label="Search documentation">
       <kbd>/</kbd>
       <div class="search-results" id="search-results" role="listbox" hidden></div>
     </div>
-    <span class="version" title="Documentation version">1.6.0</span>
+    <span class="version" title="Documentation version">1.7.0</span>
     <button type="button" class="icon-btn theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="i-moon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="i-sun"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg></span></button>
   </div>
 </header>
 <div class="book-layout">
   <aside class="booktoc" id="sidenav" aria-label="Table of contents">
-    <div class="booktoc-head"><div class="booktoc-product">Nexid 1.6.0</div><div class="booktoc-title">Internal service API</div>
+    <div class="booktoc-head"><div class="booktoc-product">Nexid 1.7.0</div><div class="booktoc-title">Internal service API</div>
       <input type="search" class="toc-filter" placeholder="Filter contents" aria-label="Filter table of contents"></div>
-    <ul class="toc-list numbered"><li><a href="#overview">Overview</a></li><li><a href="#applications">applications</a></li><li><a href="#biometrics">biometrics</a></li><li><a href="#catalog">catalog</a></li><li><a href="#credentials">credentials</a></li><li><a href="#directory-sync">directory-sync</a></li><li><a href="#directory-view">directory-view</a></li><li><a href="#entitlements">entitlements</a></li><li><a href="#groups">Groups</a></li><li><a href="#identity-providers-social-and-oidc">Identity providers (social and OIDC)</a></li><li><a href="#ldap--active-directory-connectors">LDAP / Active Directory connectors</a></li><li><a href="#login-options">login-options</a></li><li><a href="#oauth">oauth</a></li><li><a href="#passwords">passwords</a></li><li><a href="#privacy-dsar">Privacy (DSAR)</a></li><li><a href="#provisioning">provisioning</a></li><li><a href="#compliance-reports">Compliance reports</a></li><li><a href="#sessions">Sessions</a></li><li><a href="#tenants">Tenants</a></li><li><a href="#totp">TOTP</a></li><li><a href="#users">Users</a></li><li><a href="#schemas">Schemas</a></li></ul>
+    <ul class="toc-list numbered"><li><a href="#overview">Overview</a></li><li><a href="#applications">applications</a></li><li><a href="#biometrics">biometrics</a></li><li><a href="#catalog">catalog</a></li><li><a href="#credentials">credentials</a></li><li><a href="#directory-sync">directory-sync</a></li><li><a href="#directory-view">directory-view</a></li><li><a href="#domain-routes">domain-routes</a></li><li><a href="#entitlements">entitlements</a></li><li><a href="#groups">Groups</a></li><li><a href="#identity-providers-social-and-oidc">Identity providers (social and OIDC)</a></li><li><a href="#ldap--active-directory-connectors">LDAP / Active Directory connectors</a></li><li><a href="#login-options">login-options</a></li><li><a href="#oauth">oauth</a></li><li><a href="#passwords">passwords</a></li><li><a href="#privacy-dsar">Privacy (DSAR)</a></li><li><a href="#provisioning">provisioning</a></li><li><a href="#compliance-reports">Compliance reports</a></li><li><a href="#sessions">Sessions</a></li><li><a href="#tenants">Tenants</a></li><li><a href="#totp">TOTP</a></li><li><a href="#users">Users</a></li><li><a href="#schemas">Schemas</a></li></ul>
   </aside>
   <main id="main" class="book-main">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span class="sep">›</span><a href="../index.html">API documentation</a><span class="sep">›</span><span>Internal service API</span></nav>
-    <header class="book-head"><div class="book-product">Nexid 1.6.0</div><h1>Internal service API</h1><p class="lead">Service-to-service endpoints on the backend network.</p></header>
+    <header class="book-head"><div class="book-product">Nexid 1.7.0</div><h1>Internal service API</h1><p class="lead">Service-to-service endpoints on the backend network.</p></header>
     <article class="content book"><p>Services call each other on <code>http://{service}:8080/internal/...</code> with a short-lived service token. These routes are excluded from the public API, blocked at NGINX (<code>location ^~ /internal/ { return 404; }</code>) and reachable only on the encrypted overlay network. They are documented for developers working on Nexid itself and are not a stable contract.</p>
-<div class="admonition note"><div class="adm-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg><span>Note</span></div><div class="adm-body"><p>This reference is generated from the source by <code>docs/tools/gen_reference.py</code>. It lists 63 endpoints.</p>
+<div class="admonition note"><div class="adm-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg><span>Note</span></div><div class="adm-body"><p>This reference is generated from the source by <code>docs/tools/gen_reference.py</code>. It lists 64 endpoints.</p>
 </div></div>
 <h2 id="overview"><a class="anchor" href="#overview" aria-hidden="true">#</a>Overview</h2>
 <div class="table-wrap"><table>
@@ -81,71 +81,76 @@
 <td>1</td>
 </tr>
 <tr class="odd">
+<td><a href="#resource-domain-routes">domain-routes</a></td>
+<td>GET</td>
+<td>1</td>
+</tr>
+<tr class="even">
 <td><a href="#resource-entitlements">entitlements</a></td>
 <td>GET, POST</td>
 <td>3</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#resource-groups">Groups</a></td>
 <td>POST</td>
 <td>1</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#resource-identity-providers">Identity providers (social and OIDC)</a></td>
 <td>GET</td>
 <td>1</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#resource-ldap">LDAP / Active Directory connectors</a></td>
 <td>GET, POST</td>
 <td>2</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#resource-login-options">login-options</a></td>
 <td>GET</td>
 <td>1</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#resource-oauth">oauth</a></td>
 <td>POST</td>
 <td>1</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#resource-passwords">passwords</a></td>
 <td>GET, POST</td>
 <td>5</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#resource-privacy">Privacy (DSAR)</a></td>
 <td>GET</td>
 <td>1</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#resource-provisioning">provisioning</a></td>
 <td>GET, POST</td>
 <td>11</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#resource-reports">Compliance reports</a></td>
 <td>GET</td>
 <td>9</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#resource-sessions">Sessions</a></td>
 <td>GET, POST</td>
 <td>3</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#resource-tenants">Tenants</a></td>
 <td>GET</td>
 <td>4</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><a href="#resource-totp">TOTP</a></td>
 <td>GET, POST</td>
 <td>2</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><a href="#resource-users">Users</a></td>
 <td>GET, POST</td>
 <td>7</td>
@@ -669,6 +674,60 @@
 </tbody>
 </table></div>
 <p><strong>Response</strong> <code>200</code>: <a href="#schema-directoryviewcontracts">DirectoryView</a></p>
+<h2 id="domain-routes"><a class="anchor" href="#domain-routes" aria-hidden="true">#</a>domain-routes</h2>
+<p><a id="resource-domain-routes"></a></p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Path</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>GET</code></td>
+<td><a href="#GET--internal-domain-routes-match"><code>/internal/domain-routes/match</code></a></td>
+<td>Get match</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="get-match"><a class="anchor" href="#get-match" aria-hidden="true">#</a>Get match</h3>
+<p><a id="GET--internal-domain-routes-match"></a></p>
+<div class="listing"><div class="listing-bar"><span class="lang">http</span><button type="button" class="copy" aria-label="Copy to clipboard">Copy</button></div><pre class="hl"><code><span class="err">GET /internal/domain-routes/match</span>
+</code></pre></div>
+<div class="table-wrap"><table>
+<tbody>
+<tr class="odd">
+<td>Authorization</td>
+<td>service token (<code>nexid:{service}</code>)</td>
+</tr>
+<tr class="even">
+<td>Service</td>
+<td><code>tenant</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Parameters</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>In</th>
+<th>Type</th>
+<th>Required</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>email</code></td>
+<td>query</td>
+<td>string, nullable</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Response</strong> <code>200</code>: <a href="#schema-domainroutematchcontracts">DomainRouteMatch</a>, nullable</p>
 <h2 id="entitlements"><a class="anchor" href="#entitlements" aria-hidden="true">#</a>entitlements</h2>
 <p><a id="resource-entitlements"></a></p>
 <div class="table-wrap"><table>
@@ -2708,6 +2767,24 @@
 <td>no</td>
 <td>Default <code>false</code>.</td>
 </tr>
+<tr class="odd">
+<td><code>requireConsent</code></td>
+<td>boolean</td>
+<td>no</td>
+<td>Default <code>false</code>.</td>
+</tr>
+<tr class="even">
+<td><code>privacyPolicyUrl</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>termsUrl</code></td>
+<td>string, nullable</td>
+<td>no</td>
+<td></td>
+</tr>
 </tbody>
 </table></div>
 <h3 id="applicationkind"><a class="anchor" href="#applicationkind" aria-hidden="true">#</a>ApplicationKind</h3>
@@ -3402,6 +3479,45 @@
 </tr>
 </tbody>
 </table></div>
+<h3 id="domainroutematch"><a class="anchor" href="#domainroutematch" aria-hidden="true">#</a>DomainRouteMatch</h3>
+<p><a id="schema-domainroutematchcontracts"></a></p>
+<p>C# type <code>DomainRouteMatchContracts</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Type</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>domain</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>startPath</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>providerName</code></td>
+<td>string</td>
+<td>yes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>forceSso</code></td>
+<td>boolean</td>
+<td>yes</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
 <h3 id="dsarcountsdto"><a class="anchor" href="#dsarcountsdto" aria-hidden="true">#</a>DsarCountsDto</h3>
 <p><a id="schema-dsarcountsdtocontracts"></a></p>
 <p>C# type <code>DsarCountsDtoContracts</code>.</p>
@@ -3637,7 +3753,7 @@
 <h3 id="loginmethods"><a class="anchor" href="#loginmethods" aria-hidden="true">#</a>LoginMethods</h3>
 <p><a id="schema-loginmethodsdomain"></a></p>
 <p>C# type <code>LoginMethodsDomain</code>.</p>
-<p>Enumeration, serialised as a string: <code>None</code>, <code>Password</code>, <code>Passkey</code>, <code>Social</code>, <code>Ldap</code>, <code>Federation</code>, <code>Kerberos</code>, <code>Biometric</code>, <code>All</code>.</p>
+<p>Enumeration, serialised as a string: <code>None</code>, <code>Password</code>, <code>Passkey</code>, <code>Social</code>, <code>Ldap</code>, <code>Federation</code>, <code>Kerberos</code>, <code>Biometric</code>, <code>EmailLink</code>, <code>All</code>.</p>
 <h3 id="mfapolicymode"><a class="anchor" href="#mfapolicymode" aria-hidden="true">#</a>MfaPolicyMode</h3>
 <p><a id="schema-mfapolicymodedomain"></a></p>
 <p>C# type <code>MfaPolicyModeDomain</code>.</p>
@@ -4924,7 +5040,7 @@
 </tbody>
 </table></div>
 </article>
-    <footer class="sitefoot"><span>Nexid 1.6.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../reference/internal-api.md">View source</a></span></footer>
+    <footer class="sitefoot"><span>Nexid 1.7.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../reference/internal-api.md">View source</a></span></footer>
   </main>
 </div>
 <div class="viewer" id="viewer" hidden>

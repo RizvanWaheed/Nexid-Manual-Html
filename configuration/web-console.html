@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Web console - Nexid 1.6.0</title>
+<title>Web console - Nexid 1.7.0</title>
 <meta name="description" content="Every setting of the Angular console: environment files, build configurations, dev server, proxy, scripts, server links and values fixed in code.">
 <script>try{var t=localStorage.getItem("nexid-docs-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="../assets/css/site.css">
@@ -17,14 +17,14 @@
   <div class="masthead-inner">
     <button type="button" class="icon-btn menu-btn" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <a class="brand" href="../index.html"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="currentColor" d="M16 2 4 7v8c0 7.4 5.1 13.6 12 15 6.9-1.4 12-7.6 12-15V7L16 2zm-2 21-6-6 2.1-2.1L14 18.8l7.9-7.9L24 13l-10 10z"/></svg></span><span class="brand-name">Nexid</span></a>
-    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="../reference/admin-rest-api.html">API</a><a href="index.html" class="active">Configuration</a><a href="../release-notes/1.6.0.html">Release notes</a></nav>
+    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="../reference/admin-rest-api.html">API</a><a href="index.html" class="active">Configuration</a><a href="../release-notes/1.7.0.html">Release notes</a></nav>
     <div class="search">
       <span class="search-icon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m20 20-3.5-3.5"/></svg></span>
       <input type="search" id="search" placeholder="Search documentation" autocomplete="off" aria-label="Search documentation">
       <kbd>/</kbd>
       <div class="search-results" id="search-results" role="listbox" hidden></div>
     </div>
-    <span class="version" title="Documentation version">1.6.0</span>
+    <span class="version" title="Documentation version">1.7.0</span>
     <button type="button" class="icon-btn theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="i-moon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="i-sun"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg></span></button>
   </div>
 </header>
@@ -474,6 +474,56 @@
 <td></td>
 </tr>
 <tr class="even">
+<td><code>API.account.otp</code></td>
+<td><code>{apiBaseUrl}/api/account/otp</code></td>
+<td>E-mail, SMS and push second factors.</td>
+</tr>
+<tr class="odd">
+<td><code>API.account.otpEmail</code></td>
+<td><code>{apiBaseUrl}/api/account/otp/email</code></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>API.account.otpSms</code></td>
+<td><code>{apiBaseUrl}/api/account/otp/sms</code></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>API.account.otpSmsConfirm</code></td>
+<td><code>{apiBaseUrl}/api/account/otp/sms/confirm</code></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>API.account.otpPushActivations</code></td>
+<td><code>{apiBaseUrl}/api/account/otp/push/activations</code></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>API.account.otpPushDevice</code></td>
+<td><code>{apiBaseUrl}/api/account/otp/push/devices/{id}</code></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>API.account.connectedApps</code></td>
+<td><code>{apiBaseUrl}/api/account/connected-apps</code></td>
+<td>OpenID Connect applications the user approved; DELETE revokes the grant and its tokens.</td>
+</tr>
+<tr class="odd">
+<td><code>API.account.connectedApp</code></td>
+<td><code>{apiBaseUrl}/api/account/connected-apps/{clientId}</code></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>API.account.consents</code></td>
+<td><code>{apiBaseUrl}/api/account/privacy/consents</code></td>
+<td>Per-purpose consent: GET choices, PUT { choices, source }.</td>
+</tr>
+<tr class="odd">
+<td><code>API.account.consentsPending</code></td>
+<td><code>{apiBaseUrl}/api/account/privacy/consents/pending</code></td>
+<td></td>
+</tr>
+<tr class="even">
 <td><code>API.admin.accessRequests</code></td>
 <td><code>{apiBaseUrl}/api/admin/access-requests</code></td>
 <td></td>
@@ -669,6 +719,26 @@
 <td></td>
 </tr>
 <tr class="odd">
+<td><code>API.admin.privacyPurposes</code></td>
+<td><code>{apiBaseUrl}/api/admin/privacy/purposes</code></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>API.admin.privacyPurpose</code></td>
+<td><code>{apiBaseUrl}/api/admin/privacy/purposes/{id}</code></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>API.admin.consentSummary</code></td>
+<td><code>{apiBaseUrl}/api/admin/privacy/consents/summary</code></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>API.admin.consentHistory</code></td>
+<td><code>{apiBaseUrl}/api/admin/privacy/consents</code></td>
+<td>?userId=</td>
+</tr>
+<tr class="odd">
 <td><code>API.admin.privacyRequest</code></td>
 <td><code>{apiBaseUrl}/api/admin/privacy/requests/{id}</code></td>
 <td></td>
@@ -769,149 +839,209 @@
 <td><code>authorization</code>, <code>children</code>, <code>license</code>, <code>branding</code>, <code>password-policy</code>, …</td>
 </tr>
 <tr class="odd">
+<td><code>API.admin.domainRoutes</code></td>
+<td><code>{apiBaseUrl}/api/admin/tenant/domains</code></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>API.admin.domainRoute</code></td>
+<td><code>{apiBaseUrl}/api/admin/tenant/domains/{id}</code></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>API.admin.domainRouteVerify</code></td>
+<td><code>{apiBaseUrl}/api/admin/tenant/domains/{id}/verify</code></td>
+<td></td>
+</tr>
+<tr class="even">
 <td><code>API.admin.users</code></td>
 <td><code>{apiBaseUrl}/api/admin/users</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.user</code></td>
 <td><code>{apiBaseUrl}/api/admin/users/{id}</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.userAction</code></td>
 <td><code>{apiBaseUrl}/api/admin/users/{id}/{action}</code></td>
 <td><code>reactivate</code>, <code>suspend</code>, <code>entitlements</code>, <code>mfa/reset</code>, …</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.userRoles</code></td>
 <td><code>{apiBaseUrl}/api/admin/users/{id}/roles</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.userRole</code></td>
 <td><code>{apiBaseUrl}/api/admin/users/{id}/roles/{assignmentId}</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.webhooks</code></td>
 <td><code>{apiBaseUrl}/api/admin/webhooks</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.webhook</code></td>
 <td><code>{apiBaseUrl}/api/admin/webhooks/{id}</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.webhookDeliveries</code></td>
 <td><code>{apiBaseUrl}/api/admin/webhooks/{id}/deliveries</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.webhookRotateSecret</code></td>
 <td><code>{apiBaseUrl}/api/admin/webhooks/{id}/rotate-secret</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.admin.webhookTest</code></td>
 <td><code>{apiBaseUrl}/api/admin/webhooks/{id}/test</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.admin.webhookDeliveryRetry</code></td>
 <td><code>{apiBaseUrl}/api/admin/webhooks/deliveries/{deliveryId}/retry</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.auth.context</code></td>
 <td><code>{apiBaseUrl}/api/auth/context</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.auth.kerberos</code></td>
 <td><code>{apiBaseUrl}/api/auth/kerberos</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.auth.external</code></td>
 <td><code>{apiBaseUrl}/api/auth/external/{providerId}</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.auth.passwordVerify</code></td>
 <td><code>{apiBaseUrl}/api/auth/password/verify</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.auth.passwordRegister</code></td>
 <td><code>{apiBaseUrl}/api/auth/password/register</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.auth.passwordForgot</code></td>
 <td><code>{apiBaseUrl}/api/auth/password/forgot</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.auth.passwordReset</code></td>
 <td><code>{apiBaseUrl}/api/auth/password/reset</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.auth.passwordConfirmEmail</code></td>
 <td><code>{apiBaseUrl}/api/auth/password/confirm-email</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.auth.passkeyOptions</code></td>
 <td><code>{apiBaseUrl}/api/auth/passkey/options</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.auth.passkeyVerify</code></td>
 <td><code>{apiBaseUrl}/api/auth/passkey/verify</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.auth.passkeyMfaOptions</code></td>
 <td><code>{apiBaseUrl}/api/auth/passkey/mfa/options</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.auth.passkeyMfaVerify</code></td>
 <td><code>{apiBaseUrl}/api/auth/passkey/mfa/verify</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.auth.totpVerify</code></td>
 <td><code>{apiBaseUrl}/api/auth/totp/verify</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.auth.biometricOptions</code></td>
 <td><code>{apiBaseUrl}/api/auth/biometric/options</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.auth.biometricSignIn</code></td>
 <td><code>{apiBaseUrl}/api/auth/biometric/{modality}/sign-in</code></td>
 <td>Multipart: login + images.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.auth.biometricMfa</code></td>
 <td><code>{apiBaseUrl}/api/auth/biometric/{modality}/mfa</code></td>
 <td>Multipart: pendingToken + images.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.auth.biometricIdentify</code></td>
 <td><code>{apiBaseUrl}/api/auth/biometric/{modality}/identify</code></td>
 <td>Multipart: images only (identify-only sign-in).</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.auth.totpRecovery</code></td>
 <td><code>{apiBaseUrl}/api/auth/totp/recovery</code></td>
 <td></td>
+</tr>
+<tr class="odd">
+<td><code>API.auth.emailStart</code></td>
+<td><code>{apiBaseUrl}/api/auth/otp/email/start</code></td>
+<td>Passwordless e-mail: start (link or code), verify a code, redeem a link.</td>
+</tr>
+<tr class="even">
+<td><code>API.auth.emailVerify</code></td>
+<td><code>{apiBaseUrl}/api/auth/otp/email/verify</code></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>API.auth.linkRedeem</code></td>
+<td><code>{apiBaseUrl}/api/auth/otp/link/redeem</code></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>API.auth.otpMfaSend</code></td>
+<td><code>{apiBaseUrl}/api/auth/otp/mfa/send</code></td>
+<td>Second factor by e-mail or SMS code, or push approval.</td>
+</tr>
+<tr class="odd">
+<td><code>API.auth.otpMfaVerify</code></td>
+<td><code>{apiBaseUrl}/api/auth/otp/mfa/verify</code></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>API.auth.pushStart</code></td>
+<td><code>{apiBaseUrl}/api/auth/otp/mfa/push/start</code></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>API.auth.pushStatus</code></td>
+<td><code>{apiBaseUrl}/api/auth/otp/mfa/push/status</code></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>API.auth.discover</code></td>
+<td><code>{apiBaseUrl}/api/auth/discover</code></td>
+<td>Home-realm discovery: where should this e-mail address sign in.</td>
+</tr>
+<tr class="odd">
+<td><code>API.auth.consent</code></td>
+<td><code>{apiBaseUrl}/api/auth/consent</code></td>
+<td>Consent screen of a third-party application.</td>
 </tr>
 <tr class="even">
 <td><code>API.session.establish</code></td>
@@ -949,66 +1079,71 @@
 <td></td>
 </tr>
 <tr class="odd">
+<td><code>API.onboarding.regions</code></td>
+<td><code>{apiBaseUrl}/api/onboarding/regions</code></td>
+<td></td>
+</tr>
+<tr class="even">
 <td><code>API.onboarding.referenceClient</code></td>
 <td><code>{apiBaseUrl}/api/onboarding/reference-client</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.protocol.discovery</code></td>
 <td><code>{issuerUrl}/.well-known/openid-configuration</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.protocol.jwks</code></td>
 <td><code>{issuerUrl}/.well-known/jwks</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.protocol.authorize</code></td>
 <td><code>{issuerUrl}/connect/authorize</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.protocol.token</code></td>
 <td><code>{issuerUrl}/connect/token</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.protocol.userinfo</code></td>
 <td><code>{issuerUrl}/connect/userinfo</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.protocol.introspect</code></td>
 <td><code>{issuerUrl}/connect/introspect</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.protocol.endSession</code></td>
 <td><code>{issuerUrl}/connect/endsession</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.protocol.deviceAuthorization</code></td>
 <td><code>{issuerUrl}/connect/device</code></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.protocol.deviceVerify</code></td>
 <td><code>{issuerUrl}/connect/verify</code></td>
 <td>Where the device page posts (or GETs) the user code for verification.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.protocol.deviceVerification</code></td>
 <td><code>{issuerUrl}/device</code></td>
 <td>The console page where users confirm a device code.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>API.protocol.samlLogoutStart</code></td>
 <td><code>{issuerUrl}/saml/{tenant}/slo/start</code></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>API.i18n.catalog</code></td>
 <td><code>{i18nBaseUrl}/{locale}.json</code></td>
 <td></td>
@@ -1041,7 +1176,7 @@
 </tr>
 <tr class="odd">
 <td><code>ALL_LOGIN_METHODS</code></td>
-<td><code>127</code></td>
+<td><code>255</code></td>
 <td>Bit mask of every sign-in method an application can allow (the default of a new application).</td>
 <td><code>web/src/app/core/models/all-login-methods.ts</code></td>
 </tr>
@@ -1082,12 +1217,18 @@
 <td><code>web/src/app/features/admin/users-page/users-page.ts</code></td>
 </tr>
 <tr class="even">
+<td><code>EMAIL_FLOW_KEY</code></td>
+<td><code>nexid.emailFlow</code></td>
+<td>sessionStorage key of the passwordless e-mail flow (flow id and the secret a same-browser link is redeemed with).</td>
+<td><code>web/src/app/features/auth/login-page/login-page.ts</code></td>
+</tr>
+<tr class="odd">
 <td>typing delay</td>
 <td>350 ms</td>
 <td>Wait after the last keystroke before searching or checking</td>
 <td><code>web/src/app/features/onboarding/signup-page/signup-page.ts</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>LOCALES</code></td>
 <td>26 languages</td>
 <td>en, hy, ca, zh-Hans, zh-Hant, cs, da, nl, fr, ka, de, el, hu, id, it, ja, fa, pt-BR, ro, ru, sl, es, sv, tr, uk, vi</td>
@@ -1187,7 +1328,7 @@
 </table></div>
 </article>
     <nav class="pager"><a class="prev" href="fixed-in-code.html"><small>Previous</small>Fixed in code</a><a class="next" href="kubernetes.html"><small>Next</small>Kubernetes</a></nav>
-    <footer class="sitefoot"><span>Nexid 1.6.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../configuration/web-console.md">View source</a></span></footer>
+    <footer class="sitefoot"><span>Nexid 1.7.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../configuration/web-console.md">View source</a></span></footer>
   </main>
 </div>
 <div class="viewer" id="viewer" hidden>

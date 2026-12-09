@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>All configuration - Nexid 1.6.0</title>
+<title>All configuration - Nexid 1.7.0</title>
 <meta name="description" content="Every configuration key, its default and the services that read it.">
 <script>try{var t=localStorage.getItem("nexid-docs-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="../assets/css/site.css">
@@ -17,26 +17,26 @@
   <div class="masthead-inner">
     <button type="button" class="icon-btn menu-btn" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <a class="brand" href="../index.html"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="currentColor" d="M16 2 4 7v8c0 7.4 5.1 13.6 12 15 6.9-1.4 12-7.6 12-15V7L16 2zm-2 21-6-6 2.1-2.1L14 18.8l7.9-7.9L24 13l-10 10z"/></svg></span><span class="brand-name">Nexid</span></a>
-    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="admin-rest-api.html" class="active">API</a><a href="../configuration/index.html">Configuration</a><a href="../release-notes/1.6.0.html">Release notes</a></nav>
+    <nav class="mainnav" aria-label="Main"><a href="../index.html">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="admin-rest-api.html" class="active">API</a><a href="../configuration/index.html">Configuration</a><a href="../release-notes/1.7.0.html">Release notes</a></nav>
     <div class="search">
       <span class="search-icon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m20 20-3.5-3.5"/></svg></span>
       <input type="search" id="search" placeholder="Search documentation" autocomplete="off" aria-label="Search documentation">
       <kbd>/</kbd>
       <div class="search-results" id="search-results" role="listbox" hidden></div>
     </div>
-    <span class="version" title="Documentation version">1.6.0</span>
+    <span class="version" title="Documentation version">1.7.0</span>
     <button type="button" class="icon-btn theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="i-moon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="i-sun"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg></span></button>
   </div>
 </header>
 <div class="book-layout">
   <aside class="booktoc" id="sidenav" aria-label="Table of contents">
-    <div class="booktoc-head"><div class="booktoc-product">Nexid 1.6.0</div><div class="booktoc-title">All configuration</div>
+    <div class="booktoc-head"><div class="booktoc-product">Nexid 1.7.0</div><div class="booktoc-title">All configuration</div>
       <input type="search" class="toc-filter" placeholder="Filter contents" aria-label="Filter table of contents"></div>
-    <ul class="toc-list numbered"><li><a href="#deployed-modules">Deployed modules</a></li><li><a href="#connection-strings-and-service-addresses">Connection strings and service addresses</a></li><li><a href="#environment-variables">Environment variables</a></li><li><a href="#authzauthentication">Authz:Authentication</a></li><li><a href="#authzdecision">Authz:Decision</a></li><li><a href="#authzengine">Authz:Engine</a></li><li><a href="#authzgroups">Authz:Groups</a></li><li><a href="#authzinternal">Authz:Internal</a></li><li><a href="#authzrebac">Authz:Rebac</a></li><li><a href="#cache">Cache</a></li><li><a href="#database">Database</a></li><li><a href="#nexid">Nexid</a></li><li><a href="#nexidauthorization">Nexid:Authorization</a></li><li><a href="#nexidbiometricsapi">Nexid:Biometrics:Api</a></li><li><a href="#nexidbiometricspolicy">Nexid:Biometrics:Policy</a></li><li><a href="#nexidbootstrap">Nexid:Bootstrap</a></li><li><a href="#nexidinternal">Nexid:Internal</a></li><li><a href="#nexidldapserver">Nexid:LdapServer</a></li><li><a href="#nexidradius">Nexid:Radius</a></li><li><a href="#nexidretention">Nexid:Retention</a></li><li><a href="#nexidsigning">Nexid:Signing</a></li><li><a href="#nexidsmtp">Nexid:Smtp</a></li><li><a href="#nexidwebauthn">Nexid:WebAuthn</a></li><li><a href="#nexidauthz">NexidAuthz</a></li></ul>
+    <ul class="toc-list numbered"><li><a href="#deployed-modules">Deployed modules</a></li><li><a href="#connection-strings-and-service-addresses">Connection strings and service addresses</a></li><li><a href="#environment-variables">Environment variables</a></li><li><a href="#authzauthentication">Authz:Authentication</a></li><li><a href="#authzdecision">Authz:Decision</a></li><li><a href="#authzengine">Authz:Engine</a></li><li><a href="#authzgroups">Authz:Groups</a></li><li><a href="#authzinternal">Authz:Internal</a></li><li><a href="#authzrebac">Authz:Rebac</a></li><li><a href="#cache">Cache</a></li><li><a href="#database">Database</a></li><li><a href="#nexid">Nexid</a></li><li><a href="#nexidauthorization">Nexid:Authorization</a></li><li><a href="#nexidbiometricsapi">Nexid:Biometrics:Api</a></li><li><a href="#nexidbiometricspolicy">Nexid:Biometrics:Policy</a></li><li><a href="#nexidbootstrap">Nexid:Bootstrap</a></li><li><a href="#nexiddomainrouting">Nexid:DomainRouting</a></li><li><a href="#nexidinternal">Nexid:Internal</a></li><li><a href="#nexidldapserver">Nexid:LdapServer</a></li><li><a href="#nexidotp">Nexid:Otp</a></li><li><a href="#nexidradius">Nexid:Radius</a></li><li><a href="#nexidretention">Nexid:Retention</a></li><li><a href="#nexidsigning">Nexid:Signing</a></li><li><a href="#nexidsmtp">Nexid:Smtp</a></li><li><a href="#nexidwebauthn">Nexid:WebAuthn</a></li><li><a href="#nexidauthz">NexidAuthz</a></li></ul>
   </aside>
   <main id="main" class="book-main">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span class="sep">›</span><a href="../index.html">API documentation</a><span class="sep">›</span><span>All configuration</span></nav>
-    <header class="book-head"><div class="book-product">Nexid 1.6.0</div><h1>All configuration</h1><p class="lead">Every configuration key, its default and the services that read it.</p></header>
+    <header class="book-head"><div class="book-product">Nexid 1.7.0</div><h1>All configuration</h1><p class="lead">Every configuration key, its default and the services that read it.</p></header>
     <article class="content book"><p>Nexid uses standard ASP.NET Core configuration. Every key can be set in <code>appsettings.json</code>, as an environment variable (replace <code>:</code> with <code>__</code>, for example <code>Nexid__LdapServer__Port</code>), or on the command line. Environment variables override files.</p>
 <div class="admonition note"><div class="adm-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg><span>Note</span></div><div class="adm-body"><p>This reference is generated from the <code>*Options</code> classes by <code>docs/tools/gen_reference.py</code>. The <a href="../configuration/server.html">Configuration</a> tab shows, for each key, its default in code, the values in the appsettings files and what the deployment files set.</p>
 </div></div>
@@ -605,6 +605,24 @@
 <td>string</td>
 <td>Name of the session cookie set by the gateway.</td>
 </tr>
+<tr class="even">
+<td><code>Nexid:Residency:Region</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td>Region code of this installation, e.g. <code>eu</code>, <code>us</code>, <code>pk</code>. Empty: residency is off.</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Residency:Regions</code></td>
+<td><code>new(StringComparer.OrdinalIgnoreCase)</code></td>
+<td>map of ResidencyRegionOptions</td>
+<td>Every region an organisation can be created in (this one included): code → name and public origin.</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Residency:ProcessorsInRegion</code></td>
+<td>—</td>
+<td>array of string</td>
+<td>External processors located in this region: <code>email</code> (the SMTP relay), <code>sms</code>, <code>push</code>. Organisations that restrict transfers do not send personal data to a processor missing here.</td>
+</tr>
 </tbody>
 </table></div>
 <h2 id="nexidauthorization"><a class="anchor" href="#nexidauthorization" aria-hidden="true">#</a>Nexid:Authorization</h2>
@@ -835,6 +853,33 @@
 </tr>
 </tbody>
 </table></div>
+<h2 id="nexiddomainrouting"><a class="anchor" href="#nexiddomainrouting" aria-hidden="true">#</a>Nexid:DomainRouting</h2>
+<p>Home-realm discovery (<code>Nexid:DomainRouting</code>).</p>
+<p>Read by: <code>tenant</code>. Defined in <code>src/Services/Tenant/Nexid.Tenant.Application/Options/DomainRoutingOptions.cs</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Key</th>
+<th>Default</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Nexid:DomainRouting:RequireVerification</code></td>
+<td><code>true</code></td>
+<td>boolean</td>
+<td>Routes are used only after the domain's DNS TXT record is found. Turn off only for closed test networks.</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:DomainRouting:RecordName</code></td>
+<td><code>_nexid-verification</code></td>
+<td>string</td>
+<td>Name of the TXT record under the domain (<code>_nexid-verification.contoso.com</code>).</td>
+</tr>
+</tbody>
+</table></div>
 <h2 id="nexidinternal"><a class="anchor" href="#nexidinternal" aria-hidden="true">#</a>Nexid:Internal</h2>
 <p>Read by: <code>all services</code>. Defined in <code>src/SideCar/Authentication/Nexid.Auth.Application/Security/InternalTokenOptionsSecurity.cs</code>.</p>
 <div class="table-wrap"><table>
@@ -962,6 +1007,213 @@
 <td><code>5</code></td>
 <td>integer</td>
 <td>Failed binds after which a connection is closed.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="nexidotp"><a class="anchor" href="#nexidotp" aria-hidden="true">#</a>Nexid:Otp</h2>
+<p>One-time codes, magic links and push approval (section <code>Nexid:Otp</code>). Organisations choose which methods they use (Admin → Settings → Sign-in methods); this section configures how codes are made and how they are delivered.</p>
+<p>Read by: <code>auth.otp</code>. Defined in <code>src/Services/Auth.Otp/Nexid.Auth.Otp.Application/Options/OtpSettingsOptions.cs</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>Key</th>
+<th>Default</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Nexid:Otp:CodeLength</code></td>
+<td><code>6</code></td>
+<td>integer</td>
+<td>Digits in a code (6–10).</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Otp:CodeLifetime</code></td>
+<td><code>TimeSpan.FromMinutes(5)</code></td>
+<td>string (duration)</td>
+<td>How long an e-mail or SMS code is valid.</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Otp:MaxAttempts</code></td>
+<td><code>5</code></td>
+<td>integer</td>
+<td>Wrong codes accepted before a challenge is closed.</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Otp:ResendAfter</code></td>
+<td><code>TimeSpan.FromSeconds(30)</code></td>
+<td>string (duration)</td>
+<td>Minimum wait before another code is sent to the same user for the same purpose.</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Otp:MaxSendsPerHour</code></td>
+<td><code>10</code></td>
+<td>integer</td>
+<td>Codes and links sent to one user (or one phone number) per hour.</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Otp:MagicLinkLifetime</code></td>
+<td><code>TimeSpan.FromMinutes(15)</code></td>
+<td>string (duration)</td>
+<td>How long a magic link is valid.</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Otp:Sms:Provider</code></td>
+<td><code>None</code></td>
+<td>string</td>
+<td><code>None</code> (SMS off), <code>Twilio</code>, <code>Webhook</code> (signed JSON POST to your gateway), <code>Http</code> (any HTTP SMS API, e.g. a national bulk-SMS gateway, from a URL/body template) or <code>Log</code> (development only: the text is logged).</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Otp:Sms:SenderId</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td>Sender name shown in the SMS where the provider supports alphanumeric senders.</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Otp:Sms:Twilio:AccountSid</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Otp:Sms:Twilio:AuthToken</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Otp:Sms:Twilio:From</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td>Sender number in E.164; or set <code>MessagingServiceSid</code>.</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Otp:Sms:Twilio:MessagingServiceSid</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Otp:Sms:Webhook:Url</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Otp:Sms:Webhook:Secret</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Otp:Sms:Http:Url</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Otp:Sms:Http:Method</code></td>
+<td><code>POST</code></td>
+<td>string</td>
+<td><code>GET</code> or <code>POST</code>.</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Otp:Sms:Http:Body</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Otp:Sms:Http:ContentType</code></td>
+<td><code>application/json</code></td>
+<td>string</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Otp:Sms:Http:Headers</code></td>
+<td><code>new(StringComparer.OrdinalIgnoreCase)</code></td>
+<td>map of string</td>
+<td>Extra headers, e.g. <code>Authorization</code>.</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Otp:Push:Provider</code></td>
+<td><code>None</code></td>
+<td>string</td>
+<td>How phones are woken up: <code>None</code> (push off), <code>Polling</code> (no notification; the app polls), <code>Webhook</code> (signed JSON POST to your notification service), <code>Fcm</code> (Firebase Cloud Messaging HTTP v1) or <code>Apns</code> (Apple).</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Otp:Push:ApprovalLifetime</code></td>
+<td><code>TimeSpan.FromMinutes(2)</code></td>
+<td>string (duration)</td>
+<td>How long a sign-in waits for approval.</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Otp:Push:ActivationLifetime</code></td>
+<td><code>TimeSpan.FromMinutes(10)</code></td>
+<td>string (duration)</td>
+<td>How long a device-registration code (QR) is valid.</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Otp:Push:ClockSkew</code></td>
+<td><code>TimeSpan.FromMinutes(5)</code></td>
+<td>string (duration)</td>
+<td>Accepted clock difference for signed device requests.</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Otp:Push:Webhook:Url</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Otp:Push:Webhook:Secret</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Otp:Push:Fcm:ProjectId</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Otp:Push:Fcm:ServiceAccount</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td>The service-account key JSON, or a path to the file.</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Otp:Push:Apns:TeamId</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Otp:Push:Apns:KeyId</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Otp:Push:Apns:PrivateKey</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td>The .p8 key (PEM), or a path to the file.</td>
+</tr>
+<tr class="odd">
+<td><code>Nexid:Otp:Push:Apns:BundleId</code></td>
+<td>—</td>
+<td>string (optional)</td>
+<td>The app's bundle id (the APNs topic).</td>
+</tr>
+<tr class="even">
+<td><code>Nexid:Otp:Push:Apns:Production</code></td>
+<td><code>true</code></td>
+<td>boolean</td>
+<td>false: the sandbox environment.</td>
 </tr>
 </tbody>
 </table></div>
@@ -1341,7 +1593,7 @@
 </tbody>
 </table></div>
 </article>
-    <footer class="sitefoot"><span>Nexid 1.6.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../reference/all-configuration.md">View source</a></span></footer>
+    <footer class="sitefoot"><span>Nexid 1.7.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../reference/all-configuration.md">View source</a></span></footer>
   </main>
 </div>
 <div class="viewer" id="viewer" hidden>

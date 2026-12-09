@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Configuring authentication - Nexid 1.6.0</title>
-<meta name="description" content="Choose how users sign in — passwords, authenticator apps, passkeys, social and enterprise federation, LDAP / Active Directory, Windows sign-in and biometrics — and set password, lockout, session, registration and MFA policies.">
+<title>Configuring authentication - Nexid 1.7.0</title>
+<meta name="description" content="Choose how users sign in — passwords, authenticator apps, passkeys, e-mail and SMS codes, push approval, e-mail links, social and enterprise federation, LDAP / Active Directory, Windows sign-in and biometrics — and set password, lockout, session, registration and MFA policies.">
 <script>try{var t=localStorage.getItem("nexid-docs-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="../../assets/css/highlight.css">
@@ -17,22 +17,22 @@
   <div class="masthead-inner">
     <button type="button" class="icon-btn menu-btn" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <a class="brand" href="../../index.html"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="currentColor" d="M16 2 4 7v8c0 7.4 5.1 13.6 12 15 6.9-1.4 12-7.6 12-15V7L16 2zm-2 21-6-6 2.1-2.1L14 18.8l7.9-7.9L24 13l-10 10z"/></svg></span><span class="brand-name">Nexid</span></a>
-    <nav class="mainnav" aria-label="Main"><a href="../../index.html">Documentation</a><a href="../index.html" class="active">Guides</a><a href="../../diagrams/index.html">Diagrams</a><a href="../../reference/admin-rest-api.html">API</a><a href="../../configuration/index.html">Configuration</a><a href="../../release-notes/1.6.0.html">Release notes</a></nav>
+    <nav class="mainnav" aria-label="Main"><a href="../../index.html">Documentation</a><a href="../index.html" class="active">Guides</a><a href="../../diagrams/index.html">Diagrams</a><a href="../../reference/admin-rest-api.html">API</a><a href="../../configuration/index.html">Configuration</a><a href="../../release-notes/1.7.0.html">Release notes</a></nav>
     <div class="search">
       <span class="search-icon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m20 20-3.5-3.5"/></svg></span>
       <input type="search" id="search" placeholder="Search documentation" autocomplete="off" aria-label="Search documentation">
       <kbd>/</kbd>
       <div class="search-results" id="search-results" role="listbox" hidden></div>
     </div>
-    <span class="version" title="Documentation version">1.6.0</span>
+    <span class="version" title="Documentation version">1.7.0</span>
     <button type="button" class="icon-btn theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="i-moon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="i-sun"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg></span></button>
   </div>
 </header>
 <div class="guide-layout">
-  <aside class="sidenav" id="sidenav" aria-label="Guides"><div class="side-title"><a href="../index.html">All guides</a></div><div class="side-cat">Getting started</div><ul><li><a href="../getting-started/docker-compose.html">Docker Compose</a></li><li><a href="../getting-started/aspire.html">Aspire</a></li><li><a href="../getting-started/docker-swarm.html">Docker Swarm</a></li><li><a href="../getting-started/kubernetes.html">Kubernetes</a></li><li><a href="../getting-started/client-examples.html">Client examples</a></li></ul><div class="side-cat">Applications</div><ul><li><a href="../applications/single-page-apps.html">Configuring single-page applications</a></li><li><a href="../applications/native-apps.html">Configuring mobile and native apps</a></li></ul><div class="side-cat">Server</div><ul><li class="side-sub">Setup</li><li><a href="configuration.html">Configuring Nexid</a></li><li><a href="production.html">Configuring Nexid for production</a></li><li><a href="containers.html">Running Nexid in containers</a></li><li><a href="deployment-profiles.html">Deploying only the modules you need</a></li><li><a href="hostname.html">Configuring the hostname and tenant routing</a></li><li><a href="reverse-proxy.html">Using a reverse proxy</a></li><li><a href="tls.html">Configuring TLS</a></li><li class="side-sub">Configuration</li><li><a href="authentication.html" class="current" aria-current="page">Configuring authentication</a></li><li><a href="authorization.html">Configuring authorization</a></li><li><a href="biometrics.html">Configuring biometrics</a></li><li><a href="database.html">Configuring the database</a></li><li><a href="caching.html">Configuring caching</a></li><li><a href="keys-and-secrets.html">Managing keys and secrets</a></li><li><a href="kerberos.html">Configuring Kerberos</a></li><li><a href="email.html">Configuring e-mail</a></li><li><a href="localization.html">Configuring languages</a></li><li><a href="data-retention.html">Configuring data retention</a></li><li class="side-sub">Listeners</li><li><a href="ldap-listener.html">Configuring the LDAP listener</a></li><li><a href="radius-listener.html">Configuring the RADIUS listener</a></li><li class="side-sub">Monitoring</li><li><a href="health.html">Enabling health checks</a></li><li><a href="observability.html">Logging, monitoring and alerts</a></li></ul><div class="side-cat">High availability</div><ul><li><a href="../high-availability/concepts.html">Concepts for multi-node deployments</a></li><li><a href="../high-availability/deploy-swarm.html">Deploying Nexid across a Swarm cluster</a></li><li><a href="../high-availability/scaling.html">Scaling and capacity</a></li><li><a href="../high-availability/backup-restore.html">Backup and disaster recovery</a></li></ul><div class="side-cat">Operations</div><ul><li><a href="../operations/runbooks.html">Operational runbooks</a></li></ul></aside>
+  <aside class="sidenav" id="sidenav" aria-label="Guides"><div class="side-title"><a href="../index.html">All guides</a></div><div class="side-cat">Getting started</div><ul><li><a href="../getting-started/docker-compose.html">Docker Compose</a></li><li><a href="../getting-started/aspire.html">Aspire</a></li><li><a href="../getting-started/docker-swarm.html">Docker Swarm</a></li><li><a href="../getting-started/kubernetes.html">Kubernetes</a></li><li><a href="../getting-started/client-examples.html">Client examples</a></li></ul><div class="side-cat">Applications</div><ul><li><a href="../applications/single-page-apps.html">Configuring single-page applications</a></li><li><a href="../applications/native-apps.html">Configuring mobile and native apps</a></li></ul><div class="side-cat">Server</div><ul><li class="side-sub">Setup</li><li><a href="configuration.html">Configuring Nexid</a></li><li><a href="production.html">Configuring Nexid for production</a></li><li><a href="containers.html">Running Nexid in containers</a></li><li><a href="deployment-profiles.html">Deploying only the modules you need</a></li><li><a href="hostname.html">Configuring the hostname and tenant routing</a></li><li><a href="reverse-proxy.html">Using a reverse proxy</a></li><li><a href="tls.html">Configuring TLS</a></li><li class="side-sub">Configuration</li><li><a href="authentication.html" class="current" aria-current="page">Configuring authentication</a></li><li><a href="codes-and-push.html">Configuring codes, e-mail links and push</a></li><li><a href="enterprise-sso.html">Routing users to their company&#x27;s identity provider</a></li><li><a href="authorization.html">Configuring authorization</a></li><li><a href="biometrics.html">Configuring biometrics</a></li><li><a href="database.html">Configuring the database</a></li><li><a href="caching.html">Configuring caching</a></li><li><a href="keys-and-secrets.html">Managing keys and secrets</a></li><li><a href="kerberos.html">Configuring Kerberos</a></li><li><a href="email.html">Configuring e-mail</a></li><li><a href="localization.html">Configuring languages</a></li><li><a href="privacy-and-consent.html">Configuring privacy and consent</a></li><li><a href="data-residency.html">Configuring data residency</a></li><li><a href="data-retention.html">Configuring data retention</a></li><li class="side-sub">Listeners</li><li><a href="ldap-listener.html">Configuring the LDAP listener</a></li><li><a href="radius-listener.html">Configuring the RADIUS listener</a></li><li class="side-sub">Monitoring</li><li><a href="health.html">Enabling health checks</a></li><li><a href="observability.html">Logging, monitoring and alerts</a></li></ul><div class="side-cat">High availability</div><ul><li><a href="../high-availability/concepts.html">Concepts for multi-node deployments</a></li><li><a href="../high-availability/deploy-swarm.html">Deploying Nexid across a Swarm cluster</a></li><li><a href="../high-availability/scaling.html">Scaling and capacity</a></li><li><a href="../high-availability/backup-restore.html">Backup and disaster recovery</a></li></ul><div class="side-cat">Operations</div><ul><li><a href="../operations/runbooks.html">Operational runbooks</a></li></ul></aside>
   <main id="main" class="guide-main">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">Documentation</a><span class="sep">›</span><a href="../index.html">Guides</a><span class="sep">›</span><span>Server</span></nav>
-    <header class="guide-head"><h1>Configuring authentication</h1><p class="lead">Choose how users sign in — passwords, authenticator apps, passkeys, social and enterprise federation, LDAP / Active Directory, Windows sign-in and biometrics — and set password, lockout, session, registration and MFA policies.</p></header>
+    <header class="guide-head"><h1>Configuring authentication</h1><p class="lead">Choose how users sign in — passwords, authenticator apps, passkeys, e-mail and SMS codes, push approval, e-mail links, social and enterprise federation, LDAP / Active Directory, Windows sign-in and biometrics — and set password, lockout, session, registration and MFA policies.</p></header>
     <article class="content"><p>Authentication is set in three places:</p>
 <div class="table-wrap"><table>
 <thead>
@@ -50,7 +50,7 @@
 </tr>
 <tr class="even">
 <td>Admin → <strong>Settings &amp; branding</strong></td>
-<td>Password policy, lockout, sessions, registration</td>
+<td>Password policy, lockout, sessions, registration; e-mail, SMS, push and passwordless methods; routed e-mail domains</td>
 <td>One organisation</td>
 </tr>
 <tr class="odd">
@@ -88,6 +88,20 @@
 <td>Users enrol it themselves: Account → Security</td>
 </tr>
 <tr class="odd">
+<td>E-mail and SMS codes, push approval</td>
+<td><code>otp</code></td>
+<td>—</td>
+<td>yes</td>
+<td><a href="codes-and-push.html">Configuring codes, e-mail links and push</a></td>
+</tr>
+<tr class="even">
+<td>E-mail links and e-mail sign-in codes</td>
+<td><code>otp</code></td>
+<td>yes (passwordless)</td>
+<td>—</td>
+<td><a href="codes-and-push.html">Configuring codes, e-mail links and push</a></td>
+</tr>
+<tr class="odd">
 <td>Passkeys and security keys (WebAuthn)</td>
 <td><code>passkey</code></td>
 <td>yes (passwordless)</td>
@@ -106,7 +120,7 @@
 <td><code>saml</code></td>
 <td>yes</td>
 <td>—</td>
-<td>Admin → SAML federation</td>
+<td>Admin → SAML federation; route e-mail domains to them with <a href="enterprise-sso.html">domain routing</a></td>
 </tr>
 <tr class="even">
 <td>LDAP / Active Directory</td>
@@ -131,7 +145,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>MFA needs at least one of <code>totp</code>, <code>passkey</code> or the biometric modules. Without them, an application that requires MFA cannot be signed in to.</p>
+<p>MFA needs at least one of <code>totp</code>, <code>passkey</code>, <code>otp</code> (with e-mail, SMS or push turned on) or the biometric modules. Without them, an application that requires MFA cannot be signed in to.</p>
 <h2 id="installation-settings"><a class="anchor" href="#installation-settings" aria-hidden="true">#</a>Installation settings</h2>
 <div class="table-wrap"><table>
 <thead>
@@ -318,7 +332,7 @@
 <tbody>
 <tr class="odd">
 <td>Allowed sign-in methods</td>
-<td>Password, Passkey, Social, LDAP, Federation, Kerberos, Biometric (at least one)</td>
+<td>Password, Passkey, Social, LDAP, Federation, Kerberos, Biometric, E-mail link (at least one)</td>
 <td>A session signed in with another method is asked to sign in again before it reaches the application.</td>
 </tr>
 <tr class="even">
@@ -331,9 +345,14 @@
 <td>on / off</td>
 <td>Only users or groups assigned to the application can sign in to it.</td>
 </tr>
+<tr class="even">
+<td>Require user consent</td>
+<td>on / off</td>
+<td>OpenID Connect: users approve what the application asks for before it gets access (third-party applications). See <a href="privacy-and-consent.html#application-consent">Configuring privacy and consent</a>.</td>
+</tr>
 </tbody>
 </table></div>
-<p>When MFA is required and the session has none, the user is asked for a second factor (step-up). After a biometric first factor, the second factor must be of another kind.</p>
+<p>When MFA is required and the session has none, the user is asked for a second factor (step-up). The second factor must be of another kind than the first: no biometric after a biometric, no e-mail code after an e-mail link or code.</p>
 <h2 id="federation"><a class="anchor" href="#federation" aria-hidden="true">#</a>Federation</h2>
 <p>Admin → <strong>Social &amp; OIDC federation</strong> adds Google, GitHub, Microsoft, Apple or any OpenID Connect provider:</p>
 <ul>
@@ -341,7 +360,7 @@
 <li>Enterprise OpenID Connect providers need an HTTPS issuer URL and are available on the Pro and Enterprise plans.</li>
 <li><em>Auto-provision</em> creates a user on first sign-in; <em>Link by verified e-mail</em> attaches the sign-in to an existing user with the same verified e-mail; <em>Default group</em> adds new users to a group.</li>
 </ul>
-<p>SAML identity providers are added in Admin → <strong>SAML federation</strong>.</p>
+<p>SAML identity providers are added in Admin → <strong>SAML federation</strong>. To send a company's users straight to its provider from their e-mail address, and optionally make it their only way in, see <a href="enterprise-sso.html">Routing users to their company's identity provider</a>.</p>
 <h2 id="ldap-and-active-directory"><a class="anchor" href="#ldap-and-active-directory" aria-hidden="true">#</a>LDAP and Active Directory</h2>
 <p>Admin → <strong>LDAP / Active Directory</strong> adds a connector per directory:</p>
 <div class="table-wrap"><table>
@@ -407,10 +426,12 @@
 <li><a href="biometrics.html">Configuring biometrics</a>: biometric sign-in policy and modalities.</li>
 <li><a href="keys-and-secrets.html">Managing keys and secrets</a>: signing keys and secret encryption.</li>
 <li><a href="email.html">Configuring e-mail</a>: confirmation, password reset and notification e-mail.</li>
+<li><a href="codes-and-push.html">Configuring codes, e-mail links and push</a>: one-time codes, magic links, push approval.</li>
+<li><a href="enterprise-sso.html">Routing users to their company's identity provider</a>: home-realm discovery and SSO-only domains.</li>
 </ul>
 </article>
-    <nav class="pager"><a class="prev" href="tls.html"><small>Previous</small>Configuring TLS</a><a class="next" href="authorization.html"><small>Next</small>Configuring authorization</a></nav>
-    <footer class="sitefoot"><span>Nexid 1.6.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../../guides/server/authentication.md">View source</a></span></footer>
+    <nav class="pager"><a class="prev" href="tls.html"><small>Previous</small>Configuring TLS</a><a class="next" href="codes-and-push.html"><small>Next</small>Configuring codes, e-mail links and push</a></nav>
+    <footer class="sitefoot"><span>Nexid 1.7.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../../guides/server/authentication.md">View source</a></span></footer>
   </main>
   <aside class="pagetoc" aria-label="On this page"><div class="pagetoc-title">On this page</div><ul class="toc-list"><li><a href="#sign-in-methods">Sign-in methods</a></li><li><a href="#installation-settings">Installation settings</a><ul><li><a href="#passkeys">Passkeys</a></li></ul></li><li><a href="#organisation-policies">Organisation policies</a><ul><li><a href="#password-policy">Password policy</a></li><li><a href="#sessions">Sessions</a></li><li><a href="#registration">Registration</a></li></ul></li><li><a href="#application-policies">Application policies</a></li><li><a href="#federation">Federation</a></li><li><a href="#ldap-and-active-directory">LDAP and Active Directory</a></li><li><a href="#related-guides">Related guides</a></li></ul></aside>
 </div>

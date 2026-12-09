@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Authorization Guide - Nexid 1.6.0</title>
+<title>Authorization Guide - Nexid 1.7.0</title>
 <meta name="description" content="Separate microservices for roles, groups, attributes and relationships, an AuthZEN decision point, and per-organisation access profiles delivering entitlements in tokens, Redis or an API.">
 <script>try{var t=localStorage.getItem("nexid-docs-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="../assets/css/site.css">
@@ -18,26 +18,26 @@
   <div class="masthead-inner">
     <button type="button" class="icon-btn menu-btn" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <a class="brand" href="../index.html"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="currentColor" d="M16 2 4 7v8c0 7.4 5.1 13.6 12 15 6.9-1.4 12-7.6 12-15V7L16 2zm-2 21-6-6 2.1-2.1L14 18.8l7.9-7.9L24 13l-10 10z"/></svg></span><span class="brand-name">Nexid</span></a>
-    <nav class="mainnav" aria-label="Main"><a href="../index.html" class="active">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="../reference/admin-rest-api.html">API</a><a href="../configuration/index.html">Configuration</a><a href="../release-notes/1.6.0.html">Release notes</a></nav>
+    <nav class="mainnav" aria-label="Main"><a href="../index.html" class="active">Documentation</a><a href="../guides/index.html">Guides</a><a href="../diagrams/index.html">Diagrams</a><a href="../reference/admin-rest-api.html">API</a><a href="../configuration/index.html">Configuration</a><a href="../release-notes/1.7.0.html">Release notes</a></nav>
     <div class="search">
       <span class="search-icon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m20 20-3.5-3.5"/></svg></span>
       <input type="search" id="search" placeholder="Search documentation" autocomplete="off" aria-label="Search documentation">
       <kbd>/</kbd>
       <div class="search-results" id="search-results" role="listbox" hidden></div>
     </div>
-    <span class="version" title="Documentation version">1.6.0</span>
+    <span class="version" title="Documentation version">1.7.0</span>
     <button type="button" class="icon-btn theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="i-moon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><span class="i-sun"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg></span></button>
   </div>
 </header>
 <div class="book-layout">
   <aside class="booktoc" id="sidenav" aria-label="Table of contents">
-    <div class="booktoc-head"><div class="booktoc-product">Nexid 1.6.0</div><div class="booktoc-title">Authorization Guide</div>
+    <div class="booktoc-head"><div class="booktoc-product">Nexid 1.7.0</div><div class="booktoc-title">Authorization Guide</div>
       <input type="search" class="toc-filter" placeholder="Filter contents" aria-label="Filter table of contents"></div>
     <ul class="toc-list numbered"><li><a href="#running-the-authorization-services"><span class="n">1.</span> Running the authorization services</a></li><li><a href="#access-control-profile-of-an-organisation"><span class="n">2.</span> Access-control profile of an organisation</a><ul><li><a href="#how-entitlements-are-produced"><span class="n">2.1.</span> How entitlements are produced</a></li><li><a href="#reading-entitlements-in-an-application"><span class="n">2.2.</span> Reading entitlements in an application</a></li><li><a href="#configuration-of-the-bridge"><span class="n">2.3.</span> Configuration of the bridge</a></li></ul></li><li><a href="#architecture-of-the-authorization-services"><span class="n">3.</span> Architecture of the authorization services</a><ul><li><a href="#services-and-responsibilities"><span class="n">3.1.</span> Services and responsibilities</a></li><li><a href="#inside-a-service-clean-architecture--cqrs"><span class="n">3.2.</span> Inside a service (Clean Architecture + CQRS)</a></li><li><a href="#request-flow-of-a-decision"><span class="n">3.3.</span> Request flow of a decision</a></li><li><a href="#revisions-and-consistency"><span class="n">3.4.</span> Revisions and consistency</a></li><li><a href="#data-model"><span class="n">3.5.</span> Data model</a></li><li><a href="#deployment"><span class="n">3.6.</span> Deployment</a></li></ul></li><li><a href="#decision-point-pdp"><span class="n">4.</span> Decision point (PDP)</a><ul><li><a href="#authzen-api"><span class="n">4.1.</span> AuthZEN API</a></li><li><a href="#bindings"><span class="n">4.2.</span> Bindings</a></li><li><a href="#settings-cache-and-decision-log"><span class="n">4.3.</span> Settings, cache and decision log</a></li></ul></li><li><a href="#rbac--role-based-access-control"><span class="n">5.</span> RBAC — role-based access control</a></li><li><a href="#groups--group-based-access-control"><span class="n">6.</span> Groups — group-based access control</a></li><li><a href="#abac--attribute-based-access-control"><span class="n">7.</span> ABAC — attribute-based access control</a><ul><li><a href="#nael--nexid-authorization-expression-language"><span class="n">7.1.</span> NAEL — Nexid Authorization Expression Language</a></li></ul></li><li><a href="#rebac--relationship-based-access-control-zanzibar"><span class="n">8.</span> ReBAC — relationship-based access control (Zanzibar)</a><ul><li><a href="#schema"><span class="n">8.1.</span> Schema</a></li><li><a href="#relationships"><span class="n">8.2.</span> Relationships</a></li><li><a href="#queries"><span class="n">8.3.</span> Queries</a></li></ul></li><li><a href="#integration-with-nexid-identity-and-the-client-sdk"><span class="n">9.</span> Integration with Nexid identity and the client SDK</a><ul><li><a href="#tokens-and-tenants"><span class="n">9.1.</span> Tokens and tenants</a></li><li><a href="#keeping-groups-in-step-with-the-directory"><span class="n">9.2.</span> Keeping groups in step with the directory</a></li><li><a href="#client-sdk--nexidauthzclient"><span class="n">9.3.</span> Client SDK — Nexid.Authz.Client</a></li><li><a href="#other-languages"><span class="n">9.4.</span> Other languages</a></li></ul></li><li><a href="#api-reference"><span class="n">10.</span> API reference</a><ul><li><a href="#decision-point"><span class="n">10.1.</span> Decision point</a></li><li><a href="#rbac"><span class="n">10.2.</span> RBAC</a></li><li><a href="#groups"><span class="n">10.3.</span> Groups</a></li><li><a href="#abac"><span class="n">10.4.</span> ABAC</a></li><li><a href="#rebac"><span class="n">10.5.</span> ReBAC</a></li></ul></li></ul>
   </aside>
   <main id="main" class="book-main">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span class="sep">›</span><span>Authorization Guide</span></nav>
-    <header class="book-head"><div class="book-product">Nexid 1.6.0</div><h1>Authorization Guide</h1><p class="lead">Separate microservices for roles, groups, attributes and relationships, an AuthZEN decision point, and per-organisation access profiles delivering entitlements in tokens, Redis or an API.</p></header>
+    <header class="book-head"><div class="book-product">Nexid 1.7.0</div><h1>Authorization Guide</h1><p class="lead">Separate microservices for roles, groups, attributes and relationships, an AuthZEN decision point, and per-organisation access profiles delivering entitlements in tokens, Redis or an API.</p></header>
     <article class="content book"><p>Nexid authenticates users and applications; the <strong>authorization services</strong> decide what they may do inside your applications. They live in <code>src/Services/Authz.*</code> as their own microservices, one per access-control model, plus a policy decision point that combines them. They have their own building blocks, schemas and service tokens and are coupled to the identity services only through Nexid access tokens.</p>
 <div class="table-wrap"><table>
 <thead>
@@ -2599,7 +2599,7 @@ definition document {
 </tbody>
 </table></div>
 </article>
-    <footer class="sitefoot"><span>Nexid 1.6.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../books/authorization.md">View source</a></span></footer>
+    <footer class="sitefoot"><span>Nexid 1.7.0 documentation. Generated from <code>docs/</code> by <code>docs/tools/build_site.py</code> · <a href="../../books/authorization.md">View source</a></span></footer>
   </main>
 </div>
 <div class="viewer" id="viewer" hidden>
